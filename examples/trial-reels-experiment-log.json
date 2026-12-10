@@ -1,0 +1,66 @@
+{
+  "baseline_id": "edit-a",
+  "variant_ids": [
+    "edit-b",
+    "edit-c"
+  ],
+  "variable": "hook",
+  "metric": "views",
+  "observations": [
+    {
+      "id": "edit-a",
+      "after_hours": 24,
+      "value": null,
+      "source": null
+    },
+    {
+      "id": "edit-a",
+      "after_hours": 72,
+      "value": null,
+      "source": null
+    },
+    {
+      "id": "edit-a",
+      "after_hours": 168,
+      "value": null,
+      "source": null
+    },
+    {
+      "id": "edit-b",
+      "after_hours": 24,
+      "value": null,
+      "source": null
+    },
+    {
+      "id": "edit-b",
+      "after_hours": 72,
+      "value": null,
+      "source": null
+    },
+    {
+      "id": "edit-b",
+      "after_hours": 168,
+      "value": null,
+      "source": null
+    },
+    {
+      "id": "edit-c",
+      "after_hours": 24,
+      "value": null,
+      "source": null
+    },
+    {
+      "id": "edit-c",
+      "after_hours": 72,
+      "value": null,
+      "source": null
+    },
+    {
+      "id": "edit-c",
+      "after_hours": 168,
+      "value": null,
+      "source": null
+    }
+  ],
+  "note": "Record each value with its source at the specified elapsed age. Verify trial status in Instagram."
+}

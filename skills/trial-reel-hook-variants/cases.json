@@ -1,0 +1,48 @@
+[
+  {
+    "name": "sample",
+    "input": {
+      "owned": true,
+      "topic": "repurposing an existing Reel",
+      "message": "plan a new opening for a video you already own",
+      "proof": "a timestamped edit plan with three clip sequences"
+    },
+    "expect": {
+      "drafts.0.hook": "How do you approach repurposing an existing Reel?",
+      "drafts.2.visual": "a timestamped edit plan with three clip sequences"
+    }
+  },
+  {
+    "name": "alternate",
+    "input": {
+      "owned": true,
+      "topic": "a clay join",
+      "message": "seal the seam",
+      "proof": "a scored seam"
+    },
+    "expect": {
+      "drafts.1.hook": "Here is the example: a scored seam",
+      "drafts.2.hook": "How to seal the seam"
+    }
+  },
+  {
+    "name": "invalid",
+    "input": {
+      "owned": true,
+      "topic": "repurposing an existing Reel",
+      "message": "plan a new opening for a video you already own",
+      "proof": ""
+    },
+    "error": true
+  },
+  {
+    "name": "rights",
+    "input": {
+      "owned": false,
+      "topic": "repurposing an existing Reel",
+      "message": "plan a new opening for a video you already own",
+      "proof": "a timestamped edit plan with three clip sequences"
+    },
+    "error": true
+  }
+]

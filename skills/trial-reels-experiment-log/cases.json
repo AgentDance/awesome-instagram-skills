@@ -1,0 +1,82 @@
+[
+  {
+    "name": "sample",
+    "input": {
+      "owned": true,
+      "baseline_id": "edit-a",
+      "variant_ids": [
+        "edit-b",
+        "edit-c"
+      ],
+      "variable": "hook",
+      "metric": "views",
+      "observe_hours": [
+        24,
+        72,
+        168
+      ]
+    },
+    "expect": {
+      "observations.8.id": "edit-c",
+      "observations.8.after_hours": 168,
+      "observations.8.value": null
+    }
+  },
+  {
+    "name": "alternate",
+    "input": {
+      "owned": true,
+      "baseline_id": "edit-a",
+      "variant_ids": [
+        "v1"
+      ],
+      "variable": "hook",
+      "metric": "shares",
+      "observe_hours": [
+        1
+      ]
+    },
+    "expect": {
+      "observations.1.id": "v1",
+      "observations.1.source": null,
+      "metric": "shares"
+    }
+  },
+  {
+    "name": "invalid",
+    "input": {
+      "owned": true,
+      "baseline_id": "edit-a",
+      "variant_ids": [
+        "edit-a"
+      ],
+      "variable": "hook",
+      "metric": "views",
+      "observe_hours": [
+        24,
+        72,
+        168
+      ]
+    },
+    "error": true
+  },
+  {
+    "name": "rights",
+    "input": {
+      "owned": false,
+      "baseline_id": "edit-a",
+      "variant_ids": [
+        "edit-b",
+        "edit-c"
+      ],
+      "variable": "hook",
+      "metric": "views",
+      "observe_hours": [
+        24,
+        72,
+        168
+      ]
+    },
+    "error": true
+  }
+]

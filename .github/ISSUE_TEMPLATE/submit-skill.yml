@@ -1,0 +1,34 @@
+name: Submit a skill or workflow
+description: Share a real, reproducible resource for Instagram creators
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Original source URL
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit SHA or released version
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License and permitted redistribution (or link-only)
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: Task, inputs, outputs, test steps, limitations, attribution, and any conflict of interest
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights
+      options:
+        - label: I have the right to submit any attached assets and have removed private information.
+          required: true

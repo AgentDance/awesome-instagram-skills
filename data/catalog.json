@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "trial-reel-repurpose-planner",
+    "shortId": "RT01",
+    "kind": "skill",
+    "title": "Plan fresh edits from one Reel",
+    "description": "Move a proof or body clip to the opening and review the resulting order and duration.",
+    "scope": "trial",
+    "source_path": "skills/trial-reel-repurpose-planner/SKILL.md",
+    "version": "1.0.0",
+    "author": "ReelTrials",
+    "origin": "original",
+    "distribution": "owned",
+    "license": "MIT",
+    "seo_policy": "noindex",
+    "requirements": "Two or more non-overlapping clips with distinct IDs. Roles are hook, proof, body and cta. Duration is in seconds, up to 600.",
+    "compatibility": [
+      "Node.js 22 local runner"
+    ],
+    "risk_flags": [
+      "confirm-source-rights",
+      "review-output"
+    ],
+    "evidence": "skills/trial-reel-repurpose-planner/cases.json",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "duration": {
+          "type": "number",
+          "minimum": 0.001,
+          "maximum": 600
+        },
+        "goal": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "pattern": "\\S"
+        },
+        "clips": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 48,
+                "pattern": "\\S"
+              },
+              "start": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 600
+              },
+              "end": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 600
+              },
+              "role": {
+                "enum": [
+                  "hook",
+                  "body",
+                  "proof",
+                  "cta"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "start",
+              "end",
+              "role"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 30
+        },
+        "owned": {
+          "const": true
+        }
+      },
+      "required": [
+        "duration",
+        "goal",
+        "clips",
+        "owned"
+      ]
+    },
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "goal": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "pattern": "\\S"
+        },
+        "baseline": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 48,
+                "pattern": "\\S"
+              },
+              "start": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 600
+              },
+              "end": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 600
+              },
+              "role": {
+                "enum": [
+                  "hook",
+                  "body",
+                  "proof",
+                  "cta"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "start",
+              "end",
+              "role"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 30
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "lead": {
+                "enum": [
+                  "hook",
+                  "body",
+                  "proof",
+                  "cta"
+                ]
+              },
+              "sequence": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 48,
+                      "pattern": "\\S"
+                    },
+                    "start": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 600
+                    },
+                    "end": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 600
+                    },
+                    "role": {
+                      "enum": [
+                        "hook",
+                        "body",
+                        "proof",
+                        "cta"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "start",
+                    "end",
+                    "role"
+                  ]
+                },
+                "minItems": 2,
+                "maxItems": 30
+              },
+              "duration_sec": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 600
+              }
+            },
+            "required": [
+              "lead",
+              "sequence",
+              "duration_sec"
+            ]
+          },
+          "minItems": 0,
+          "maxItems": 3
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "goal",
+        "baseline",
+        "alternatives",
+        "note"
+      ]
+    },
+    "sample": {
+      "owned": true,
+      "duration": 20,
+      "goal": "Show how a creator plans a new edit",
+      "clips": [
+        {
+          "id": "a",
+          "start": 0,
+          "end": 3,
+          "role": "hook"
+        },
+        {
+          "id": "b",
+          "start": 3,
+          "end": 8,
+          "role": "proof"
+        },
+        {
+          "id": "c",
+          "start": 8,
+          "end": 17,
+          "role": "body"
+        },
+        {
+          "id": "d",
+          "start": 17,
+          "end": 20,
+          "role": "cta"
+        }
+      ]
+    },
+    "output": {
+      "goal": "Show how a creator plans a new edit",
+      "baseline": [
+        {
+          "id": "a",
+          "start": 0,
+          "end": 3,
+          "role": "hook"
+        },
+        {
+          "id": "b",
+          "start": 3,
+          "end": 8,
+          "role": "proof"
+        },
+        {
+          "id": "c",
+          "start": 8,
+          "end": 17,
+          "role": "body"
+        },
+        {
+          "id": "d",
+          "start": 17,
+          "end": 20,
+          "role": "cta"
+        }
+      ],
+      "alternatives": [
+        {
+          "lead": "proof",
+          "sequence": [
+            {
+              "id": "b",
+              "start": 3,
+              "end": 8,
+              "role": "proof"
+            },
+            {
+              "id": "a",
+              "start": 0,
+              "end": 3,
+              "role": "hook"
+            },
+            {
+              "id": "c",
+              "start": 8,
+              "end": 17,
+              "role": "body"
+            },
+            {
+              "id": "d",
+              "start": 17,
+              "end": 20,
+              "role": "cta"
+            }
+          ],
+          "duration_sec": 20
+        },
+        {
+          "lead": "body",
+          "sequence": [
+            {
+              "id": "c",
+              "start": 8,
+              "end": 17,
+              "role": "body"
+            },
+            {
+              "id": "a",
+              "start": 0,
+              "end": 3,
+              "role": "hook"
+            },
+            {
+              "id": "b",
+              "start": 3,
+              "end": 8,
+              "role": "proof"
+            },
+            {
+              "id": "d",
+              "start": 17,
+              "end": 20,
+              "role": "cta"
+            }
+          ],
+          "duration_sec": 20
+        }
+      ],
+      "note": "Watch each transition for continuity and check that every claim keeps its original meaning."
+    },
+    "testedAt": "2026-12-10",
+    "test_status": "verified-local-runner",
+    "source_revision": "c52b28a4db86b0e4eba3242f17e25256fdbd6b4b4533b0d0fc1203115153d9ec"
+  },
+  {
+    "id": "trial-reel-hook-variants",
+    "shortId": "RT02",
+    "kind": "skill",
+    "title": "Draft three opening hooks",
+    "description": "Turn a supplied message and its visible evidence into three openings for the same edit.",
+    "scope": "trial",
+    "source_path": "skills/trial-reel-hook-variants/SKILL.md",
+    "version": "1.0.0",
+    "author": "ReelTrials",
+    "origin": "original",
+    "distribution": "owned",
+    "license": "MIT",
+    "seo_policy": "noindex",
+    "requirements": "Supply a short topic, an action phrase for the message and a visible piece of evidence.",
+    "compatibility": [
+      "Node.js 22 local runner"
+    ],
+    "risk_flags": [
+      "confirm-source-rights",
+      "review-output"
+    ],
+    "evidence": "skills/trial-reel-hook-variants/cases.json",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "topic": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "\\S"
+        },
+        "proof": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "\\S"
+        },
+        "owned": {
+          "const": true
+        }
+      },
+      "required": [
+        "topic",
+        "message",
+        "proof",
+        "owned"
+      ]
+    },
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "drafts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "framing": {
+                "enum": [
+                  "question",
+                  "proof-led",
+                  "direct"
+                ]
+              },
+              "hook": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 250,
+                "pattern": "\\S"
+              },
+              "visual": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 180,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "framing",
+              "hook",
+              "visual"
+            ]
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "drafts",
+        "note"
+      ]
+    },
+    "sample": {
+      "owned": true,
+      "topic": "repurposing an existing Reel",
+      "message": "plan a new opening for a video you already own",
+      "proof": "a timestamped edit plan with three clip sequences"
+    },
+    "output": {
+      "drafts": [
+        {
+          "framing": "question",
+          "hook": "How do you approach repurposing an existing Reel?",
+          "visual": "a timestamped edit plan with three clip sequences"
+        },
+        {
+          "framing": "proof-led",
+          "hook": "Here is the example: a timestamped edit plan with three clip sequences",
+          "visual": "a timestamped edit plan with three clip sequences"
+        },
+        {
+          "framing": "direct",
+          "hook": "How to plan a new opening for a video you already own",
+          "visual": "a timestamped edit plan with three clip sequences"
+        }
+      ],
+      "note": "Review wording against your source and keep the body, caption and audio fixed during the opening test."
+    },
+    "testedAt": "2026-12-10",
+    "test_status": "verified-local-runner",
+    "source_revision": "7421add8eea56707c0602922a17ee73e592dddd570050edcc206cc7b8402a6e7"
+  },
+  {
+    "id": "trial-reels-experiment-log",
+    "shortId": "RT03",
+    "kind": "skill",
+    "title": "Build a Trial Reels observation sheet",
+    "description": "Lay out matched observation times for a baseline and up to five variants.",
+    "scope": "trial",
+    "source_path": "skills/trial-reels-experiment-log/SKILL.md",
+    "version": "1.0.0",
+    "author": "ReelTrials",
+    "origin": "original",
+    "distribution": "owned",
+    "license": "MIT",
+    "seo_policy": "noindex",
+    "requirements": "Choose one variable from hook, edit, caption or cta. Use unique IDs and increasing integer hours from 1 to 720.",
+    "compatibility": [
+      "Node.js 22 local runner"
+    ],
+    "risk_flags": [
+      "confirm-source-rights",
+      "review-output"
+    ],
+    "evidence": "skills/trial-reels-experiment-log/cases.json",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "baseline_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "pattern": "\\S"
+        },
+        "variant_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "maxItems": 5,
+          "uniqueItems": true
+        },
+        "variable": {
+          "enum": [
+            "hook",
+            "edit",
+            "caption",
+            "cta"
+          ]
+        },
+        "metric": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "\\S"
+        },
+        "observe_hours": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 720
+          },
+          "minItems": 1,
+          "maxItems": 10,
+          "uniqueItems": true
+        },
+        "owned": {
+          "const": true
+        }
+      },
+      "required": [
+        "baseline_id",
+        "variant_ids",
+        "variable",
+        "metric",
+        "observe_hours",
+        "owned"
+      ]
+    },
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "baseline_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "pattern": "\\S"
+        },
+        "variant_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "maxItems": 5
+        },
+        "variable": {
+          "enum": [
+            "hook",
+            "edit",
+            "caption",
+            "cta"
+          ]
+        },
+        "metric": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "\\S"
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60,
+                "pattern": "\\S"
+              },
+              "after_hours": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 720
+              },
+              "value": {
+                "type": "null"
+              },
+              "source": {
+                "type": "null"
+              }
+            },
+            "required": [
+              "id",
+              "after_hours",
+              "value",
+              "source"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 60
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "baseline_id",
+        "variant_ids",
+        "variable",
+        "metric",
+        "observations",
+        "note"
+      ]
+    },
+    "sample": {
+      "owned": true,
+      "baseline_id": "edit-a",
+      "variant_ids": [
+        "edit-b",
+        "edit-c"
+      ],
+      "variable": "hook",
+      "metric": "views",
+      "observe_hours": [
+        24,
+        72,
+        168
+      ]
+    },
+    "output": {
+      "baseline_id": "edit-a",
+      "variant_ids": [
+        "edit-b",
+        "edit-c"
+      ],
+      "variable": "hook",
+      "metric": "views",
+      "observations": [
+        {
+          "id": "edit-a",
+          "after_hours": 24,
+          "value": null,
+          "source": null
+        },
+        {
+          "id": "edit-a",
+          "after_hours": 72,
+          "value": null,
+          "source": null
+        },
+        {
+          "id": "edit-a",
+          "after_hours": 168,
+          "value": null,
+          "source": null
+        },
+        {
+          "id": "edit-b",
+          "after_hours": 24,
+          "value": null,
+          "source": null
+        },
+        {
+          "id": "edit-b",
+          "after_hours": 72,
+          "value": null,
+          "source": null
+        },
+        {
+          "id": "edit-b",
+          "after_hours": 168,
+          "value": null,
+          "source": null
+        },
+        {
+          "id": "edit-c",
+          "after_hours": 24,
+          "value": null,
+          "source": null
+        },
+        {
+          "id": "edit-c",
+          "after_hours": 72,
+          "value": null,
+          "source": null
+        },
+        {
+          "id": "edit-c",
+          "after_hours": 168,
+          "value": null,
+          "source": null
+        }
+      ],
+      "note": "Record each value with its source at the specified elapsed age. Verify trial status in Instagram."
+    },
+    "testedAt": "2026-12-10",
+    "test_status": "verified-local-runner",
+    "source_revision": "c47ede6feaa81c02094b946992bd4a46595be4741048737b8938eff9f3c3d817"
+  },
+  {
+    "id": "reel-caption-timing",
+    "shortId": "RT04",
+    "kind": "skill",
+    "title": "Export timed captions as SRT",
+    "description": "Convert approved transcript segments into a numbered subtitle file with millisecond timestamps.",
+    "scope": "adjacent",
+    "source_path": "skills/reel-caption-timing/SKILL.md",
+    "version": "1.0.0",
+    "author": "ReelTrials",
+    "origin": "original",
+    "distribution": "owned",
+    "license": "MIT",
+    "seo_policy": "noindex",
+    "requirements": "Use 1–25 non-overlapping caption segments in the first ten minutes. Each cue needs text and a positive duration.",
+    "compatibility": [
+      "Node.js 22 local runner"
+    ],
+    "risk_flags": [
+      "confirm-source-rights",
+      "review-output"
+    ],
+    "evidence": "skills/reel-caption-timing/cases.json",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "segments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "start_ms": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 600000
+              },
+              "end_ms": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 600000
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "start_ms",
+              "end_ms",
+              "text"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 25
+        },
+        "owned": {
+          "const": true
+        }
+      },
+      "required": [
+        "segments",
+        "owned"
+      ]
+    },
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "cues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "start_ms": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 600000
+              },
+              "end_ms": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 600000
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160,
+                "pattern": "\\S"
+              },
+              "number": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 25
+              }
+            },
+            "required": [
+              "start_ms",
+              "end_ms",
+              "text",
+              "number"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 25
+        },
+        "srt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12000,
+          "pattern": "\\S"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "cues",
+        "srt",
+        "note"
+      ]
+    },
+    "sample": {
+      "owned": true,
+      "segments": [
+        {
+          "start_ms": 0,
+          "end_ms": 1750,
+          "text": "Mark the stitch."
+        },
+        {
+          "start_ms": 2100,
+          "end_ms": 4600,
+          "text": "Pull the loop through."
+        }
+      ]
+    },
+    "output": {
+      "cues": [
+        {
+          "number": 1,
+          "start_ms": 0,
+          "end_ms": 1750,
+          "text": "Mark the stitch."
+        },
+        {
+          "number": 2,
+          "start_ms": 2100,
+          "end_ms": 4600,
+          "text": "Pull the loop through."
+        }
+      ],
+      "srt": "1\n00:00:00,000 --> 00:00:01,750\nMark the stitch.\n\n2\n00:00:02,100 --> 00:00:04,600\nPull the loop through.\n",
+      "note": "Check the timing, line breaks and contrast against the final edit."
+    },
+    "testedAt": "2026-12-10",
+    "test_status": "verified-local-runner",
+    "source_revision": "0bfbcb587e6d22ed0f1fcd3e6aa60eec1a7cfd5c2da1a5a5add8a575fd783056"
+  },
+  {
+    "id": "carousel-slide-outline",
+    "shortId": "RT05",
+    "kind": "skill",
+    "title": "Sequence an instructional carousel",
+    "description": "Convert a short procedure into a cover, one slide per step and a closing takeaway.",
+    "scope": "broad",
+    "source_path": "skills/carousel-slide-outline/SKILL.md",
+    "version": "1.0.0",
+    "author": "ReelTrials",
+    "origin": "original",
+    "distribution": "owned",
+    "license": "MIT",
+    "seo_policy": "noindex",
+    "requirements": "Supply 2–8 distinct steps. Keep the cover within 90 characters and the takeaway within 140.",
+    "compatibility": [
+      "Node.js 22 local runner"
+    ],
+    "risk_flags": [
+      "confirm-source-rights",
+      "review-output"
+    ],
+    "evidence": "skills/carousel-slide-outline/cases.json",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "cover": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 90,
+          "pattern": "\\S"
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180,
+            "pattern": "\\S"
+          },
+          "minItems": 2,
+          "maxItems": 8,
+          "uniqueItems": true
+        },
+        "takeaway": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140,
+          "pattern": "\\S"
+        },
+        "owned": {
+          "const": true
+        }
+      },
+      "required": [
+        "cover",
+        "steps",
+        "takeaway",
+        "owned"
+      ]
+    },
+    "output_schema": {
+      "type": "object",
+      "properties": {
+        "slides": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "number": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10
+              },
+              "role": {
+                "enum": [
+                  "cover",
+                  "step",
+                  "takeaway"
+                ]
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 180,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "number",
+              "role",
+              "text"
+            ]
+          },
+          "minItems": 4,
+          "maxItems": 10
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "slides",
+        "note"
+      ]
+    },
+    "sample": {
+      "owned": true,
+      "cover": "How to press a leaf",
+      "steps": [
+        "Choose a dry, flat leaf.",
+        "Place it between two absorbent sheets.",
+        "Stack a heavy book on top."
+      ],
+      "takeaway": "Check the sheets and replace them when damp."
+    },
+    "output": {
+      "slides": [
+        {
+          "number": 1,
+          "role": "cover",
+          "text": "How to press a leaf"
+        },
+        {
+          "number": 2,
+          "role": "step",
+          "text": "Choose a dry, flat leaf."
+        },
+        {
+          "number": 3,
+          "role": "step",
+          "text": "Place it between two absorbent sheets."
+        },
+        {
+          "number": 4,
+          "role": "step",
+          "text": "Stack a heavy book on top."
+        },
+        {
+          "number": 5,
+          "role": "takeaway",
+          "text": "Check the sheets and replace them when damp."
+        }
+      ],
+      "note": "Check each step against the source and review the cover at phone size."
+    },
+    "testedAt": "2026-12-10",
+    "test_status": "verified-local-runner",
+    "source_revision": "a5e8ae6b1c6150a1e8f94e6703d8505410fc3c32716dfc56cbdaf251c6d5e0b4"
+  }
+]

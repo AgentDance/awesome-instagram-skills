@@ -1,0 +1,166 @@
+[
+  {
+    "name": "sample",
+    "input": {
+      "owned": true,
+      "duration": 20,
+      "goal": "Show how a creator plans a new edit",
+      "clips": [
+        {
+          "id": "a",
+          "start": 0,
+          "end": 3,
+          "role": "hook"
+        },
+        {
+          "id": "b",
+          "start": 3,
+          "end": 8,
+          "role": "proof"
+        },
+        {
+          "id": "c",
+          "start": 8,
+          "end": 17,
+          "role": "body"
+        },
+        {
+          "id": "d",
+          "start": 17,
+          "end": 20,
+          "role": "cta"
+        }
+      ]
+    },
+    "expect": {
+      "alternatives.0.lead": "proof",
+      "alternatives.0.sequence.0.id": "b",
+      "alternatives.1.duration_sec": 20
+    }
+  },
+  {
+    "name": "alternate",
+    "input": {
+      "owned": true,
+      "duration": 20,
+      "goal": "Show how a creator plans a new edit",
+      "clips": [
+        {
+          "id": "b",
+          "start": 3,
+          "end": 8,
+          "role": "proof"
+        },
+        {
+          "id": "c",
+          "start": 8,
+          "end": 17,
+          "role": "body"
+        },
+        {
+          "id": "d",
+          "start": 17,
+          "end": 20,
+          "role": "cta"
+        }
+      ]
+    },
+    "expect": {
+      "alternatives.0.sequence.0.id": "c",
+      "alternatives.0.duration_sec": 17
+    }
+  },
+  {
+    "name": "invalid",
+    "input": {
+      "owned": true,
+      "duration": 20,
+      "goal": "Show how a creator plans a new edit",
+      "clips": [
+        {
+          "id": "a",
+          "start": 0,
+          "end": 3,
+          "role": "hook"
+        },
+        {
+          "id": "b",
+          "start": 1,
+          "end": 8,
+          "role": "proof"
+        },
+        {
+          "id": "c",
+          "start": 8,
+          "end": 17,
+          "role": "body"
+        },
+        {
+          "id": "d",
+          "start": 17,
+          "end": 20,
+          "role": "cta"
+        }
+      ]
+    },
+    "error": true
+  },
+  {
+    "name": "rights",
+    "input": {
+      "owned": false,
+      "duration": 20,
+      "goal": "Show how a creator plans a new edit",
+      "clips": [
+        {
+          "id": "a",
+          "start": 0,
+          "end": 3,
+          "role": "hook"
+        },
+        {
+          "id": "b",
+          "start": 3,
+          "end": 8,
+          "role": "proof"
+        },
+        {
+          "id": "c",
+          "start": 8,
+          "end": 17,
+          "role": "body"
+        },
+        {
+          "id": "d",
+          "start": 17,
+          "end": 20,
+          "role": "cta"
+        }
+      ]
+    },
+    "error": true
+  },
+  {
+    "name": "no_alternative",
+    "input": {
+      "owned": true,
+      "goal": "Review the proof",
+      "duration": 5,
+      "clips": [
+        {
+          "id": "a",
+          "start": 0,
+          "end": 3,
+          "role": "proof"
+        },
+        {
+          "id": "b",
+          "start": 3,
+          "end": 5,
+          "role": "cta"
+        }
+      ]
+    },
+    "error": true
+  }
+]

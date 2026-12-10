@@ -1,0 +1,30 @@
+{
+  "slides": [
+    {
+      "number": 1,
+      "role": "cover",
+      "text": "How to press a leaf"
+    },
+    {
+      "number": 2,
+      "role": "step",
+      "text": "Choose a dry, flat leaf."
+    },
+    {
+      "number": 3,
+      "role": "step",
+      "text": "Place it between two absorbent sheets."
+    },
+    {
+      "number": 4,
+      "role": "step",
+      "text": "Stack a heavy book on top."
+    },
+    {
+      "number": 5,
+      "role": "takeaway",
+      "text": "Check the sheets and replace them when damp."
+    }
+  ],
+  "note": "Check each step against the source and review the cover at phone size."
+}

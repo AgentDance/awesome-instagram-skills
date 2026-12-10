@@ -1,0 +1,92 @@
+{
+  "goal": "Show how a creator plans a new edit",
+  "baseline": [
+    {
+      "id": "a",
+      "start": 0,
+      "end": 3,
+      "role": "hook"
+    },
+    {
+      "id": "b",
+      "start": 3,
+      "end": 8,
+      "role": "proof"
+    },
+    {
+      "id": "c",
+      "start": 8,
+      "end": 17,
+      "role": "body"
+    },
+    {
+      "id": "d",
+      "start": 17,
+      "end": 20,
+      "role": "cta"
+    }
+  ],
+  "alternatives": [
+    {
+      "lead": "proof",
+      "sequence": [
+        {
+          "id": "b",
+          "start": 3,
+          "end": 8,
+          "role": "proof"
+        },
+        {
+          "id": "a",
+          "start": 0,
+          "end": 3,
+          "role": "hook"
+        },
+        {
+          "id": "c",
+          "start": 8,
+          "end": 17,
+          "role": "body"
+        },
+        {
+          "id": "d",
+          "start": 17,
+          "end": 20,
+          "role": "cta"
+        }
+      ],
+      "duration_sec": 20
+    },
+    {
+      "lead": "body",
+      "sequence": [
+        {
+          "id": "c",
+          "start": 8,
+          "end": 17,
+          "role": "body"
+        },
+        {
+          "id": "a",
+          "start": 0,
+          "end": 3,
+          "role": "hook"
+        },
+        {
+          "id": "b",
+          "start": 3,
+          "end": 8,
+          "role": "proof"
+        },
+        {
+          "id": "d",
+          "start": 17,
+          "end": 20,
+          "role": "cta"
+        }
+      ],
+      "duration_sec": 20
+    }
+  ],
+  "note": "Watch each transition for continuity and check that every claim keeps its original meaning."
+}

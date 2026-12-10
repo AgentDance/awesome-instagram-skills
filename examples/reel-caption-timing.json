@@ -1,0 +1,18 @@
+{
+  "cues": [
+    {
+      "number": 1,
+      "start_ms": 0,
+      "end_ms": 1750,
+      "text": "Mark the stitch."
+    },
+    {
+      "number": 2,
+      "start_ms": 2100,
+      "end_ms": 4600,
+      "text": "Pull the loop through."
+    }
+  ],
+  "srt": "1\n00:00:00,000 --> 00:00:01,750\nMark the stitch.\n\n2\n00:00:02,100 --> 00:00:04,600\nPull the loop through.\n",
+  "note": "Check the timing, line breaks and contrast against the final edit."
+}

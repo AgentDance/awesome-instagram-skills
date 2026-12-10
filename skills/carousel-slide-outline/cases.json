@@ -1,0 +1,63 @@
+[
+  {
+    "name": "sample",
+    "input": {
+      "owned": true,
+      "cover": "How to press a leaf",
+      "steps": [
+        "Choose a dry, flat leaf.",
+        "Place it between two absorbent sheets.",
+        "Stack a heavy book on top."
+      ],
+      "takeaway": "Check the sheets and replace them when damp."
+    },
+    "expect": {
+      "slides.0.text": "How to press a leaf",
+      "slides.3.role": "step",
+      "slides.4.text": "Check the sheets and replace them when damp."
+    }
+  },
+  {
+    "name": "alternate",
+    "input": {
+      "owned": true,
+      "cover": "How to press a leaf",
+      "steps": [
+        "Lay down paper.",
+        "Fold the corners."
+      ],
+      "takeaway": "Check the sheets and replace them when damp."
+    },
+    "expect": {
+      "slides.3.role": "takeaway",
+      "slides.1.text": "Lay down paper."
+    }
+  },
+  {
+    "name": "invalid",
+    "input": {
+      "owned": true,
+      "cover": "How to press a leaf",
+      "steps": [
+        "fold",
+        "fold"
+      ],
+      "takeaway": "Check the sheets and replace them when damp."
+    },
+    "error": true
+  },
+  {
+    "name": "rights",
+    "input": {
+      "owned": false,
+      "cover": "How to press a leaf",
+      "steps": [
+        "Choose a dry, flat leaf.",
+        "Place it between two absorbent sheets.",
+        "Stack a heavy book on top."
+      ],
+      "takeaway": "Check the sheets and replace them when damp."
+    },
+    "error": true
+  }
+]

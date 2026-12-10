@@ -1,0 +1,15 @@
+{
+  "owned": true,
+  "baseline_id": "edit-a",
+  "variant_ids": [
+    "edit-b",
+    "edit-c"
+  ],
+  "variable": "hook",
+  "metric": "views",
+  "observe_hours": [
+    24,
+    72,
+    168
+  ]
+}

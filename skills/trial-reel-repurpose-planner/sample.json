@@ -1,0 +1,31 @@
+{
+  "owned": true,
+  "duration": 20,
+  "goal": "Show how a creator plans a new edit",
+  "clips": [
+    {
+      "id": "a",
+      "start": 0,
+      "end": 3,
+      "role": "hook"
+    },
+    {
+      "id": "b",
+      "start": 3,
+      "end": 8,
+      "role": "proof"
+    },
+    {
+      "id": "c",
+      "start": 8,
+      "end": 17,
+      "role": "body"
+    },
+    {
+      "id": "d",
+      "start": 17,
+      "end": 20,
+      "role": "cta"
+    }
+  ]
+}
