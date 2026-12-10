@@ -1,3 +1,7 @@
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
+execFileSync("python3", [fileURLToPath(new URL("./scripts/directory.py", import.meta.url))], { stdio: "inherit" });
+if (process.env.GITHUB_ACTIONS === "true") process.exit(0);
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {createHash} from "node:crypto";

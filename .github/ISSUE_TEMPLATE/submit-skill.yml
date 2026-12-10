@@ -1,34 +1,36 @@
-name: Submit a skill or workflow
-description: Share a real, reproducible resource for Instagram creators
+name: Suggest a skill
+description: Suggest an existing upstream Agent Skill
 body:
   - type: input
     id: source
     attributes:
-      label: Original source URL
+      label: Exact upstream SKILL.md URL
     validations:
       required: true
   - type: input
-    id: version
+    id: docs
     attributes:
-      label: Commit SHA or released version
-    validations:
-      required: true
-  - type: input
-    id: license
-    attributes:
-      label: License and permitted redistribution (or link-only)
+      label: Repository or installation documentation URL
     validations:
       required: true
   - type: textarea
-    id: task
+    id: value
     attributes:
-      label: Task, inputs, outputs, test steps, limitations, attribution, and any conflict of interest
+      label: Instagram job and why it is useful
     validations:
       required: true
-  - type: checkboxes
-    id: rights
+  - type: textarea
+    id: trials
     attributes:
-      label: Rights
-      options:
-        - label: I have the right to submit any attached assets and have removed private information.
-          required: true
+      label: Trial Reels evidence (if any)
+      description: Link to the specific capability/section; distinguish native support and adjacent use.
+  - type: textarea
+    id: limitations
+    attributes:
+      label: License, dependencies, limitations and affiliation
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: Optional runtime test evidence
