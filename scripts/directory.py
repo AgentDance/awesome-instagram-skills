@@ -1,0 +1,124 @@
+"""Generate and check the public directory from reviewed, link-only records."""
+import argparse
+import datetime
+import json
+import re
+from collections import Counter
+from pathlib import Path
+
+CATEGORIES = ['Strategy & niche research', 'Profile & Instagram SEO', 'Ideas, hooks & scripts',
+              'Reels editing & repurposing', 'Captions & accessibility', 'Carousels & design',
+              'Stories & community', 'Publishing & scheduling', 'Analytics & experiments']
+STAGES = ['Plan & design trials', 'Prepare variants', 'Publish trials', 'Measure & iterate']
+META = 'https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/'
+WIDE = 'https://github.com/AgentDance/awesome-instagram-skills'
+TRIAL = 'https://github.com/AgentDance/awesome-trial-reels-skills'
+
+def validate(rows, view):
+    seen, blobs = set(), set()
+    for r in rows:
+        key = r['repo'] + '/' + r['skill_path']
+        ev = r['evidence']
+        base = f"https://github.com/{r['repo']}/blob/{ev['pinned_ref']}/"
+        if (not re.fullmatch(r'[\w.-]+/[\w.-]+', r['repo']) or '..' in r['skill_path'].split('/')
+                or not all(re.fullmatch('[a-f0-9]{40}', ev[k]) for k in ('pinned_ref','blob_sha'))
+                or r['source_url'] != base + r['skill_path'] or ev['url'] != r['source_url']
+                or not r['install_url'].startswith(base) or r['id'] != key
+                or r['canonical_id'] in seen or ev['blob_sha'] in blobs):
+            raise ValueError('Duplicate or inconsistent source: ' + key)
+        seen.add(r['canonical_id']); blobs.add(ev['blob_sha'])
+        if (r['state'] != 'listed' or r['origin'] != 'external' or r['distribution'] != 'link_only'
+                or r['repo'].lower().startswith('agentdance/')
+                or not all(r.get(k) for k in ['reviewer','author','requirements','summary','license','name','family'])
+                or r['runtime_status'] not in ('not_tested','not_applicable')):
+            raise ValueError('Incomplete editorial evidence: ' + key)
+        datetime.date.fromisoformat(r['reviewed_at'])
+        if r['kind'] == 'agent-skill':
+            if not r['skill_path'].endswith('SKILL.md') or r['wide_category'] not in CATEGORIES:
+                raise ValueError('Invalid skill path or category: ' + key)
+        elif r['kind'] != 'collection' or view == 'trial':
+            raise ValueError('Invalid collection: ' + key)
+        if r['trial_level'] not in ('native','aware','supporting','none'):
+            raise ValueError('Invalid trial level: ' + key)
+        if r['trial_level'] != 'none':
+            if r['trial_stage'] not in STAGES or not r['trial_reason']:
+                raise ValueError('Missing trial evidence: ' + key)
+        elif view == 'trial':
+            raise ValueError('General entry in the Trial Reels view: ' + key)
+    if not rows or not any(r['trial_level']=='native' for r in rows):
+        raise ValueError('Empty directory or missing trial-native skills')
+
+def anchor(title):
+    return re.sub('[^a-z0-9 -]', '', title.lower()).replace(' ', '-')
+
+def nav(titles):
+    return ' · '.join(f'[{t}](#{anchor(t)})' for t in titles)
+
+def source(r):
+    return f"[{r['name']}]({r['source_url']})"
+
+def entries(rows, specialized=False):
+    parts=[]
+    for r in sorted(rows,key=lambda r:(STAGES.index(r['trial_stage']) if specialized else 0,r['name'].casefold())):
+        license_link = f"[{r['license']}]({r['license_url']})" if r.get('license_url') else 'license unconfirmed'
+        text=r['trial_reason'] if specialized and r['trial_level'] in ('supporting','aware') else r['summary']
+        parts.append(f"- **{source(r)}** — {text} {r['requirements']}<br>\n  {r['author']} · [Upstream setup]({r['install_url']}) · {license_link}")
+    return '\n'.join(parts)
+
+def render(rows,view):
+    validate(rows,view)
+    skills=[r for r in rows if r['kind']=='agent-skill']
+    by_name={r['name']:source(r) for r in skills}
+    levels=Counter(r['trial_level'] for r in skills)
+    checked=max(r['checked_at'] for r in rows)
+    if view=='wide':
+        collections=[r for r in rows if r['kind']=='collection']
+        parts=['# Awesome Instagram Skills',
+               f'**{len(skills)} third-party Agent Skills** for Instagram creators and the people who work with them. Find the original instructions for a specific job, from planning a Story to reading a retention graph.',
+               f"**Try a task** · Rewrite a bio with {by_name['IG Profile']} · Storyboard a swipe post with {by_name['Carousel Writer']} · Review client results with {by_name['Client Report']}.",
+               nav(['Collections']+CATEGORIES),f'For testing edits with non-followers, browse [Awesome Trial Reels Skills]({TRIAL}).',
+               '## Collections',f'{len(collections)} starting points for exploring a whole suite. The individual count above excludes collections.',
+               '\n'.join(f"- **{source(r)}** — {r['summary']} {r['author']}." for r in collections)]
+        for title in CATEGORIES:
+            group=[r for r in skills if r['wide_category']==title]
+            if group: parts.extend(['## '+title,entries(group)])
+    else:
+        parts=['# Awesome Trial Reels Skills',
+               'Choose a meaningful change to an existing Reel, publish it as a trial and decide what deserves a second cut. The links go directly to the people who wrote the skills.',
+               f"**Start with your next step** · Make variants with {by_name['OpenGrowth Trial Reels']} · Publish through {by_name['Trial Post']} · Compare hooks with {by_name['Reel Scorecard']}.",
+               nav(['Trial-native skills','Trial-aware skills','Supporting skills','Workflow','Platform references']),
+               f"**{levels['native']} trial-native · {levels['aware']} trial-aware · {levels['supporting']} supporting.** For profiles, Stories and carousels, see [Awesome Instagram Skills]({WIDE}).",
+               '## Trial-native skills','These sources implement a trial setting, create specifically designed trial variants, or make decisions from trial observations. Choose by the stage you need.']
+        for stage in STAGES:
+            group=[r for r in skills if r['trial_level']=='native' and r['trial_stage']==stage]
+            if group:parts.extend(['### '+stage,entries(group,True)])
+        parts.extend(['## Trial-aware skills','Broader skills with an explicit trial-testing step in their instructions.',entries([r for r in skills if r['trial_level']=='aware'],True),
+                      '## Supporting skills','Use these for one step. For a trial publication use a source in the trial-native section.'])
+        for stage in STAGES:
+            group=[r for r in skills if r['trial_level']=='supporting' and r['trial_stage']==stage]
+            if group:parts.extend(['### '+stage+' — supporting',entries(group,True)])
+        parts.extend(['## Workflow',
+            '1. **Check eligibility.** Look for the Trial option on the intended account. Choose a question a cold audience can answer, such as whether the opening shot makes the action clear.\n'
+            '2. **Choose the source.** Use footage you own or have permission to edit. Keep a baseline export and note the source timecodes.\n'
+            '3. **Change one thing.** For a hook test, keep the body, duration, sound and caption fixed. Give each version an ID before exporting. Watch the transition into the shared body.\n'
+            '4. **Confirm trial mode.** Check the destination and choose manual or automatic sharing deliberately. Record the post ID, time and requested mode. A provider receipt alone cannot tell you that Instagram later shared it with followers.\n'
+            '5. **Compare like with like.** Take both measurements at the same elapsed age and from the same source. Record views, watch time and the metric you chose in advance. Leave missing values blank.\n'
+            '6. **Decide and repeat.** Check actual status in Instagram. If one opening merits a wider release, use the account’s sharing controls. Carry the winning idea into another owned clip and see whether the observation repeats.',
+            '## Platform references',f'[Meta’s introduction to Trial Reels]({META}) explains non-follower distribution and sharing with everyone. [Zernio’s Instagram documentation](https://docs.zernio.com/platforms/instagram) covers account and connector prerequisites. Both are platform references.'])
+    parts.extend(['## About this directory',
+        f'Last source review **{checked}**. Entries link to the reviewed upstream revision and setup instructions. Review covered source and documentation. Installation, connector charges and live publishing were not tested. See the [catalog evidence](data/directory.json) and [selection and update process](CONTRIBUTING.md).',
+        f'Maintained by [ReelTrials](https://reeltrials.com/), which develops Trial Reels automation.'])
+    return '\n\n'.join(parts)+'\n'
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--write',action='store_true')
+    args=parser.parse_args()
+    root=Path(__file__).resolve().parents[1]
+    data=json.loads((root/'data/directory.json').read_text())
+    result=render(data['records'],data['view'])
+    file=root/'README.md'
+    if args.write:file.write_text(result)
+    elif file.read_text()!=result:raise SystemExit('README differs from the reviewed catalog')
+    print('Validated',len(data['records']),'reviewed records and README')
+if __name__=='__main__':main()

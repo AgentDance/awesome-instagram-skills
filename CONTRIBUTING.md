@@ -1,0 +1,12 @@
+# Suggest a resource
+
+Open the **Suggest a skill** issue form. Link to the original instruction file and the author’s setup guide. Describe one Instagram task, required services, account permissions and any costs you know about. Disclose your relationship to the project. For Trial Reels, point to the exact step that prepares variants, requests trial distribution or interprets trial results.
+
+## How submissions become listings
+
+1. An editor reads the upstream instructions, installation notes and license at a pinned revision. Skills with a useful documented Instagram workflow can be listed without a runtime test. Docs, prompts, connectors and collections have separate roles.
+2. We trace forks and bundled copies to the original author. A fork-specific capability can earn a separate entry. Third-party content stays upstream under its own terms. We decline copied catalogs, unapproved scraping, artificial engagement and duplicate-post evasion.
+3. The maintainer updates the shared reviewed catalog and regenerates each applicable view in a pull request. CI checks the data and the exact README projection. To check a public checkout locally, use `python3 scripts/directory.py`. To regenerate a proposed projection, use `python3 scripts/directory.py --write`.
+4. The weekly upstream review compares source blobs on the current default branches and looks for new source repositories. Its JSON queue is for editors. A changed file, a missing page or a transient access error requires review before an entry changes. Run `python3 scripts/recheck.py` for the same report. A source change stays pinned until reviewed.
+
+Suggest removals or corrections through Issues. Include the affected URL and what changed. A maintainer reviews both directories when a shared source changes. Use the private contact route in SECURITY.md for sensitive reports.
