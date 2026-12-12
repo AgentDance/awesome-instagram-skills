@@ -352,8 +352,13 @@ Copy the example configuration into your own project and keep account credential
 [Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/series-planner/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
 
 - Start at `skills/series-planner/SKILL.md`
+- [`skills/content-plan/SKILL.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/content-plan/SKILL.md)
+- [`skills/polish/scripts/polish.py`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/polish/scripts/polish.py)
+- [`skills/polish/scripts/rules.json`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/polish/scripts/rules.json)
 - [`skills/instagram-playbook/algorithm.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/algorithm.md)
 - [`skills/instagram-playbook/hooks.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/hooks.md)
+
+Use the content-plan columns for the first four weeks. Keep the scorer beside rules.json. The Skill writes cover notes. You create the artwork.
 
 ### Shortform Strategy
 

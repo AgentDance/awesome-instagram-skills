@@ -1,4 +1,4 @@
-# Fourteen Instagram tasks to try offline
+# Fifteen Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -243,3 +243,24 @@ python3 -B skills/polish/scripts/polish.py hooks.txt --mode hook
 | Shaky to steady without a tripod. | 40 | Compare the same framing before and after |
 
 Try adding “Hey guys, here are 3 ways to steady your phone.” on a separate line. The greeting triggers a score of 5. The script uses wording rules and has no audience data. For the two tied lines, keep the same tutorial after each opening. Compare three-second hold at the same observation age, then check whether viewers saved the tutorial.
+
+## Plan a ten-part series
+
+[Get Series Planner by Fliqr AI](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/series-planner/SKILL.md) · [Companion files](downloads.md#series-planner) · [Two worked plans as CSV](series.csv)
+
+> I teach Instagram bio rewrites on Tuesdays at 7 PM Eastern. Use Series Planner to draft ten episodes. Fix one thing at a time. Give each episode an opening line and a distinct edit. Put four episodes on a weekly calendar and leave six in reserve. Plan only.
+
+Try **Bio Clinic**. Open every Reel with the name and a large episode number. Show the line, make one change and compare the two versions.
+
+| Tuesday | Episode | Edit to demonstrate |
+| --- | --- | --- |
+| 1 | First line | Turn a list of titles into a promise to one reader. |
+| 2 | Link | Replace “Click here” with the destination. |
+| 3 | Offer | Replace a service label with the deliverable. |
+| 4 | Proof | Replace “expert” with a credential you can verify. |
+
+For episode 2, try “Why does your bio send people nowhere?” The pinned checker scores that line 78/100. To reproduce it, save the sentence alone in a UTF-8 file named `line.txt` at the repository root. Review the Python script first, then run `python3 -B skills/polish/scripts/polish.py line.txt --mode hook`. The score checks wording. It cannot predict views.
+
+For a visual variation, filter the CSV to **Reel Rescue**. Use the Skill’s cover notes to draw a blue cover with a white title and large lime number. Change the topic from Audio to Pacing to Captions. At thumbnail size, can you find part three without reading the topic?
+
+Check the calendar against your actual capacity. Four slots and six spare ideas should account for all ten episodes. Leave any archive keyword or messaging setup disconnected during this exercise.
