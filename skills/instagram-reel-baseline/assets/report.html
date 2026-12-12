@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Reel views · @@title@@</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f4ef;color:#192b32;margin:0;font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:948px;margin:auto;padding:clamp(14px,4vw,44px);overflow-wrap:anywhere}header{padding:clamp(18px,3vw,32px);border-radius:20px;background:#12333b;color:#fff}
+header div:first-child,h2{text-transform:uppercase;font-weight:700;font-size:13px;letter-spacing:.09em}header div:first-child,.stat{color:#ccf59c}
+h1{font:normal clamp(34px,5vw,52px)/1.08 Georgia,serif;margin:12px 0}.stat{font-size:clamp(25px,3vw,32px);font-weight:650}
+p{margin:9px 0}header p:last-child{padding-top:14px;border-top:1px solid #5d7779;margin:15px 0 0}
+aside{padding:16px 4px;font-size:14px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+section{background:white;border:1px solid #d2d9d3;padding:18px;border-radius:16px}section:last-child{--bar:#00735a}h2{margin:0;color:#52646b}
+strong{display:block;font-size:22px;padding:6px 0 12px;border-bottom:1px solid #d2d9d3}ol{list-style:none;padding:0;margin:0}
+ol li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin-top:12px;align-items:start;font-size:15px;break-inside:avoid}
+span,b{min-width:0}small{color:#52646b;white-space:nowrap}.typical{color:#006349;font-weight:600;display:block;white-space:normal}em,.track{grid-column:1/-1}em{color:#a02a1c;font-size:14px}
+.track{height:7px;background:#eef1ef;border-radius:5px}i{display:block;height:100%;background:var(--bar,#657990);border-radius:5px}
+footer{font-size:14px;color:#43555c;margin-top:16px}summary{cursor:pointer;font-weight:650}li::marker{color:#f5ce89}
+@media(max-width:640px){.pair{grid-template-columns:minmax(0,1fr)}section{padding:15px}small{display:block}ol li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}b{text-align:right}}
+@media print{body,header{background:white;color:#111}header{padding:0}header div:first-child,.stat{color:#111}.pair{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:0}h1{font-size:32px}}
+</style></head><body><main>
+<header><div>Instagram Reels · View comparison</div><h1>@@title@@</h1>@@headline@@<p>@@advice@@</p></header>
+<aside>Anchor <b>@@anchor@@</b> · Published @@when@@ UTC<br>@@meta@@</aside>
+<div class="pair">@@panels@@</div>
+<footer><p>Set aside · @@notes@@</p>
+<details><summary>How the comparison works</summary>
+<p>Each source contributes its earliest publication. The anchor and its other cuts stay out. Before the anchor, the entire planned measurement window must finish before publication. The nearest originals on each side are fixed before reading their counts.</p>
+<p>Closest to median marks typical examples for a creative review. All ties are included. Bars share a scale. Dates are in UTC. The sensitivity range covers every choice of one original removed from each side. It has no statistical confidence level. Two groups alone cannot establish what caused a change.</p></details>
+</footer></main></body></html>

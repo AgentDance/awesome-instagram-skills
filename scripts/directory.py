@@ -82,6 +82,7 @@ def render(rows,view):
                '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
                '## Original skills by ReelTrials',
                'These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. All work offline with Python 3.10+.',
+               '- [Reel Baseline](skills/instagram-reel-baseline/SKILL.md) · Compare typical views before and after a breakout Reel. Exclude its variants, inspect representative originals and test how much one omission per side matters.\n'
                '- [Comment DM Audit](skills/instagram-comment-dm-audit/SKILL.md) · Check Manychat Runs and Sends or match keyword comments to the actual resources sent for each Reel. Works offline.\n'
                '- [Collab Report](skills/instagram-collab-report/SKILL.md) · Reconcile creator and brand snapshots of shared posts. Count each post once and separate attributed follows from account growth.\n'
                '- [Trial Hook Review](skills/instagram-trial-hook-review/SKILL.md) · Compare skip rate and watch time for two matched openings at one checkpoint. See how display precision affects the decision.\n'
@@ -106,6 +107,7 @@ def render(rows,view):
                '- [Reel View Check](skills/instagram-reel-view-check/SKILL.md) · Check Instagram, Facebook and combined views without double-counting a cross-post. Start with the [CSV template](skills/instagram-reel-view-check/assets/views.csv).\n'
                '- [Cover Crop Check](skills/instagram-cover-crop-check/SKILL.md) · Preview a cover in several shapes and calculate how far to move a title to keep it visible. Requires Pillow 10.1+.',
                '## Choose a workflow',
+               f"- **Review the posts after a breakout.** Check the before and after medians with [Reel Baseline](skills/instagram-reel-baseline/SKILL.md). Inspect typical examples with {by_name['Ootto Reel Analyzer']}. Plan the next test using [Trial Checkpoints](skills/instagram-trial-checkpoints/SKILL.md).",
                f"- **Check a resource link on a Reel.** Plan the keyword with {by_name['CommentKeyword CTA']}. For Manychat, check a newly published trial with {by_name['Manychat Trial Trigger']}. Compare the promised links and message records with [Comment DM Audit](skills/instagram-comment-dm-audit/SKILL.md).",
                f"- **Report a creator partnership.** Agree on metrics with {by_name['Ootto Partnership Review']}. Check the source reports with {by_name['Instagram Insights Verifier']}. Reconcile shared posts with [Collab Report](skills/instagram-collab-report/SKILL.md).",
                f"- **Compare two openings.** Plan a test with {by_name['Setor Reels']}. Check both files with [Reel Variant Check](skills/instagram-reel-variant-check/SKILL.md). Record each snapshot with [Trial Checkpoints](skills/instagram-trial-checkpoints/SKILL.md) and use [Trial Hook Review](skills/instagram-trial-hook-review/SKILL.md) to decide what to retest.",

@@ -4,6 +4,8 @@ Select Open instructions to inspect its pinned instructions on GitHub. The ZIP l
 
 These are selected companions. Keep the folder structure intact. Review scripts, service permissions and the author’s terms before use. A file check does not establish runtime compatibility or rights to reuse embedded media.
 
+For [Creator Crew](#creator-crew-setup), extract the source ZIP once. Keep the full `skills/crew/` folder beside each chosen `skills/insta-*/` folder. The shared Python entry point imports modules from `bin/crewlib/` and uses files in `data/`. Review the local profile and log settings before setup.
+
 ### Action Cam to Story
 
 [Open instructions](https://github.com/DanySK/skill-action-cam-timelapse-to-story/blob/3a9be1d8bcff4e112d128c659c7865d4707cca31/SKILL.md) · [Source ZIP](https://codeload.github.com/DanySK/skill-action-cam-timelapse-to-story/zip/3a9be1d8bcff4e112d128c659c7865d4707cca31) · [Terms](https://github.com/DanySK/skill-action-cam-timelapse-to-story/blob/3a9be1d8bcff4e112d128c659c7865d4707cca31/LICENSE)
@@ -355,6 +357,125 @@ Use the shared safety and connector guides even when working from a paste.
 - [`influencer/activate/content-amplifier/references/atom-extraction.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/activate/content-amplifier/references/atom-extraction.md)
 - [`influencer/activate/content-amplifier/references/templates.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/activate/content-amplifier/references/templates.md)
 
+### Creator Crew Captions
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-caption/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-caption/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+
+### Creator Crew Carousel
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-carousel/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-carousel/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+- [`skills/crew/bin/crewlib/slides.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crewlib/slides.py)
+
+### Creator Crew Comment Drafts
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-comment/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-comment/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+
+### Creator Crew DM Drafts
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-dm/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-dm/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+
+### Creator Crew Niche Selection
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-niche/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-niche/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+
+### Creator Crew Performance Review
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-review/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-review/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+- [`skills/crew/bin/crewlib/data.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crewlib/data.py)
+
+### Creator Crew Profile Review
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-profile/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-profile/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+- [`skills/insta-profile/rubric.json`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-profile/rubric.json)
+
+### Creator Crew Reel Script
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-reel/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-reel/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+
+### Creator Crew Reply Queue
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-replies/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-replies/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+
+### Creator Crew Repurpose
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-repurpose/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-repurpose/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+- [`skills/crew/bin/crewlib/media.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crewlib/media.py)
+
+### Creator Crew Setup
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/crew/SKILL.md`
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+- [`skills/crew/data/hooks.json`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/data/hooks.json)
+- [`skills/crew/data/lexicon/en.json`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/data/lexicon/en.json)
+- [`skills/crew/data/shot-prompts.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/data/shot-prompts.md)
+
+### Creator Crew Story Sequence
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-story/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-story/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+
+### Creator Crew Trends
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-trends/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-trends/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+- [`skills/crew/bin/crewlib/data.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crewlib/data.py)
+
+### Creator Crew Weekly Plan
+
+[Open instructions](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/insta-plan/SKILL.md) · [Source ZIP](https://codeload.github.com/Dhawansumit/creator-crew-instagram/zip/d473310faf106353c31f6aa0d719a874836e5b87) · [Terms](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/LICENSE)
+
+- Start at `skills/insta-plan/SKILL.md`
+- [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
+- [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
+
 ### Creator OS Reel Variations
 
 [Open instructions](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/.claude/skills/creator-reel/SKILL.md) · [Source ZIP](https://codeload.github.com/CamiloRincon96/creator-os/zip/a62c2365bc9be87e2a76f489c2e56fba9eb3da27) · [Terms](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/LICENSE)
@@ -577,6 +698,13 @@ The footage preparation script lives in footage-ingest. Keep the sibling tools t
 
 - Start at `skills/instagram-organic-growth/SKILL.md`
 - [`skills/meta-ads-video-reels/SKILL.md`](https://github.com/gmmh1/claude-paid-media-skills/blob/ee19e8e51d170fb36b1e0aa1de4c76860254e8bf/skills/meta-ads-video-reels/SKILL.md)
+
+### Groundsocial Outlier Finder
+
+[Open instructions](https://github.com/groundsocial/groundsocial-skills/blob/dddc8c291896956b83855c55a04e1d030cb7f974/skills/viral-outlier-finder/SKILL.md) · [Source ZIP](https://codeload.github.com/groundsocial/groundsocial-skills/zip/dddc8c291896956b83855c55a04e1d030cb7f974) · [Terms](https://github.com/groundsocial/groundsocial-skills/blob/dddc8c291896956b83855c55a04e1d030cb7f974/LICENSE)
+
+- Start at `skills/viral-outlier-finder/SKILL.md`
+- [`README.md`](https://github.com/groundsocial/groundsocial-skills/blob/dddc8c291896956b83855c55a04e1d030cb7f974/README.md)
 
 ### Growth Audit
 
@@ -1211,6 +1339,13 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `skills/collab-outreach/SKILL.md`
 - [`skills/dm-script-writer/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/dm-script-writer/SKILL.md)
 
+### Ootto Content Research
+
+[Open instructions](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/content-research/SKILL.md) · [Source ZIP](https://codeload.github.com/Ootto-AI/claude-content-skills/zip/691875ac3eafaf84ec0bdb0283728c85d2cb3413) · [Terms](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/LICENSE)
+
+- Start at `skills/content-research/SKILL.md`
+- [`skills/reel-analyzer/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/reel-analyzer/SKILL.md)
+
 ### Ootto Partnership Review
 
 [Open instructions](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/influencer-partnerships/SKILL.md) · [Source ZIP](https://codeload.github.com/Ootto-AI/claude-content-skills/zip/691875ac3eafaf84ec0bdb0283728c85d2cb3413) · [Terms](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/LICENSE)
@@ -1218,6 +1353,14 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `skills/influencer-partnerships/SKILL.md`
 - [`skills/campaign-brief/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/campaign-brief/SKILL.md)
 - [`skills/utm-campaign-plan/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/utm-campaign-plan/SKILL.md)
+
+### Ootto Reel Analyzer
+
+[Open instructions](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/reel-analyzer/SKILL.md) · [Source ZIP](https://codeload.github.com/Ootto-AI/claude-content-skills/zip/691875ac3eafaf84ec0bdb0283728c85d2cb3413) · [Terms](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/LICENSE)
+
+- Start at `skills/reel-analyzer/SKILL.md`
+- [`skills/reel-scripter/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/reel-scripter/SKILL.md)
+- [`skills/viral-hook-writer/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/viral-hook-writer/SKILL.md)
 
 ### OpenCut Subtitles
 
@@ -1579,6 +1722,22 @@ Copy the example configuration into your own project and keep account credential
 - Start at `skills/scenario-caption-studio/SKILL.md`
 - [`README.md`](https://github.com/scenario-labs/skills/blob/a0dcdb3e8fddec61804d28351c930729b98ea398/README.md)
 
+### ScrapeAtlas Competitor Review
+
+[Open instructions](https://github.com/ScrapeAtlas/social-media-agent-skills/blob/025861c13538eb9c9ba7124ebe59c0d835b4b27d/skills/competitor-content-research/SKILL.md) · [Source ZIP](https://codeload.github.com/ScrapeAtlas/social-media-agent-skills/zip/025861c13538eb9c9ba7124ebe59c0d835b4b27d) · [Terms](https://github.com/ScrapeAtlas/social-media-agent-skills/blob/025861c13538eb9c9ba7124ebe59c0d835b4b27d/LICENSE)
+
+- Start at `skills/competitor-content-research/SKILL.md`
+- [`skills/scrapeatlas/SKILL.md`](https://github.com/ScrapeAtlas/social-media-agent-skills/blob/025861c13538eb9c9ba7124ebe59c0d835b4b27d/skills/scrapeatlas/SKILL.md)
+- [`skills/scrapeatlas/references/research-method.md`](https://github.com/ScrapeAtlas/social-media-agent-skills/blob/025861c13538eb9c9ba7124ebe59c0d835b4b27d/skills/scrapeatlas/references/research-method.md)
+- [`skills/scrapeatlas-setup/SKILL.md`](https://github.com/ScrapeAtlas/social-media-agent-skills/blob/025861c13538eb9c9ba7124ebe59c0d835b4b27d/skills/scrapeatlas-setup/SKILL.md)
+
+### ScrapeCreators Post Finder
+
+[Open instructions](https://github.com/ScrapeCreators/social-media-research-skills/blob/20905eda7cf7f77c806479e74f0cc7f98be41258/skills/outlier-post-finder/SKILL.md) · [Source ZIP](https://codeload.github.com/ScrapeCreators/social-media-research-skills/zip/20905eda7cf7f77c806479e74f0cc7f98be41258) · [Terms](https://github.com/ScrapeCreators/social-media-research-skills/blob/20905eda7cf7f77c806479e74f0cc7f98be41258/LICENSE)
+
+- Start at `skills/outlier-post-finder/SKILL.md`
+- [`README.md`](https://github.com/ScrapeCreators/social-media-research-skills/blob/20905eda7cf7f77c806479e74f0cc7f98be41258/README.md)
+
 ### Series Planner
 
 [Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/series-planner/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
@@ -1877,6 +2036,15 @@ Run each Python builder in a separate, freshly created output directory. Both re
 - Start at `skills/utm-attribution-strategy/SKILL.md`
 - [`skills/utm-attribution-strategy/EXAMPLES.md`](https://github.com/thatrebeccarae/claude-marketing/blob/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2/skills/utm-attribution-strategy/EXAMPLES.md)
 - [`skills/utm-attribution-strategy/REFERENCE.md`](https://github.com/thatrebeccarae/claude-marketing/blob/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2/skills/utm-attribution-strategy/REFERENCE.md)
+
+### Video Agent Outliers
+
+[Open instructions](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/outliers/SKILL.md) · [Source ZIP](https://codeload.github.com/Melvynx/video-agent-skills/zip/ac7a3025ac407be3c00ce777e5e08bf7eca1f136) · [Terms](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/LICENSE)
+
+- Start at `skills/outliers/SKILL.md`
+- [`skills/outliers/references/discovery.md`](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/outliers/references/discovery.md)
+- [`skills/studio-script/references/hooks.md`](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/studio-script/references/hooks.md)
+- [`skills/studio-setup/SKILL.md`](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/studio-setup/SKILL.md)
 
 ### Video Agent Reel Editor
 
