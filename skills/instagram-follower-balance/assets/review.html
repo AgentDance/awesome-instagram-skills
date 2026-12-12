@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Instagram follower balance</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:#f4f4ee;color:#22273b;font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:auto;padding:clamp(14px,4vw,42px);overflow-wrap:anywhere}
+header{background:#262453;color:#fffdf6;padding:clamp(20px,4vw,36px);border-radius:22px}
+.top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header .top{justify-content:space-between;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:bold;color:#cfcffb}
+mark{border-radius:7px;background:#ffdfc4;color:#713314;font-size:13px;padding:4px 9px}
+header small{color:#dedff7}header .top b{color:white;letter-spacing:.04em}
+h1{font-size:clamp(31px,5vw,48px);line-height:1.05;letter-spacing:-.04em;max-width:20ch;margin:26px 0 15px}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.03em;margin:32px 0 8px}
+p{max-width:70ch;color:#515668;font-size:15px;margin:6px 0 14px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.cards div{border-top:1px solid #5f5d84;padding:14px 0 0;font-size:15px}
+strong{display:block;font-size:clamp(28px,4vw,38px);color:#c6f3a0;letter-spacing:-.03em;line-height:1.15;margin:4px 0}
+small{display:block;font-size:13px}
+article,details{background:#fff;border:1px solid #e2e2da;border-radius:16px;padding:clamp(15px,3vw,24px);margin-top:10px;break-inside:avoid}
+.dates{font-size:14px;color:#535971;margin-top:5px}
+.grid{display:grid;grid-template-columns:1.5fr repeat(5,1fr);gap:10px;font-size:13px;color:#55596b;margin-top:16px}
+.grid b{display:block;font-size:17px;color:#22273b}
+.bars{margin-top:14px;display:grid;gap:4px;background:linear-gradient(to bottom,#f3f3f5 0 7px,white 7px 11px,#f3f3f5 11px);border-radius:6px}
+.bars i{display:block;height:7px;border-radius:5px;background:#117065}
+.bars i+i{background:#c25528}
+.reel{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.reel strong{flex-shrink:0;max-width:58%;font-size:26px;color:#262453}.reel small{color:#515668;margin-top:4px}
+.legend{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:600}
+.legend span:first-child{color:#117065}.legend span+span{color:#a9421a}
+details{margin-top:26px}summary{cursor:pointer;font-weight:700}
+pre{white-space:pre-wrap;font:15px/1.6 system-ui,sans-serif;overflow-wrap:anywhere;margin-bottom:0}
+footer{font-size:13px;color:#515668;margin-top:20px}
+@media(max-width:760px){.grid{grid-template-columns:1.5fr 1fr 1fr}}
+@media(max-width:610px){.cards{grid-template-columns:1fr;gap:9px}.cards div{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px;padding-top:7px}.cards small{grid-column:span 2}h1{margin-top:18px}.cards strong{font-size:26px}.grid{font-size:12px}.grid b{font-size:15px}}
+@media print{body{background:white}main{padding:0}header{background:white;color:#22273b;padding:0}header .top,header .top b,header small,strong{color:#22273b}details{display:none}}
+</style>
+</head><body><main>
+<header><div class="top">Instagram / Followers <b>@@state@@</b></div>
+<h1>@@title@@</h1><small>@@window@@</small>
+<div class="cards">@@cards@@</div></header>
+<h2>Account activity</h2>
+<p>Each interval shows the change in the account count alongside reported events. Check the account, exact cutoffs and metric definitions before explaining a difference.</p>
+<div class="legend"><span>━ Follows</span><span>━ Unfollows</span></div>
+<p>The bars compare counts. Longer intervals can include more activity. A dash means unavailable.</p>
+@@rows@@
+<section @@hide@@>
+<h2>Follows credited to Reels</h2>
+<p>Changes in cumulative credits between the two outer cutoffs. Keep these figures separate from the account balance. They cannot tell you which followers remained or left.</p>
+@@credits@@
+</section>
+<details><summary>Report wording</summary><pre>@@text@@</pre></details>
+<footer>Prepared offline. Results depend on the supplied snapshots. A discrepancy alone cannot identify a platform error or account removal.</footer>
+</main></body></html>

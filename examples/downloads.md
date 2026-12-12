@@ -1130,6 +1130,15 @@ Review permissions and metric definitions before making any live requests.
 - Start at `skills/instagram-post-builder/SKILL.md`
 - [`README.md`](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/README.md)
 
+### Instagram Presence Plan
+
+[Open instructions](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/platforms/platform-instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/peterbamuhigire/social-media-skills/zip/d581aaf168fac6bb9cfafcd9585e8a30e78f7518) · [Terms](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/LICENSE)
+
+- Start at `skills/platforms/platform-instagram/SKILL.md`
+- [`skills/platforms/platform-instagram/references/grid-and-visual-system.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/platforms/platform-instagram/references/grid-and-visual-system.md)
+- [`skills/platforms/platform-instagram/references/growth-diagnosis-and-experiments.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/platforms/platform-instagram/references/growth-diagnosis-and-experiments.md)
+- [`skills/platforms/platform-instagram/references/instagram-format-discovery-and-sales-method.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/platforms/platform-instagram/references/instagram-format-discovery-and-sales-method.md)
+
 ### Instagram Publishing Playbook
 
 [Open instructions](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/skills/social-instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/Muvon/octomind-tap/zip/4c383854b4ec2fdf7694e91adb0c6350ae95b53b) · [Terms](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/LICENSE)
@@ -1370,6 +1379,12 @@ Review permissions and metric definitions before making any live requests.
 - [`plugins/ai-editor/skills/cut/references/shapes.md`](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/plugins/ai-editor/skills/cut/references/shapes.md)
 
 The span format guide lives under cut. Use your own project files for the edit.
+
+### Nova Monthly Report
+
+[Open instructions](https://github.com/nazlicancaglar/nova-workflow/blob/d627149ce31f6f50f50de0c400f190b1995c0bd3/skills/document-production/monthly-report/SKILL.md) · [Source ZIP](https://codeload.github.com/nazlicancaglar/nova-workflow/zip/d627149ce31f6f50f50de0c400f190b1995c0bd3) · [Terms](https://github.com/nazlicancaglar/nova-workflow/blob/d627149ce31f6f50f50de0c400f190b1995c0bd3/LICENSE)
+
+- Start at `skills/document-production/monthly-report/SKILL.md`
 
 ### Nuzky Edit
 
@@ -1921,6 +1936,23 @@ Copy the example configuration into your own project and keep account credential
 
 - Start at `skills/sponsorship-pitch/SKILL.md`
 - [`README.md`](https://github.com/m-binimran/creator-pack/blob/07052a3b47cd6dba976417419be9f8dffc639d95/README.md)
+
+### Statur Social Analytics
+
+[Open instructions](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/SKILL.md) · [Source ZIP](https://codeload.github.com/lkorczowski/content-strategist-AI-cookbook/zip/6ad39c9171ddd414b55c5e68c68f023e486a53a7) · [Terms](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/LICENSE)
+
+- Start at `skills/statur-social-analytics/SKILL.md`
+- [`skills/statur-social-analytics/references/queries.md`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/references/queries.md)
+- [`skills/statur-social-analytics/references/routes.md`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/references/routes.md)
+- [`skills/statur-social-analytics/references/schema.md`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/references/schema.md)
+- [`skills/statur-social-analytics/sample/README.md`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/sample/README.md)
+- [`skills/statur-social-analytics/sample/accounts.csv`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/sample/accounts.csv)
+- [`skills/statur-social-analytics/sample/formats.csv`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/sample/formats.csv)
+- [`skills/statur-social-analytics/sample/raw/2026-10-20_tiktok_examplecompetitor_videos.csv`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/sample/raw/2026-10-20_tiktok_examplecompetitor_videos.csv)
+- [`skills/statur-social-analytics/sample/raw/2026-10-20_tiktok_examplefounder_daily.csv`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/sample/raw/2026-10-20_tiktok_examplefounder_daily.csv)
+- [`skills/statur-social-analytics/sample/raw/2026-10-20_tiktok_examplefounder_videos.csv`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/sample/raw/2026-10-20_tiktok_examplefounder_videos.csv)
+- [`skills/statur-social-analytics/scripts/analytics.py`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/scripts/analytics.py)
+- [`skills/statur-social-analytics/scripts/proof.py`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-social-analytics/scripts/proof.py)
 
 ### Statur Video Post-Mortem
 

@@ -83,6 +83,7 @@ def render(rows,view):
                '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
                '## Original skills by ReelTrials',
                'These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. All work offline with Python 3.10+.',
+               '- [Follower Balance](skills/instagram-follower-balance/SKILL.md) · Check why Reel follows and profile growth can differ. Reconcile account totals and spot gaps in daily reports.\n'
                '- [Reel Retention](skills/instagram-reel-retention/SKILL.md) · See whether an opening still leads after the transition. Step through two local cuts alongside the retention readings.\n'
                '- [Insights Clock](skills/instagram-insights-clock/SKILL.md) · Translate follower activity times across time zones, compare uncertain chart labels and export verified test slots to a calendar.\n'
                '- [Reel Series Index](skills/instagram-reel-series-index/SKILL.md) · Turn approved Reel links into a mobile episode guide with a shareable address for each part.\n'
@@ -111,6 +112,7 @@ def render(rows,view):
                '- [Reel View Check](skills/instagram-reel-view-check/SKILL.md) · Check Instagram, Facebook and combined views without double-counting a cross-post. Start with the [CSV template](skills/instagram-reel-view-check/assets/views.csv).\n'
                '- [Cover Crop Check](skills/instagram-cover-crop-check/SKILL.md) · Preview a cover in several shapes and calculate how far to move a title to keep it visible. Requires Pillow 10.1+.',
                '## Choose a workflow',
+               f"- **Explain a flat follower count.** Collect snapshots with {by_name['Statur Social Analytics']}. Compare account events with [Follower Balance](skills/instagram-follower-balance/SKILL.md) and document unresolved differences in {by_name['Nova Monthly Report']}.",
                f"- **Check the transition after a reveal.** Plan the opening with {by_name['Frank Riemer Short-Form Hooks']}. Mark the handoff in [Reel Retention](skills/instagram-reel-retention/SKILL.md) and turn the observations into a new edit with {by_name['Statur Video Post-Mortem']}.",
                f"- **Test two posting times.** Select candidate slots with {by_name['Insta Pack Posting Times']}. Convert the chart dates with [Insights Clock](skills/instagram-insights-clock/SKILL.md). Use {by_name['Subclip Social Insights']} to confirm when posts went live and record results at the same age.",
                f"- **Help viewers find the next episode.** Plan with {by_name['Ootto Series Planner']}. Collect published links in [Reel Series Index](skills/instagram-reel-series-index/SKILL.md) and choose a profile link with {by_name['WoopSocial Bio Traffic']}.",
