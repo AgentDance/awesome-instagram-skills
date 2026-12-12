@@ -4,6 +4,13 @@ Select Open instructions to inspect its pinned instructions on GitHub. The ZIP l
 
 These are selected companions. Keep the folder structure intact. Review scripts, service permissions and the author’s terms before use. A file check does not establish runtime compatibility or rights to reuse embedded media.
 
+### Ad Maker
+
+[Open instructions](https://github.com/whatsuppiyush/ad-maker-claude-skill/blob/649ef9329da2804d44b0a4b41eed31442f35d775/SKILL.md) · [Source ZIP](https://codeload.github.com/whatsuppiyush/ad-maker-claude-skill/zip/649ef9329da2804d44b0a4b41eed31442f35d775) · [Terms](https://github.com/whatsuppiyush/ad-maker-claude-skill/blob/649ef9329da2804d44b0a4b41eed31442f35d775/LICENSE)
+
+- Start at `SKILL.md`
+- [`README.md`](https://github.com/whatsuppiyush/ad-maker-claude-skill/blob/649ef9329da2804d44b0a4b41eed31442f35d775/README.md)
+
 ### Analytics and Reporting
 
 [Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/analytics-and-reporting/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
@@ -69,6 +76,14 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - Start at `skills/brand-pitch/SKILL.md`
 - [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
 - [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+### Brand UGC Partnerships
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/ugc-and-influencer/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/ugc-and-influencer/SKILL.md`
+- [`skills/ugc-and-influencer/references/briefs-rights-and-disclosure.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/ugc-and-influencer/references/briefs-rights-and-disclosure.md)
+- [`skills/ugc-and-influencer/references/scope-and-connections.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/ugc-and-influencer/references/scope-and-connections.md)
 
 ### Caption Styles
 
@@ -255,12 +270,43 @@ Use the shared safety and connector guides even when working from a paste.
 
 - Start at `SKILL.md`
 
+### Creator Brief Generator
+
+[Open instructions](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/target/brief-generator/SKILL.md) · [Source ZIP](https://codeload.github.com/aaron-he-zhu/aaron-marketing-skills/zip/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc) · [Terms](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/LICENSE)
+
+- Start at `influencer/target/brief-generator/SKILL.md`
+- [`influencer/target/brief-generator/references/brief-templates.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/target/brief-generator/references/brief-templates.md)
+- [`influencer/target/brief-generator/references/creator-voice-intake.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/target/brief-generator/references/creator-voice-intake.md)
+
+### Creator Campaign Performance
+
+[Open instructions](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/report/performance-analyzer/SKILL.md) · [Source ZIP](https://codeload.github.com/aaron-he-zhu/aaron-marketing-skills/zip/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc) · [Terms](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/LICENSE)
+
+- Start at `influencer/report/performance-analyzer/SKILL.md`
+- [`influencer/report/performance-analyzer/references/analysis-templates.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/report/performance-analyzer/references/analysis-templates.md)
+
+### Creator Campaign Planner
+
+[Open instructions](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/target/campaign-planner/SKILL.md) · [Source ZIP](https://codeload.github.com/aaron-he-zhu/aaron-marketing-skills/zip/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc) · [Terms](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/LICENSE)
+
+- Start at `influencer/target/campaign-planner/SKILL.md`
+- [`influencer/target/campaign-planner/references/influencer-tiers.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/target/campaign-planner/references/influencer-tiers.md)
+- [`influencer/target/campaign-planner/references/templates.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/target/campaign-planner/references/templates.md)
+
 ### Creator Collab
 
 [Open instructions](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/creator-collab/SKILL.md) · [Source ZIP](https://codeload.github.com/ottowebmaster/otto-content-skills/zip/115610eabe9df911c32c1201faa31652a9fdb30c) · [Terms](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/LICENSE)
 
 - Start at `skills/creator-collab/SKILL.md`
 - [`skills/creator-collab/otto-rules.md`](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/creator-collab/otto-rules.md)
+
+### Creator Content Reuse Plan
+
+[Open instructions](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/activate/content-amplifier/SKILL.md) · [Source ZIP](https://codeload.github.com/aaron-he-zhu/aaron-marketing-skills/zip/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc) · [Terms](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/LICENSE)
+
+- Start at `influencer/activate/content-amplifier/SKILL.md`
+- [`influencer/activate/content-amplifier/references/atom-extraction.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/activate/content-amplifier/references/atom-extraction.md)
+- [`influencer/activate/content-amplifier/references/templates.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/activate/content-amplifier/references/templates.md)
 
 ### Demo Reel
 
@@ -1470,6 +1516,14 @@ Run each Python builder in a separate, freshly created output directory. Both re
 - Start at `skills/ugc-brief/SKILL.md`
 - [`skills/instagram-playbook/hooks.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/hooks.md)
 - [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+### UGC Creator Campaigns
+
+[Open instructions](https://github.com/social-media-skills/ugc-creator-skill/blob/a750b9b331bcbf56be95b4dc75c58198ca605f0d/skills/ugc-creator-skill/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/ugc-creator-skill/zip/a750b9b331bcbf56be95b4dc75c58198ca605f0d) · [Terms](https://github.com/social-media-skills/ugc-creator-skill/blob/a750b9b331bcbf56be95b4dc75c58198ca605f0d/LICENSE)
+
+- Start at `skills/ugc-creator-skill/SKILL.md`
+- [`skills/ugc-creator-skill/scripts/check_setup.py`](https://github.com/social-media-skills/ugc-creator-skill/blob/a750b9b331bcbf56be95b4dc75c58198ca605f0d/skills/ugc-creator-skill/scripts/check_setup.py)
+- [`skills/ugc-creator-skill/examples/orbit-ugc/README.md`](https://github.com/social-media-skills/ugc-creator-skill/blob/a750b9b331bcbf56be95b4dc75c58198ca605f0d/skills/ugc-creator-skill/examples/orbit-ugc/README.md)
 
 ### Upload-Post
 
