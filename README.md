@@ -4,7 +4,7 @@
 
 **Try a task** · Rewrite a bio with [IG Profile](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-profile/SKILL.md) · Storyboard a swipe post with [Carousel Writer](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/carousel-writer/SKILL.md) · Review client results with [Client Report](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/client-report/SKILL.md).
 
-[Try seven offline examples](examples/README.md) · Rank 30 sample comments, plan a Story poll, check a caption improve a profile name and run three local tools.
+[Try nine offline examples](examples/README.md) · Rank comments, plan a Story poll, check a caption or turn a [subtitle file](examples/README.md#choose-where-to-cut-a-reel) into an edit decision.
 
 [Find files in the downloads](examples/downloads.md) · Browse pinned source archives, companion scripts, shared references and upstream terms.
 
