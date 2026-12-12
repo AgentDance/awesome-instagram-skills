@@ -16,8 +16,13 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 [Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/brand-pitch/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
 
 - Start at `skills/brand-pitch/SKILL.md`
+- [`skills/instagram-playbook/creator-profile-template.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/creator-profile-template.md)
+- [`skills/polish/scripts/polish.py`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/polish/scripts/polish.py)
+- [`skills/polish/scripts/rules.json`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/polish/scripts/rules.json)
 - [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
 - [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+Keep the shared playbook and polish folders. For a private draft, run python3 skills/polish/scripts/polish.py pitch.txt --mode dm from the repository root. Check every number yourself and send only by hand.
 
 ### Carousel Writer
 
