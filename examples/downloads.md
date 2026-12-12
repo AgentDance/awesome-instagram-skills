@@ -410,6 +410,14 @@ The footage preparation script lives in footage-ingest. Keep the sibling tools t
 - Start at `plugins/ffmpeg-social-video/skills/viral-video-animated-captions/SKILL.md`
 - [`plugins/ffmpeg-social-video/skills/viral-video-animated-captions/references/caption-styles-and-generation.md`](https://github.com/JosiahSiegel/claude-plugin-marketplace/blob/5a1b1123b9e50aa9a66a61005ca6fe012cc7442d/plugins/ffmpeg-social-video/skills/viral-video-animated-captions/references/caption-styles-and-generation.md)
 
+### FFmpeg Reel Export
+
+[Open instructions](https://github.com/kajisho5/ffmpeg-skill/blob/041d3f3a8ef97c76a248ea68db72eff2271f3cf9/SKILL.md) · [Source ZIP](https://codeload.github.com/kajisho5/ffmpeg-skill/zip/041d3f3a8ef97c76a248ea68db72eff2271f3cf9) · [Terms](https://github.com/kajisho5/ffmpeg-skill/blob/041d3f3a8ef97c76a248ea68db72eff2271f3cf9/LICENSE)
+
+- Start at `SKILL.md`
+- [`scripts/loudness.py`](https://github.com/kajisho5/ffmpeg-skill/blob/041d3f3a8ef97c76a248ea68db72eff2271f3cf9/scripts/loudness.py)
+- [`scripts/render.py`](https://github.com/kajisho5/ffmpeg-skill/blob/041d3f3a8ef97c76a248ea68db72eff2271f3cf9/scripts/render.py)
+
 ### Flop Doctor
 
 [Open instructions](https://github.com/niyonx/flop-doctor/blob/7cadcb7330df69c95ca4db6ff925860e3186a388/SKILL.md) · [Source ZIP](https://codeload.github.com/niyonx/flop-doctor/zip/7cadcb7330df69c95ca4db6ff925860e3186a388) · [Terms](https://github.com/niyonx/flop-doctor/blob/7cadcb7330df69c95ca4db6ff925860e3186a388/LICENSE)
@@ -478,6 +486,14 @@ Read the License section of the README for the distinction between skills, the C
 - Start at `.claude/skills/hook-tester/SKILL.md`
 - [`docs/SETUP.md`](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/docs/SETUP.md)
 - [`hooktester/rank.py`](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/hooktester/rank.py)
+
+### HTML Reel
+
+[Open instructions](https://github.com/MengTo/Skills/blob/cca600cf28d1787f155074d1e623317a72bfe113/agent-skills/media/html-reel/SKILL.md) · [Source ZIP](https://codeload.github.com/MengTo/Skills/zip/cca600cf28d1787f155074d1e623317a72bfe113) · [Terms](https://github.com/MengTo/Skills/blob/cca600cf28d1787f155074d1e623317a72bfe113/LICENSE)
+
+- Start at `agent-skills/media/html-reel/SKILL.md`
+- [`agent-skills/media/html-reel/scripts/reel-clock.js`](https://github.com/MengTo/Skills/blob/cca600cf28d1787f155074d1e623317a72bfe113/agent-skills/media/html-reel/scripts/reel-clock.js)
+- [`agent-skills/media/html-reel/references/fil-editor.md`](https://github.com/MengTo/Skills/blob/cca600cf28d1787f155074d1e623317a72bfe113/agent-skills/media/html-reel/references/fil-editor.md)
 
 ### IG Affiliate
 
@@ -843,6 +859,20 @@ Review permissions and metric definitions before making any live requests.
 - Start at `skills/legenda/SKILL.md`
 - [`README.md`](https://github.com/andreoliveiras/skills-de-conteudo/blob/95b05aefe066a7ea91f1d47e5cfe148214cd6576/README.md)
 
+### Levea Performance Reels
+
+[Open instructions](https://github.com/brajendrak00068/agentic-ai-video-production/blob/388cb19c3592665651b11d609dd78b0a2534fbbb/skills/dance-music-performance-reel-editor/SKILL.md) · [Source ZIP](https://codeload.github.com/brajendrak00068/agentic-ai-video-production/zip/388cb19c3592665651b11d609dd78b0a2534fbbb) · [Terms](https://github.com/brajendrak00068/agentic-ai-video-production/blob/388cb19c3592665651b11d609dd78b0a2534fbbb/LICENSE)
+
+- Start at `skills/dance-music-performance-reel-editor/SKILL.md`
+- [`README.md`](https://github.com/brajendrak00068/agentic-ai-video-production/blob/388cb19c3592665651b11d609dd78b0a2534fbbb/README.md)
+
+### Levea Vertical Editor
+
+[Open instructions](https://github.com/brajendrak00068/agentic-ai-video-production/blob/388cb19c3592665651b11d609dd78b0a2534fbbb/skills/tiktok-reels-shorts-editor/SKILL.md) · [Source ZIP](https://codeload.github.com/brajendrak00068/agentic-ai-video-production/zip/388cb19c3592665651b11d609dd78b0a2534fbbb) · [Terms](https://github.com/brajendrak00068/agentic-ai-video-production/blob/388cb19c3592665651b11d609dd78b0a2534fbbb/LICENSE)
+
+- Start at `skills/tiktok-reels-shorts-editor/SKILL.md`
+- [`README.md`](https://github.com/brajendrak00068/agentic-ai-video-production/blob/388cb19c3592665651b11d609dd78b0a2534fbbb/README.md)
+
 ### Live Funnel
 
 [Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/live-funnel/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
@@ -871,6 +901,14 @@ Review permissions and metric definitions before making any live requests.
 
 - Start at `skills/content-performance-review/SKILL.md`
 - [`README.md`](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/README.md)
+
+### Music Promo Director
+
+[Open instructions](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/6ef4f1827525040c881bbbbb788410b1ab23937a/skills/promo-director/SKILL.md) · [Source ZIP](https://codeload.github.com/bitwize-music-studio/claude-ai-music-skills/zip/6ef4f1827525040c881bbbbb788410b1ab23937a) · [Terms](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/6ef4f1827525040c881bbbbb788410b1ab23937a/LICENSE)
+
+- Start at `skills/promo-director/SKILL.md`
+- [`skills/promo-director/technical-reference.md`](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/6ef4f1827525040c881bbbbb788410b1ab23937a/skills/promo-director/technical-reference.md)
+- [`skills/promo-director/visualization-guide.md`](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/6ef4f1827525040c881bbbbb788410b1ab23937a/skills/promo-director/visualization-guide.md)
 
 ### Neuro Trials
 
@@ -1105,6 +1143,14 @@ The span format guide lives under cut. Use your own project files for the edit.
 - [`skills/reel/.env.exemplo`](https://github.com/andreoliveiras/skills-de-conteudo/blob/95b05aefe066a7ea91f1d47e5cfe148214cd6576/skills/reel/.env.exemplo)
 - [`skills/reel/.gitignore`](https://github.com/andreoliveiras/skills-de-conteudo/blob/95b05aefe066a7ea91f1d47e5cfe148214cd6576/skills/reel/.gitignore)
 
+### Reel Engine
+
+[Open instructions](https://github.com/RohanRatwani/reel-engine/blob/95988dbb771ffb6bf32003d9a8e8611f0b90764e/SKILL.md) · [Source ZIP](https://codeload.github.com/RohanRatwani/reel-engine/zip/95988dbb771ffb6bf32003d9a8e8611f0b90764e) · [Terms](https://github.com/RohanRatwani/reel-engine/blob/95988dbb771ffb6bf32003d9a8e8611f0b90764e/LICENSE)
+
+- Start at `SKILL.md`
+- [`scripts/verify-render.mjs`](https://github.com/RohanRatwani/reel-engine/blob/95988dbb771ffb6bf32003d9a8e8611f0b90764e/scripts/verify-render.mjs)
+- [`references/gotchas.md`](https://github.com/RohanRatwani/reel-engine/blob/95988dbb771ffb6bf32003d9a8e8611f0b90764e/references/gotchas.md)
+
 ### Reel Export
 
 [Open instructions](https://github.com/charlie947/motion-graphics-skills/blob/229022ebca76972e119e36ada23a1648d51665ab/skills/reel-export/SKILL.md) · [Source ZIP](https://codeload.github.com/charlie947/motion-graphics-skills/zip/229022ebca76972e119e36ada23a1648d51665ab) · [Terms](https://github.com/charlie947/motion-graphics-skills/blob/229022ebca76972e119e36ada23a1648d51665ab/LICENSE)
@@ -1137,6 +1183,14 @@ Review the custom license before using the kit. The calendar script lives in a s
 - [`skills/social/reel-scorecard/scripts/scorecard.py`](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/reel-scorecard/scripts/scorecard.py)
 
 Copy the example configuration into your own project and keep account credentials private.
+
+### Reel Sound Brief
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/ai-music-and-sound/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/ai-music-and-sound/SKILL.md`
+- [`skills/ai-music-and-sound/references/ai-music-2026-reality.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/ai-music-and-sound/references/ai-music-2026-reality.md)
+- [`skills/ai-music-and-sound/references/briefs-tools-and-licensing.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/ai-music-and-sound/references/briefs-tools-and-licensing.md)
 
 ### Reel Studio
 
@@ -1198,6 +1252,13 @@ Copy the example configuration into your own project and keep account credential
 - Start at `plugins/inro-agency-skills/skills/short-form-content-principles/SKILL.md`
 - [`plugins/inro-agency-skills/skills/short-form-content-principles/references/dm-call-to-action.md`](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/short-form-content-principles/references/dm-call-to-action.md)
 - [`plugins/inro-agency-skills/skills/short-form-content-principles/references/instagram-reels-notes.md`](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/short-form-content-principles/references/instagram-reels-notes.md)
+
+### Short Form FFmpeg Cookbook
+
+[Open instructions](https://github.com/vargHQ/skills/blob/ea339bfc5daa15682ebc730130180c5384517992/short-form-ffmpeg-cookbook/SKILL.md) · [Source ZIP](https://codeload.github.com/vargHQ/skills/zip/ea339bfc5daa15682ebc730130180c5384517992) · [Terms](https://github.com/vargHQ/skills/blob/ea339bfc5daa15682ebc730130180c5384517992/LICENSE)
+
+- Start at `short-form-ffmpeg-cookbook/SKILL.md`
+- [`short-form-ffmpeg-cookbook/README.md`](https://github.com/vargHQ/skills/blob/ea339bfc5daa15682ebc730130180c5384517992/short-form-ffmpeg-cookbook/README.md)
 
 ### Shortform Strategy
 

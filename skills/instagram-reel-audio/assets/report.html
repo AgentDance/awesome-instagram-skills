@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';media-src file: 'self';script-src 'unsafe-inline';style-src 'unsafe-inline'">
+<title>Reel audio check</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f0efe9;color:#1e2332;margin:0;font:16px/1.45 system-ui}
+main{padding:24px 16px 56px;max-width:690px;margin:auto}
+small{letter-spacing:.08em;font-weight:650;text-transform:uppercase}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.04;letter-spacing:-.045em;margin:8px 0 20px}
+section{background:#192638;border-radius:20px;padding:16px;color:#fff}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+button{font:inherit;font-weight:550;cursor:pointer;border:0;min-height:44px}
+nav button{flex:auto;background:#33415b;color:white;border-radius:9px;padding:6px 10px;font-size:14px}
+nav button[aria-pressed=true]{background:#b6f7cf;color:#122537}
+button:focus-visible{outline:3px solid #5986ff;outline-offset:2px}
+svg{display:block;width:100%;height:85px;margin:5px 0 10px}
+audio{display:block;width:100%;height:48px}
+h2{font-size:20px;letter-spacing:-.02em;margin:24px 0 0}
+p{margin:5px 0 12px}#message{margin:12px 0 0;color:#d0dbe7;font-size:14px}
+article{display:grid;gap:6px}
+article button{display:flex;justify-content:space-between;text-align:left;gap:7px;align-items:center;
+padding:12px;background:white;border-radius:10px;border-left:5px solid #b9c5d0;color:inherit;flex-wrap:wrap}
+article span{font:14px ui-monospace,monospace}.left,.right{border-color:#dd802a}.loss{border-color:#db4765}
+.quiet{border-color:#7e7bd9}
+details{padding:14px 0;border-bottom:1px solid #c5c6c9}summary{cursor:pointer;font-weight:650}
+</style>
+<main>
+<small>Reel audio · @title · @duration s</small>
+<h1>Channel check</h1>
+<section>
+<nav aria-label="Listen to a mix">@modes</nav>
+<div style="margin-top:13px;font-size:13px;color:#dae6fa">@legend</div>
+<svg role="img" aria-label="Original channel levels over time, left above and right below" viewBox="0 0 600 86" preserveAspectRatio="none">
+@levels
+<path id="cursor" stroke="#fff" stroke-width="2" d="M1 0V86"/>
+</svg>
+<audio controls preload="auto" src="reference.wav"></audio>
+<p id="message" role="status">Play a section, then switch mixes at the same position.</p>
+</section>
+<h2>Listen by section · @count flagged</h2>
+<p>Tap a time range to play from its start.</p>
+<article>@items</article>
+<details open><summary>What to listen for</summary>
+<p>Compare the source with the mono mix. Check for a missing voice or thin music. With a single input channel there is no stereo pair to compare.</p>
+<p>Orange marks a large channel difference. Pink bars mark a drop when averaged, even if both channels look equally loud. Purple marks quiet passages. A deliberate pan or pause can also cause a flag.</p></details>
+<details><summary>How this was measured</summary>
+<p>The chart shows the original left and right RMS levels above and below the center line, from −60 to 0 dBFS. Mono uses the same signal on both sides. Time starts at the first decoded audio sample.</p>
+<p>Each 250 ms window is checked for both sides below −55 dBFS, a mono drop of at least 12 dB against mean channel power, or an imbalance of at least 18 dB. These are listening prompts. They cannot predict how Instagram will play the file.</p></details>
+</main>
+<script>
+const player = document.querySelector("audio");
+const message = document.querySelector("#message");
+const cursor = document.querySelector("#cursor");
+const modes = [...document.querySelectorAll("[data-mode]")];
+function play(){
+  player.play().catch(()=>message.textContent="Press play to listen from this position.");
+}
+function seek(t,resume){
+  player.currentTime=t;
+  if(resume)play();
+}
+for(const button of modes)button.onclick=()=>{
+  if(button.getAttribute("aria-pressed")==="true")return;
+  const time=player.currentTime, resume=!player.paused;
+  player.pause();
+  modes.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+  player.onloadedmetadata=()=>{player.onloadedmetadata=null;seek(time,resume)};
+  player.src=button.dataset.mode+".wav";
+  message.textContent=button.textContent+" · "+time.toFixed(2)+" s";
+  player.load();
+};
+document.querySelectorAll("[data-seek]").forEach(b=>b.onclick=()=>{
+  player.onloadedmetadata=null;
+  seek(Number(b.dataset.seek),true);
+  message.textContent=b.innerText.replace(/\n/g," · ");
+});
+player.ontimeupdate=()=>{
+  if(player.duration)cursor.setAttribute("transform","translate("+598*player.currentTime/player.duration+" 0)");
+};
+player.onerror=()=>message.textContent="Keep the WAV files beside this report or open them in your audio editor.";
+</script>
+</html>
