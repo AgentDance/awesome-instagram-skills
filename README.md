@@ -1,6 +1,6 @@
 # Awesome Instagram Skills
 
-**46 third-party Agent Skills** for Instagram creators and the people who work with them. Find the original instructions for a specific job, from planning a Story to reading a retention graph.
+**51 third-party Agent Skills** for Instagram creators and the people who work with them. Find the original instructions for a specific job, from planning a Story to reading a retention graph.
 
 **Try a task** · Rewrite a bio with [IG Profile](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-profile/SKILL.md) · Storyboard a swipe post with [Carousel Writer](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/carousel-writer/SKILL.md) · Review client results with [Client Report](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/client-report/SKILL.md).
 
@@ -19,6 +19,10 @@ For testing edits with non-followers, browse [Awesome Trial Reels Skills](https:
 
 ## Strategy & niche research
 
+- **[Brand Pitch](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/brand-pitch/SKILL.md)** — Draft a one-page media kit and a five-line partnership pitch grounded in actual Instagram performance. Supply dated Insights and the brand brief. Use the creator playbook and verify rights, figures and disclosures before outreach.<br>
+  Fliqr AI · [Upstream setup](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/README.md) · [MIT](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
+- **[IG Plan](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-plan/SKILL.md)** — Turn a week of first-hand notes into a calendar of formats, opening angles and audience-local time slots. Supply a creator brief and real events. Include the hook reference from the suite. The calendar is a draft.<br>
+  Jake Schincariol · [Upstream setup](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/README.md) · [MIT](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
 - **[IG Viral](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-viral/SKILL.md)** — Compare recent public Reels against each creator’s usual performance and keep annotated examples. The upstream procedure uses a small manual sample. Its outlier ratios depend on the sample.<br>
   Jake Schincariol · [Upstream setup](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/README.md) · [MIT](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
 - **[Instagram Growth](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-growth/SKILL.md)** — Use account Insights to distinguish a discovery problem from a profile-conversion problem and select a format to test. Brand profile and native Insights. Strategy only.<br>
@@ -45,6 +49,8 @@ For testing edits with non-followers, browse [Awesome Trial Reels Skills](https:
 
 ## Ideas, hooks & scripts
 
+- **[Comment Mining](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/comment-mining/SKILL.md)** — Count recurring questions, trace potential Reel topics to the original wording and flag unanswered requests. Use an anonymized comment export or the optional Fliqr AI connector. Keep keyword requests separate from topic demand.<br>
+  Fliqr AI · [Upstream setup](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/README.md) · [MIT](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
 - **[IG Affiliate](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/skills/ig-affiliate/SKILL.md)** — Draft affiliate Reel scripts and captions using partner-specific wording and disclosure placement. Includes German-market examples. The creator must verify partner terms and local disclosure rules.<br>
   NicoJunk · [Upstream setup](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/README.md) · [MIT](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/LICENSE)
 - **[IG Reel](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/SKILL.md)** — Draft an opening, spoken script and timing cues for the first visual beats of a Reel. Voice notes and a premise. The included Python scores are writing heuristics.<br>
@@ -93,8 +99,12 @@ For testing edits with non-followers, browse [Awesome Trial Reels Skills](https:
 
 ## Stories & community
 
-- **[IG Story](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-story/SKILL.md)** — Select a sticker for each frame and write the question that invites a meaningful reply. Needs a topic and assets. The creator adds stickers and handles replies.<br>
+- **[IG Reply](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reply/SKILL.md)** — Sort a comment thread into six queues, draft public responses and flag recurring questions worth answering with a Reel. Paste comments and the original call to action. Check every promise before sending a reply.<br>
   Jake Schincariol · [Upstream setup](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/README.md) · [MIT](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+- **[IG Story](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-story/SKILL.md)** — Write a full day of Instagram Stories with shot directions, spoken lines, one interaction and a follow-up for people who respond. Needs a topic and assets. The creator adds stickers and handles replies.<br>
+  Jake Schincariol · [Upstream setup](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/README.md) · [MIT](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+- **[Live Funnel](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/live-funnel/SKILL.md)** — Prepare an Instagram Live run of show with timed audience prompts, a promotion plan and replay follow-up. Supply one event goal and its timing. Automation is optional and requires separate setup, permission and testing.<br>
+  Fliqr AI · [Upstream setup](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/README.md) · [MIT](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
 - **[Story Strategist](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/story-strategist/SKILL.md)** — Build a daily Story sequence with a specific sticker, script and visual direction for each frame. Uses the creator profile and supporting references. Native sticker placement is manual.<br>
   Rajendra Prasad · [Upstream setup](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/README.md) · [MIT](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/LICENSE)
 - **[Story Writer](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/story-writer/SKILL.md)** — Plan a sequence of frames with the exact question, poll or reply prompt for each. Add interactive stickers in the Instagram app. WoopSocial can schedule the base frames.<br>
@@ -138,6 +148,6 @@ For testing edits with non-followers, browse [Awesome Trial Reels Skills](https:
 
 ## About this directory
 
-Last source review **2026-12-10**. Entries link to the reviewed upstream revision and setup instructions. Review covered source and documentation. Installation, connector charges and live publishing were not tested. See the [catalog evidence](data/directory.json) and [selection and update process](CONTRIBUTING.md).
+Last source review **2026-12-12**. Entries link to the reviewed upstream revision and setup instructions. Review covered source and documentation. Installation, connector charges and live publishing were not tested. See the [catalog evidence](data/directory.json) and [selection and update process](CONTRIBUTING.md).
 
 Maintained by [ReelTrials](https://reeltrials.com/), which develops Trial Reels automation.
