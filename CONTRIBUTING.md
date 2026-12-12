@@ -21,4 +21,4 @@ Run `node check.mjs` to validate both published views offline.
 
 ## Original skills
 
-Original skills live in `skills/<name>/`. Keep them separate from the third-party catalog. Each folder must work when copied on its own. Include only the instructions, helpers and assets needed at runtime. Use synthetic inputs for tests. Run `python3 -B -m unittest discover -s tests` with Python 3.10+ and Pillow 10.1+.
+Original skills live in `skills/<name>/`. Keep them separate from the third-party catalog. Each folder must work when copied on its own. Include only the instructions, helpers and assets needed at runtime. Use synthetic inputs for tests. Run `python3 -B -m unittest discover -s tests` with Python 3.10+ and Pillow 10.1+. Install FFmpeg with libx264, AAC and ffprobe to include the video integration test.
