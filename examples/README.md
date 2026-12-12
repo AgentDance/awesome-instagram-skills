@@ -1,4 +1,4 @@
-# Eleven Instagram tasks to try offline
+# Thirteen Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -190,3 +190,31 @@ Imagine your post offers a printable lighting checklist to anyone who comments L
 | Flo | Noise | Leave it alone. |
 
 Check that each group has one comment. One question is limited evidence of demand. If others keep asking about distance, pass the question to IG Reel for a reply video. Only Ava requested the file. This exercise stops at drafts.
+
+## Compare Reel share rates
+
+If you want to reach people who will pass your work along, which format would you try again? Open [IG Audit](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-audit/SKILL.md) with [two sample Insights records](reel-shares.csv). Paste the instructions and CSV into a private Claude chat or calculate the result by hand.
+
+> Compare both Reels by shares per account reached. Show the numerator and denominator. Tell me which Reel has more total shares and which has the higher rate. Recommend one test and explain what two examples cannot establish.
+
+| Reel | Shares | Accounts reached | Share rate |
+| --- | ---: | ---: | ---: |
+| A | 100 | 10,000 | 1% |
+| B | 60 | 2,000 | 3% |
+
+A earned more shares. B earned three times as many shares per account reached. If that rate is your goal, try B’s format again on a similar topic. The two records alone cannot tell you why the rates differ.
+
+To check your own export, keep the observation window consistent. In a spreadsheet format `=B2/C2` as a percentage. Leave missing or zero reach unscored. A share count can include multiple actions by one person.
+
+## Read a retention curve
+
+Use [IG Audit](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-audit/SKILL.md) with [two separate sample curves](reel-hold.csv). Each row contains viewer counts at one-second intervals. These are independent of the share-rate exercise.
+
+> Compare both Reels at exactly three seconds. Divide viewers still watching by viewers at the start. Point to the evidence for the weaker opening, suggest one edit and say how I can check it.
+
+| Time | 0 s | 1 s | 2 s | **3 s** | 4 s | 5 s | 6 s |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Reel A | 1,000 | 900 | 820 | **700** | 670 | 630 | 600 |
+| Reel B | 1,000 | 770 | 520 | **300** | 265 | 240 | 230 |
+
+Check column E against column B in the CSV. Reel A held 70% of starters and Reel B held 30%, a gap of 40 percentage points. Try opening B with the finished result, then explain the steps. Keep the rest of the cut as similar as possible and check the same three-second point. Treat this as a hypothesis until you have more comparable posts.
