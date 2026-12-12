@@ -779,6 +779,14 @@ The swipe script lives here. The scoring script and formulas live in ig-reel.
 - [`plugins/inro-agency-skills/skills/monthly-client-report/references/metrics.md`](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/references/metrics.md)
 - [`plugins/inro-agency-skills/skills/monthly-client-report/references/writing-rules.md`](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/references/writing-rules.md)
 
+### Insta Search Research
+
+[Open instructions](https://github.com/R-Dilipkumar/insta-search/blob/9c9d43d16be3b953a816022272da9a1c1c29b523/skills/instagram-research/SKILL.md) · [Source ZIP](https://codeload.github.com/R-Dilipkumar/insta-search/zip/9c9d43d16be3b953a816022272da9a1c1c29b523) · [Terms](https://github.com/R-Dilipkumar/insta-search/blob/9c9d43d16be3b953a816022272da9a1c1c29b523/LICENSE)
+
+- Start at `skills/instagram-research/SKILL.md`
+- [`skills/instagram-research/references/output-template.md`](https://github.com/R-Dilipkumar/insta-search/blob/9c9d43d16be3b953a816022272da9a1c1c29b523/skills/instagram-research/references/output-template.md)
+- [`docs/research.md`](https://github.com/R-Dilipkumar/insta-search/blob/9c9d43d16be3b953a816022272da9a1c1c29b523/docs/research.md)
+
 ### Instagram Batch Publisher
 
 [Open instructions](https://github.com/fbrissi/ai-skills/blob/43a4f0e015f84b602df5fe2c030ac8b019057c31/.rulesync/skills/instagram-publish/SKILL.md) · [Source ZIP](https://codeload.github.com/fbrissi/ai-skills/zip/43a4f0e015f84b602df5fe2c030ac8b019057c31) · [Terms](https://github.com/fbrissi/ai-skills/blob/43a4f0e015f84b602df5fe2c030ac8b019057c31/LICENSE)
@@ -1378,6 +1386,14 @@ Copy the example configuration into your own project and keep account credential
 - Start at `SKILL.md`
 - [`scripts/cut_segments.sh`](https://github.com/prashant2805/claude-skill-instagram-edits-desktop-reels/blob/e2a9ec67aaa800af095c8f202af8b869727fd944/scripts/cut_segments.sh)
 
+### Reel Triage
+
+[Open instructions](https://github.com/mostodont01/reel-triage/blob/c2e590b134541b41420e7f940749c082fbdc77ee/skill/reels/SKILL.md) · [Source ZIP](https://codeload.github.com/mostodont01/reel-triage/zip/c2e590b134541b41420e7f940749c082fbdc77ee) · [Terms](https://github.com/mostodont01/reel-triage/blob/c2e590b134541b41420e7f940749c082fbdc77ee/LICENSE)
+
+- Start at `skill/reels/SKILL.md`
+- [`src/reel_triage/importer.py`](https://github.com/mostodont01/reel-triage/blob/c2e590b134541b41420e7f940749c082fbdc77ee/src/reel_triage/importer.py)
+- [`src/reel_triage/cli.py`](https://github.com/mostodont01/reel-triage/blob/c2e590b134541b41420e7f940749c082fbdc77ee/src/reel_triage/cli.py)
+
 ### Reels Diarios
 
 [Open instructions](https://github.com/Dukedanidd/reels-diarios-skill/blob/9482098b878152010db7a28536cb2dcf6dc51b2c/reels-diarios/SKILL.md) · [Source ZIP](https://codeload.github.com/Dukedanidd/reels-diarios-skill/zip/9482098b878152010db7a28536cb2dcf6dc51b2c) · [Terms](https://github.com/Dukedanidd/reels-diarios-skill/blob/9482098b878152010db7a28536cb2dcf6dc51b2c/LICENSE)
@@ -1401,6 +1417,22 @@ Copy the example configuration into your own project and keep account credential
 - Start at `skills/reels-script/SKILL.md`
 - [`skills/reels-script/references/hooks-and-retention.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/reels-script/references/hooks-and-retention.md)
 
+### Reels Vault Lite
+
+[Open instructions](https://github.com/Overusedhydra/reels-vault/blob/f6c2a421dbff44689527922e0c0a464131997821/skills/reels-vault-lite/SKILL.md) · [Source ZIP](https://codeload.github.com/Overusedhydra/reels-vault/zip/f6c2a421dbff44689527922e0c0a464131997821) · [Terms](https://github.com/Overusedhydra/reels-vault/blob/f6c2a421dbff44689527922e0c0a464131997821/LICENSE)
+
+- Start at `skills/reels-vault-lite/SKILL.md`
+- [`skills/reels-vault-lite/scripts/reels_vault_lite.py`](https://github.com/Overusedhydra/reels-vault/blob/f6c2a421dbff44689527922e0c0a464131997821/skills/reels-vault-lite/scripts/reels_vault_lite.py)
+- [`skills/reels-vault-lite/setup.sh`](https://github.com/Overusedhydra/reels-vault/blob/f6c2a421dbff44689527922e0c0a464131997821/skills/reels-vault-lite/setup.sh)
+
+### Reels Wiki
+
+[Open instructions](https://github.com/AtaCanYmc/reels-wiki/blob/faf0543dea5f07b2141e7ff6477f7cbcf4018c35/SKILL.md) · [Source ZIP](https://codeload.github.com/AtaCanYmc/reels-wiki/zip/faf0543dea5f07b2141e7ff6477f7cbcf4018c35) · [Terms](https://github.com/AtaCanYmc/reels-wiki/blob/faf0543dea5f07b2141e7ff6477f7cbcf4018c35/LICENSE)
+
+- Start at `SKILL.md`
+- [`docs/saved-posts-workflow.md`](https://github.com/AtaCanYmc/reels-wiki/blob/faf0543dea5f07b2141e7ff6477f7cbcf4018c35/docs/saved-posts-workflow.md)
+- [`src/reels_wiki/ingestion/ig_export.py`](https://github.com/AtaCanYmc/reels-wiki/blob/faf0543dea5f07b2141e7ff6477f7cbcf4018c35/src/reels_wiki/ingestion/ig_export.py)
+
 ### Remotion Reels Editor
 
 [Open instructions](https://github.com/andrebrito16/skill-reels-editor/blob/de35ba532f9d79a1b70344d127633b66f03e4302/skills/reels-editor/SKILL.md) · [Source ZIP](https://codeload.github.com/andrebrito16/skill-reels-editor/zip/de35ba532f9d79a1b70344d127633b66f03e4302) · [Terms](https://github.com/andrebrito16/skill-reels-editor/blob/de35ba532f9d79a1b70344d127633b66f03e4302/LICENSE)
@@ -1408,6 +1440,15 @@ Copy the example configuration into your own project and keep account credential
 - Start at `skills/reels-editor/SKILL.md`
 - [`skills/reels-editor/references/audio-music-sfx.md`](https://github.com/andrebrito16/skill-reels-editor/blob/de35ba532f9d79a1b70344d127633b66f03e4302/skills/reels-editor/references/audio-music-sfx.md)
 - [`skills/reels-editor/references/captions-safe-area.md`](https://github.com/andrebrito16/skill-reels-editor/blob/de35ba532f9d79a1b70344d127633b66f03e4302/skills/reels-editor/references/captions-safe-area.md)
+
+### Saved Reels Sort
+
+[Open instructions](https://github.com/chinami-michaels/instagram-saved-reels-sort/blob/27a36766d0115eb15a4b8cf945f42339c66243e1/SKILL.md) · [Source ZIP](https://codeload.github.com/chinami-michaels/instagram-saved-reels-sort/zip/27a36766d0115eb15a4b8cf945f42339c66243e1) · [Terms](https://github.com/chinami-michaels/instagram-saved-reels-sort/blob/27a36766d0115eb15a4b8cf945f42339c66243e1/LICENSE)
+
+- Start at `SKILL.md`
+- [`references/collections-template.md`](https://github.com/chinami-michaels/instagram-saved-reels-sort/blob/27a36766d0115eb15a4b8cf945f42339c66243e1/references/collections-template.md)
+- [`references/batch-procedure.md`](https://github.com/chinami-michaels/instagram-saved-reels-sort/blob/27a36766d0115eb15a4b8cf945f42339c66243e1/references/batch-procedure.md)
+- [`bin/sort_batch.py`](https://github.com/chinami-michaels/instagram-saved-reels-sort/blob/27a36766d0115eb15a4b8cf945f42339c66243e1/bin/sort_batch.py)
 
 ### Scenario Caption Studio
 

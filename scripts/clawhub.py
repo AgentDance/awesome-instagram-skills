@@ -15,6 +15,10 @@ def verify_release(row, manifest_url, file_url):
         release = json.load(response)['version']
     with urlopen(file_url, timeout=25) as response:
         raw = response.read()
+    scan = release.get('security') or {}
+    recorded = row['registry_scan']
+    if scan.get('status') != recorded['status'] or scan.get('hasWarnings') != recorded['warnings']:
+        raise ValueError('Review changed scan: ' + row['slug'])
     checksum = hashlib.sha256(raw).hexdigest()
     blob = hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
     listed = [f['sha256'] for f in release['files'] if f['path'] == 'SKILL.md']
@@ -31,6 +35,8 @@ def render(rows, github, live=False):
         'These releases have their own version history. They are listed separately from the [GitHub directory](../README.md). Use the pinned instructions to review a release before opening the publisher’s current page.',
         'The checksum covers the exact bytes of `SKILL.md` only. The license comes from the release manifest. The registry version takes precedence here when a file declares an older version. Review did not include installation, service charges or live account actions.',
     ]
+    held = []
+    parts.append('Registry scans are snapshots. A clean status can still carry warnings. Check the manifest before use. [Flagged releases](#flagged-releases) are kept separately for reference.')
     if not rows:
         raise ValueError('No ClawHub releases')
     for row in rows:
@@ -51,12 +57,27 @@ def render(rows, github, live=False):
         source = f'{base}/file?path=SKILL.md&version={version}'
         if live:
             verify_release(row, manifest, source)
+        scan = row['registry_scan']
+        datetime.date.fromisoformat(scan['checked'])
+        if type(scan['warnings']) is not bool or scan['status'] not in ('clean', 'suspicious'):
+            raise ValueError('Check scan metadata: ' + slug)
+        if scan['status'] != 'clean':
+            if not row.get('caution'):
+                raise ValueError('Add a caution for ' + slug)
+            held.extend(['### ' + row['name'],
+                         f"**The registry marked v{version} as suspicious. Checked {scan['checked']}.** {row['caution']}",
+                         f"[Release manifest and scan]({manifest}) · SHA-256 `{row['sha256']}`"])
+            continue
+        status = 'clean with warnings' if scan['warnings'] else 'clean'
         parts.extend([
             '## ' + row['name'],
+            f"Scan status checked {scan['checked']} · {status}.",
             row['summary'] + ' ' + row['requirements'],
             f"[SKILL.md v{version}]({source}) · [Release manifest and {row['license']} license]({manifest}) · [@{owner} on ClawHub](https://clawhub.ai/{owner}/skills/{slug})",
             f"Reviewed {row['reviewed_at']} · SHA-256 `{row['sha256']}`",
         ])
+    parts.extend(['## Flagged releases',
+                  'These versions are excluded from the active list pending review. A scanner flag alone does not establish malicious intent.', *held])
     parts.extend([
         '## Publisher guides',
         'These guides explain setup for skills already listed in the GitHub directory. The guides can change independently of the reviewed revisions.',

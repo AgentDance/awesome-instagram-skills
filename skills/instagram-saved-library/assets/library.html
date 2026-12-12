@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Saved · Instagram library</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,sans-serif;color:#222b34;background:#f6f4ef}
+main{max-width:1130px;margin:auto;padding:clamp(14px,4vw,46px)}
+header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #c5c7c5;padding-bottom:20px}
+h1{font:normal clamp(40px,6vw,70px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:12px 0 4px}
+header small{font-weight:700;letter-spacing:.13em;color:#994127}
+p{margin:5px 0;max-width:74ch}
+button,input,select{color:inherit;font:inherit;min-width:0;background:white;border:1px solid #c8cac7;border-radius:9px;padding:9px 12px;line-height:1.45}
+button,summary,select{cursor:pointer}
+button:hover{border-color:#222b34}
+button:disabled{opacity:.5;cursor:default}
+button[aria-pressed=true],#download{background:#204a3e;color:white;border-color:#204a3e}
+:focus-visible{outline:3px solid #ca6e4d;outline-offset:3px}
+label{display:grid;gap:5px;font-size:13px;font-weight:600}
+select,input{font-size:16px;font-weight:400;width:100%}
+#search{font-size:18px;padding:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(167px,100%),1fr));gap:10px;margin:12px 0 20px}
+summary{color:#585e60;font-size:14px;margin:12px 0}
+details ul{columns:2}details{margin-bottom:22px}
+section{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(305px,100%),1fr));margin:17px 0}
+article{padding:18px;background:#fff;border:1px solid #e1dfd8;border-radius:14px;display:flex;flex-direction:column;gap:9px;overflow-wrap:anywhere}
+article p{white-space:pre-line;max-height:13em;overflow:auto}
+article a{font-weight:600;color:#245446;text-underline-offset:4px}
+article b{font-size:16px}
+article small{color:#565e60;line-height:1.5}
+article button{padding:7px 12px}
+article .row:last-child{margin-top:auto;padding-top:10px;border-top:1px solid #edeae6}
+.folder{font-size:14px;color:#8c421d}
+.type{font-size:12px;letter-spacing:.09em;font-weight:700;color:#963c19}
+#total{font-variant-numeric:tabular-nums;font-size:15px}
+nav{justify-content:center}
+@media(max-width:560px){details ul{columns:1}.grid{grid-template-columns:1fr 1fr}.grid label{min-width:0}.grid label:last-child{grid-column:1/-1}}
+</style>
+<main>
+<header><div><small>INSTAGRAM / LOCAL INDEX</small>
+<h1>Your saved posts</h1><p id="intro"></p></div>
+<button id="download" disabled>Export shortlist (0)</button></header>
+<details><summary>Coverage and privacy</summary>
+<p>Only the fields inside your export are searchable. Dates are save times in UTC.
+A missing folder or link gives no information about its current status.
+Opening a post contacts Instagram. No images are loaded here.</p><ul id="issues"></ul>
+<p>Shortlists contain only the selected codes and links. Save yours before closing this page.</p>
+</details>
+<label>Search captions, creators, hashtags, folders or codes
+<input type="search" id="search" placeholder="Try a handle or phrase" autocomplete="off"></label>
+<div class="grid">
+<label>Folder<select id="folder"><option value="">All folders</option><option value="-1">No folder observed</option></select></label>
+<label>Link type<select id="kind"><option value="">All links</option><option value="reel">Reel URL</option><option value="p">Post URL</option><option value="tv">TV URL</option></select></label>
+<label>Saved month<select id="month"><option value="">Any month</option><option value="?">Unknown date</option></select></label>
+<label>Order<select id="sort"><option value="old">Oldest first</option><option value="new">Newest first</option></select></label>
+<label>Selection<select id="selection"><option value="">Everything</option><option value="picked">Shortlist only</option></select></label>
+</div>
+<div class="row"><b id="total" role="status"></b><button id="clear">Clear filters</button></div>
+<section id="list" aria-label="Results"></section>
+<nav><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></nav>
+</main>
+<script type="application/json" id="index">@@DATA@@</script>
+<script>
+const el=id=>document.getElementById(id)
+const {items,counts}=JSON.parse(el('index').textContent)
+const fold=s=>s.normalize('NFKC').toLowerCase()
+const names=[...new Set(items.flatMap(i=>i.collections))].sort()
+const months=[...new Set(items.flatMap(i=>i.saved.map(t=>t.slice(0,7))))].sort().reverse()
+const chosen=new Map(), size=24
+let page=0, results=[]
+function add(parent,tag,value,cls=''){
+ const node=document.createElement(tag)
+ node.textContent=value
+ node.className=cls
+ parent.append(node)
+ return node
+}
+for(const [name,n] of Object.entries(counts)) add(el('issues'),'li',n+' · '+name)
+el('intro').textContent=items.length.toLocaleString('en-US')+' links · '+names.length+' folder names · Saved dates in UTC'
+names.forEach((v,i)=>el('folder').add(new Option(v,String(i))))
+months.forEach(v=>el('month').add(new Option(v,v)))
+for(const i of items) i.terms=fold([i.code,...i.creators.map(c=>'@'+c),...i.captions,...i.tags.map(t=>'#'+t),...i.extra,...i.collections,...i.possible_repairs].join(' '))
+function show(i){
+ const card=add(el('list'),'article','')
+ const label=add(card,'div','','row')
+ add(label,'span',i.routes.map(v=>({p:'POST',tv:'TV',reel:'REEL'})[v]).join(' / ')+' URL','type')
+ add(label,'small',i.saved.length>1?'Conflicting dates':i.saved[0]?.slice(0,10)||'Unknown date')
+ if(i.saved.length>1) add(card,'small',i.saved.join(' · '))
+ add(card,'b',i.creators.join(' / ')||'Creator unavailable')
+ add(card,'p',i.captions.join('\n')||'No caption in this record')
+ if(i.tags.length) add(card,'small',i.tags.map(t=>'#'+t).join(' '))
+ if(i.extra.length) add(card,'small','Other text · '+i.extra.join(' / '))
+ if(i.possible_repairs.length) add(card,'small','Possible text repair · '+i.possible_repairs.join(' / '))
+ if(i.collections.length) add(card,'div',i.collections.join('  /  '),'folder')
+ add(card,'small',i.code)
+ const bottom=add(card,'div','','row')
+ const a=add(bottom,'a','Open post ↗')
+ a.href=i.url;a.rel='noopener noreferrer';a.target='_blank'
+ const saved=chosen.has(i.code)
+ const b=add(bottom,'button',saved?'Remove':'Shortlist')
+ b.setAttribute('aria-pressed',String(saved))
+ b.onclick=()=>{
+   if(chosen.has(i.code)) chosen.delete(i.code)
+   else chosen.set(i.code,i.url)
+   el('download').disabled=!chosen.size
+   el('download').textContent='Export shortlist ('+chosen.size+')'
+   if(el('selection').value) filter(false)
+   else {b.setAttribute('aria-pressed',String(chosen.has(i.code)));b.textContent=chosen.has(i.code)?'Remove':'Shortlist'}
+ }
+}
+function render(){
+ const pages=Math.max(1,Math.ceil(results.length/size))
+ page=Math.max(0,Math.min(page,pages-1))
+ el('total').textContent=results.length? (page*size+1)+'–'+Math.min((page+1)*size,results.length)+' of '+results.length+' matches':'No matches. Try clearing a filter.'
+ el('list').replaceChildren()
+ results.slice(page*size,(page+1)*size).forEach(show)
+ el('prev').disabled=page===0
+ el('next').disabled=page===pages-1
+ el('page').textContent=(page+1)+' / '+pages
+}
+function filter(reset=true){
+ if(reset) page=0
+ const query=el('search').value.trim()
+ const exact=query.startsWith('code:')?query.slice(5).trim():null
+ const terms=fold(query).split(/\s+/)
+ const f=el('folder').value,k=el('kind').value,m=el('month').value
+ results=items.filter(i=>
+   (!f || (f==='-1'?!i.collections.length:i.collections.includes(names[Number(f)]))) &&
+   (!m || (m==='?'?!i.saved.length:i.saved.some(t=>t.startsWith(m)))) &&
+   (!k || i.routes.includes(k)) &&
+   (!el('selection').value || chosen.has(i.code)) &&
+   (exact===null?terms.every(term=>i.terms.includes(term)):i.code===exact))
+ const old=el('sort').value==='old'
+ const time=i=>old?i.saved[0]:i.saved.at(-1)
+ results.sort((a,b)=>time(a)&&time(b)?(old?1:-1)*time(a).localeCompare(time(b)):Number(!!time(b))-Number(!!time(a)))
+ render()
+}
+el('search').oninput=()=>filter()
+for(const s of document.querySelectorAll('select')) s.onchange=()=>filter()
+el('clear').onclick=()=>{
+ el('search').value=''
+ for(const s of document.querySelectorAll('select')) s.selectedIndex=0
+ filter()
+}
+for(const [id,step] of [['prev',-1],['next',1]]) el(id).onclick=()=>{
+ page+=step;render();el('total').scrollIntoView()
+}
+el('download').onclick=()=>{
+ const selected=Array.from(chosen,([code,url])=>({code,url}))
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(selected,null,2)],{type:'application/json'}))
+ a.download='saved-shortlist.json';a.click()
+ setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+filter()
+</script>
+</html>

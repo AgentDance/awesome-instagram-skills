@@ -11,7 +11,12 @@
     "blob_sha": "7c0a175fd6957e087b88e082937142d827ae7ef9",
     "reviewed_at": "2026-12-12",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": true,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "canvora-instagram-carousel",
@@ -25,7 +30,12 @@
     "blob_sha": "2f1e5f3693e3630136a3101e4d603a99fc3548e3",
     "reviewed_at": "2026-12-12",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": true,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "instagram-analytics",
@@ -39,7 +49,12 @@
     "blob_sha": "72937de0947deeed48ddea0b1038c7db8c0f9d89",
     "reviewed_at": "2026-12-12",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": true,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "publora-instagram",
@@ -53,7 +68,12 @@
     "blob_sha": "8453757288aa1077f62386640f2e2c09a427ac57",
     "reviewed_at": "2026-12-12",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": true,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "motion-reel",
@@ -67,7 +87,12 @@
     "blob_sha": "0f196209c84b5a46c886ba1b66b5db3077a6bfca",
     "reviewed_at": "2026-12-12",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": false,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "reelary-vertical-video",
@@ -81,7 +106,12 @@
     "blob_sha": "4eba23a5d68a22f0f972e8314e64e679b2091754",
     "reviewed_at": "2026-12-12",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": true,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "postnitro",
@@ -95,7 +125,12 @@
     "blob_sha": "42905f4ac1e850d4b0a2fbc2d0b4399b645d698a",
     "reviewed_at": "2026-12-12",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": true,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "reelsfarm-social-scheduler",
@@ -109,7 +144,12 @@
     "blob_sha": "3afe2f19502f76652be905802d40b51d59166586",
     "reviewed_at": "2026-12-12",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": true,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "postwharf",
@@ -123,7 +163,12 @@
     "blob_sha": "2e984ae671837fdbaaf9595ab972840e34aff4d2",
     "reviewed_at": "2026-12-12",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": false,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "boring-instagram-publisher",
@@ -137,7 +182,12 @@
     "blob_sha": "d5507f7b9f925d27e851f4995872f0650ca67eb5",
     "reviewed_at": "2026-12-12",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": true,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "guionizacion-historias-formula100k",
@@ -151,7 +201,12 @@
     "blob_sha": "13fd95fd4e0a52da04ea60f19fe8aa3fa0eeb70d",
     "reviewed_at": "2026-12-13",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": true,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "historias-a-imagenes-nanobanana",
@@ -165,7 +220,12 @@
     "blob_sha": "66beb82c2acb058db92e27110e8baf852d5756a0",
     "reviewed_at": "2026-12-13",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "clean",
+      "warnings": true,
+      "checked": "2026-12-13"
+    }
   },
   {
     "slug": "mira-video-transcript",
@@ -179,7 +239,13 @@
     "blob_sha": "3c63df025377a45a1979110c6ca4eaebda485040",
     "reviewed_at": "2026-12-13",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "suspicious",
+      "warnings": true,
+      "checked": "2026-12-13"
+    },
+    "caution": "The activation rule may send a shared link for external processing without an explicit transcription request."
   },
   {
     "slug": "veezvg-episode-to-instagram",
@@ -193,7 +259,13 @@
     "blob_sha": "98c2958196713e9e0627b36ded3a1d09b97c4167",
     "reviewed_at": "2026-12-13",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "suspicious",
+      "warnings": true,
+      "checked": "2026-12-13"
+    },
+    "caution": "Review helper scripts that handle sensitive recordings and signed-in publishing before granting access."
   },
   {
     "slug": "adaptlypost",
@@ -207,6 +279,12 @@
     "blob_sha": "bc3c9241d4b6c1d2e638940e183303512ba6c564",
     "reviewed_at": "2026-12-13",
     "runtime_status": "not_tested",
-    "distribution": "link_only"
+    "distribution": "link_only",
+    "registry_scan": {
+      "status": "suspicious",
+      "warnings": true,
+      "checked": "2026-12-13"
+    },
+    "caution": "Treat draft uploads as potentially public. Confirm storage visibility before sending any unpublished media."
   }
 ]
