@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:05,000
+Today I want to talk about the opening of a short video.
+
+2
+00:00:05,000 --> 00:00:10,000
+I tried two versions of the same tutorial.
+
+3
+00:00:10,000 --> 00:00:14,500
+My first version opened on a blank text box.
+
+4
+00:00:14,500 --> 00:00:19,000
+The second opened on the finished carousel.
+
+5
+00:00:19,000 --> 00:00:23,000
+But I changed the headline too.
+
+6
+00:00:23,000 --> 00:00:29,000
+I can't tell which change mattered.
+
+7
+00:00:29,000 --> 00:00:34,500
+Next time I'll keep the headline and change only the image.
+
+8
+00:00:34,500 --> 00:00:39,000
+Thanks for watching.

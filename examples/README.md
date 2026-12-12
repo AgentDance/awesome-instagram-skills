@@ -1,4 +1,4 @@
-# Seven Instagram tasks to try offline
+# Nine Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -106,3 +106,39 @@ The sample contains 16 posts. Median saves divided by reach were 2.64% across si
 ```
 
 The highest-ranked passage starts at 00:46. The next two start at 00:24 and 01:10. Read the lines around each timestamp to make sure a short clip would preserve the speaker’s point. The tool returns candidates. You still choose and cut the excerpt.
+
+## Choose where to cut a Reel
+
+A candidate can earn the highest score and still start halfway through a comparison. Try [Content Repurposer](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/content-repurposer/SKILL.md) with [hook-check.srt](hook-check.srt). Save the raw subtitle file in the outer folder of the [same download](#run-three-checks-from-one-download), next to the skills folder.
+
+```sh
+(cd skills/content-repurposer && python3 -B scripts/segment.py ../../hook-check.srt --window 13 --json)
+```
+
+Read the first result. What does “the second” refer to? Open cue 3 to see what the first version looked like.
+
+| Time in seconds | What the subtitles contain | Editing decision |
+|---|---|---|
+| 10.00–14.50 | The first version opens on a blank text box. | Move the in point back to include the baseline. |
+| 14.50–29.00 | The top suggestion includes the finished carousel and a different headline. | Keep the caveat. Two things changed. |
+| 29.00–34.50 | The next test keeps the headline fixed. | End after the practical takeaway. |
+
+**Suggested cut** · 10.00–34.50 seconds. The script ranked three passages. The wider cut is an editorial choice. No result in the source tells us which version performed better.
+
+## Recover a missing carousel slide
+
+Save [tutorial.txt](tutorial.txt) beside the subtitle file. This time the source is an article. Use paragraph numbers for citations because the script estimates time from the text.
+
+```sh
+(cd skills/content-repurposer && python3 -B scripts/segment.py ../../tutorial.txt --window 16 --json)
+```
+
+The top passage starts with “Second”. Open the earlier passage and find the missing instruction. With the Skill loaded, attach the article and ask for three slides that cite the original paragraph. Check whether the draft preserves this order.
+
+| Slide | Draft copy | Check against paragraph 2 |
+|---|---|---|
+| 1 | Mute the opening. | Can you name the tool? |
+| 2 | Pause on the result. | Can you read the answer? |
+| 3 | Play with sound. | Does the result appear when you hear it? |
+
+The command finds passages. The table is one possible draft. Design and publish the slides yourself.
