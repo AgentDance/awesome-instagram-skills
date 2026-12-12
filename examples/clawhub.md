@@ -84,6 +84,38 @@ Send photos, carousels or Reels through the Boring connector. The MCP link conta
 
 Reviewed 2026-12-12 · SHA-256 `9febee96523d04f6d271b7807dfbc4e22241a6bdf41e87c8cb678df7a1fda4c6`
 
+## Guiones de Historias
+
+Draft a three to six frame Instagram Story in Spanish, including the copy, visual brief and handoff file for each sequence. For OpenClaw with the separate [F100K bridge](https://clawhub.ai/formula100k/skills/f100k-puente). Review its broader permissions and confirm the Telegram recipient before sharing brand files. The instructions declare 1.0.0.
+
+[SKILL.md v1.0.2](https://clawhub.ai/api/v1/skills/guionizacion-historias-formula100k/file?path=SKILL.md&version=1.0.2) · [Release manifest and MIT-0 license](https://clawhub.ai/api/v1/skills/guionizacion-historias-formula100k/versions/1.0.2) · [@formula100k on ClawHub](https://clawhub.ai/formula100k/skills/guionizacion-historias-formula100k)
+
+Reviewed 2026-12-13 · SHA-256 `64ffd69faa439a35f1ef2524738fc6921bfc0bcda5d404a6763f43d922119794`
+
+## Historias a Imágenes
+
+Match selected brand photos to a Spanish Story script, then render frames or return image prompts. Uses the F100K bridge and OpenClaw. Review proposed costs and approve any photo transfers to Gemini or Higgsfield and delivery through Telegram. The instructions declare 1.0.0.
+
+[SKILL.md v1.0.2](https://clawhub.ai/api/v1/skills/historias-a-imagenes-nanobanana/file?path=SKILL.md&version=1.0.2) · [Release manifest and MIT-0 license](https://clawhub.ai/api/v1/skills/historias-a-imagenes-nanobanana/versions/1.0.2) · [@formula100k on ClawHub](https://clawhub.ai/formula100k/skills/historias-a-imagenes-nanobanana)
+
+Reviewed 2026-12-13 · SHA-256 `b2a16509e130f0368dea64abcd68360bdd1720f228192cbe3e5b56b5817d1ccb`
+
+## Mira Video Transcript
+
+Extract speech, screen text and captions from an authorized Reel link, keeping creator statements separate from generated estimates. Sends the link to the Mira MCP connector and requires a subscription. Check usage rights before requesting media files.
+
+[SKILL.md v1.0.6](https://clawhub.ai/api/v1/skills/mira-video-transcript/file?path=SKILL.md&version=1.0.6) · [Release manifest and MIT-0 license](https://clawhub.ai/api/v1/skills/mira-video-transcript/versions/1.0.6) · [@narekchang on ClawHub](https://clawhub.ai/narekchang/skills/mira-video-transcript)
+
+Reviewed 2026-12-13 · SHA-256 `16b148d2f96c4d549712bb3779f93a103c570242ae09dcd67c187c8788af3e59`
+
+## Episode to Instagram
+
+Turn an owned video podcast into a timestamped quote list, carousel slides and a Reel draft. Uses Node.js, FFmpeg, ffprobe, OpenAI transcription and an authenticated OpenClaw browser. Review external API costs and approve Slack previews separately from publishing. The instruction name is episode-to-instagram.
+
+[SKILL.md v1.0.1](https://clawhub.ai/api/v1/skills/veezvg-episode-to-instagram/file?path=SKILL.md&version=1.0.1) · [Release manifest and MIT-0 license](https://clawhub.ai/api/v1/skills/veezvg-episode-to-instagram/versions/1.0.1) · [@veezvg on ClawHub](https://clawhub.ai/veezvg/skills/veezvg-episode-to-instagram)
+
+Reviewed 2026-12-13 · SHA-256 `0ecfa5210e2a6c367d699c168d75c1f8daec087708e9a7a317c2b715f0a5f80b`
+
 ## Publisher guides
 
 These guides explain setup for skills already listed in the GitHub directory. The guides can change independently of the reviewed revisions.

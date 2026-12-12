@@ -962,6 +962,21 @@ The span format guide lives under cut. Use your own project files for the edit.
 - [`skills/reel-diagnosis/dashboard-data.md`](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/reel-diagnosis/dashboard-data.md)
 - [`skills/reel-diagnosis/dashboard.html`](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/reel-diagnosis/dashboard.html)
 
+### Otto Story Sequence
+
+[Open instructions](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/story-sequence/SKILL.md) · [Source ZIP](https://codeload.github.com/ottowebmaster/otto-content-skills/zip/115610eabe9df911c32c1201faa31652a9fdb30c) · [Terms](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/LICENSE)
+
+- Start at `skills/story-sequence/SKILL.md`
+- [`skills/story-sequence/otto-rules.md`](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/story-sequence/otto-rules.md)
+
+### Otto Weekly Social Review
+
+[Open instructions](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/weekly-social-review/SKILL.md) · [Source ZIP](https://codeload.github.com/ottowebmaster/otto-content-skills/zip/115610eabe9df911c32c1201faa31652a9fdb30c) · [Terms](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/LICENSE)
+
+- Start at `skills/weekly-social-review/SKILL.md`
+- [`skills/weekly-social-review/dashboard-data.md`](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/weekly-social-review/dashboard-data.md)
+- [`skills/weekly-social-review/dashboard.html`](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/weekly-social-review/dashboard.html)
+
 ### Perfil
 
 [Open instructions](https://github.com/andreoliveiras/skills-de-conteudo/blob/95b05aefe066a7ea91f1d47e5cfe148214cd6576/skills/perfil/SKILL.md) · [Source ZIP](https://codeload.github.com/andreoliveiras/skills-de-conteudo/zip/95b05aefe066a7ea91f1d47e5cfe148214cd6576) · [Terms](https://github.com/andreoliveiras/skills-de-conteudo/blob/95b05aefe066a7ea91f1d47e5cfe148214cd6576/LICENSE)
