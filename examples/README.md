@@ -1,4 +1,4 @@
-# Fifteen Instagram tasks to try offline
+# Sixteen Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -264,3 +264,26 @@ For episode 2, try “Why does your bio send people nowhere?” The pinned check
 For a visual variation, filter the CSV to **Reel Rescue**. Use the Skill’s cover notes to draw a blue cover with a white title and large lime number. Change the topic from Audio to Pacing to Captions. At thumbnail size, can you find part three without reading the topic?
 
 Check the calendar against your actual capacity. Four slots and six spare ideas should account for all ten episodes. Leave any archive keyword or messaging setup disconnected during this exercise.
+
+## Check a creator brief
+
+[UGC Brief by Fliqr AI](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/ugc-brief/SKILL.md) · [Source and companion files](downloads.md#ugc-brief) · [Six practice prompts and worked answers](briefs.csv)
+
+A creator gets a backpack and a line to say on camera. “Fits every laptop.” The only spec in the email is a sleeve for a 13-inch laptop. What should the creator film?
+
+Keep the shared Instagram playbook alongside the Skill. With the Skill loaded, paste this request.
+
+> Check this Instagram brief for a commuter backpack. The proposed line is “Fits every laptop.” The supplied spec says “Sleeve for a 13-inch laptop.” Show me a line to avoid, a supported alternative and a shot that demonstrates it. Leave missing terms open. Keep this offline.
+
+A useful draft flags **every**. Ask the creator to show the sleeve, slide in the sample 13-inch laptop and close the bag. Check that the sample actually fits before using the footage. That one demonstration says nothing about larger models.
+
+Try another row from the CSV. Paste just the prompt column, then compare your draft with the worked answer. The sample facts belong to separate deals.
+
+| Task | What to check |
+| --- | --- |
+| Shot list | Both hands return to frame once the phone is mounted. |
+| Brand reply | One Reel is confirmed. Ask about paid usage before assuming permission. |
+| Hooks | Keep the tote and colors fixed. Change how the opening introduces them. |
+| Creator codes | BLUE leads on requests, 40 to 12. GOLD leads on orders, 6 to 2. These totals alone cannot explain the difference. |
+| Claims | Match the wording to the product information you can support. |
+| Delivery | The sample agreement includes one Reel, three Story frames and one round of edits. It explicitly excludes raw footage. |
