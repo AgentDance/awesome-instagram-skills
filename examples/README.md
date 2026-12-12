@@ -1,4 +1,4 @@
-# Sixteen Instagram tasks to try offline
+# Seventeen Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -287,3 +287,21 @@ Try another row from the CSV. Paste just the prompt column, then compare your dr
 | Creator codes | BLUE leads on requests, 40 to 12. GOLD leads on orders, 6 to 2. These totals alone cannot explain the difference. |
 | Claims | Match the wording to the product information you can support. |
 | Delivery | The sample agreement includes one Reel, three Story frames and one round of edits. It explicitly excludes raw footage. |
+
+## Check a collaboration invite
+
+Use [Brand Pitch](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/brand-pitch/SKILL.md) and its [companion files](downloads.md#brand-pitch).
+
+Imagine you teach photo editing and another creator just posted a phone portrait tutorial. Ask for a private Instagram DM proposing one joint Reel. Specify who shoots, who edits and what each audience learns. Keep it in drafts.
+
+Our first version asked both “Could we make one Reel together?” and “Want to try it?” The included copy checker flagged two questions. We changed the first question into a proposal.
+
+```text
+I watched your phone portrait tutorial.
+One idea for a joint Reel.
+You shoot the portrait. I edit it.
+Your viewers see the edit. Mine learn the setup.
+Want to try it?
+```
+
+Save the five lines as `pitch.txt` in the downloaded repository. Run `python3 skills/polish/scripts/polish.py pitch.txt --mode dm`. Our revised draft passed with one question. The checker cannot tell whether you watched the tutorial. Replace the opening with a detail you actually noticed before contacting anyone.
