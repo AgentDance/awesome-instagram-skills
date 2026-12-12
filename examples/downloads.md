@@ -120,6 +120,8 @@ Keep ig-human for the language pass. The checker can miss a repeated request.
 
 - Start at `skills/ig-carousel/SKILL.md`
 - [`skills/ig-human/SKILL.md`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-human/SKILL.md)
+- [`skills/ig-caption/SKILL.md`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-caption/SKILL.md)
+- [`skills/ig-caption/caption.py`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-caption/caption.py)
 
 ### IG Hashtag Strategist
 
@@ -171,6 +173,7 @@ Inspect the connector configuration and permissions before enabling it. A ZIP do
 [Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reply/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
 
 - Start at `skills/ig-reply/SKILL.md`
+- [`skills/ig-reel/SKILL.md`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/SKILL.md)
 
 ### IG Repurpose
 
