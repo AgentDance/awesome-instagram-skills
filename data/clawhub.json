@@ -194,5 +194,19 @@
     "reviewed_at": "2026-12-13",
     "runtime_status": "not_tested",
     "distribution": "link_only"
+  },
+  {
+    "slug": "adaptlypost",
+    "owner": "tarasshyn",
+    "name": "AdaptlyPost",
+    "version": "1.43.0",
+    "summary": "Prepare an Instagram carousel with a specific fit mode, separate platform media and a draft or publishing time.",
+    "requirements": "Requires curl, an AdaptlyPost API token, a connected account and the appropriate workspace role. Check the selected account and authorize storage uploads and live publishing separately.",
+    "license": "MIT-0",
+    "sha256": "4349a5583759b4f10d2a04c3d8c1fa61b5bd410fa78a2590b334d36e7e832484",
+    "blob_sha": "bc3c9241d4b6c1d2e638940e183303512ba6c564",
+    "reviewed_at": "2026-12-13",
+    "runtime_status": "not_tested",
+    "distribution": "link_only"
   }
 ]

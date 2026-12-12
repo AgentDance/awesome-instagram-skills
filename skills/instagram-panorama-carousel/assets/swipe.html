@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Carousel proof</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f5ef;color:#1d232a;font:16px/1.45 system-ui;margin:0}
+main{max-width:920px;margin:0 auto;padding:clamp(14px,4vw,38px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h1{font:normal 38px/1 Georgia;margin:4px 0 10px;letter-spacing:-.04em}
+small{font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+p{margin:8px 0 16px}
+a{color:white;background:#204d41;padding:12px 18px;text-decoration:none;border-radius:9px;font-weight:600}
+section{display:grid;grid-template-columns:minmax(210px,370px) minmax(0,1fr);gap:26px;align-items:start}
+figure{margin:0;position:relative;overflow:hidden;background:#e3e5de;touch-action:pan-y;cursor:grab;aspect-ratio:1080/@height}
+#strip{height:100%;display:flex;user-select:none;cursor:grab}
+#strip img{flex:0 0 100%;width:100%;height:100%;pointer-events:none}
+.guide:after{content:"";position:absolute;inset:0 auto 0 50%;border-left:1px dashed white;box-shadow:1px 0 0 #1117;pointer-events:none}
+nav{display:flex;align-items:center;justify-content:space-between;gap:5px;margin:9px 0}
+button{font:inherit;min-height:42px;cursor:pointer;background:white;color:inherit;border:1px solid #b9c3bc;border-radius:9px;padding:6px 13px}
+button:disabled{opacity:.45}
+button[aria-pressed=true]{background:#204d41;color:white}
+#slider{width:100%;accent-color:#204d41}
+aside{background:white;padding:18px;border-radius:12px;min-width:0}
+h2{font-size:19px;margin:0 0 12px}
+#joins{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+dl{margin:18px 0 0}
+dl div{display:flex;justify-content:space-between;border-top:1px solid #dfe3db;padding:10px 0}
+dd{font-weight:650;margin:0}
+#thumbs{display:flex;overflow:auto;gap:6px;margin-top:12px}
+#thumbs button{padding:4px;min-width:48px;border-radius:5px}
+#thumbs img{display:block;width:58px;max-width:100%;aspect-ratio:1080/@height}
+@media(max-width:690px){section{display:block}section>div{max-width:360px;margin:auto}aside{margin-top:12px}h1{font-size:30px}header{gap:4px}a{padding:9px 12px}}
+</style>
+<main>
+<header><div><small>Panorama · @count slides</small><h1>Check the swipe</h1></div><a href="slides.zip" download>Save all PNGs</a></header>
+<p>Swipe across the image or drag the slider. Choose a seam to see the two edges together.</p>
+<section>
+<div>
+<figure><div id="strip"></div></figure>
+<nav><button id="prev" aria-label="Previous slide">←</button><strong id="label" aria-live="polite"></strong><button id="next" aria-label="Next slide">→</button></nav>
+<input id="slider" type="range" min="0" step="0.001" value="0" aria-label="Swipe position">
+</div>
+<aside>
+<h2>Inspect the seams</h2>
+<div id="joins"></div>
+<label><input type="checkbox" id="guide"> Show center guide</label>
+<dl><div><dt>Slide size</dt><dd>1080 × @height</dd></div>
+<div><dt>Source retained</dt><dd>@retained%</dd></div>
+<div><dt>Canvas filled</dt><dd>@coverage%</dd></div>
+<div><dt>Scale</dt><dd>@scale</dd></div></dl>
+<p>Upload the numbered slides in order. Use the same @ratio crop throughout and check the posting preview. App spacing can vary.</p>
+<h2>Slide order</h2><div id="thumbs"></div>
+</aside></section>
+</main>
+<script>
+const find=id=>document.getElementById(id), strip=find('strip'), slider=find('slider'), count=@count;
+slider.max=count-1;
+let position=0, drag;
+function go(value){
+ position=Math.max(0,Math.min(count-1,value));
+ strip.style.transform='translateX('+(-100*position)+'%)';
+ slider.value=position;
+ const i=Math.floor(position)+1, seam=position%1===0.5;
+ find('label').textContent=Number.isInteger(position)?'Slide '+i+' of '+count:
+ (seam?'Seam ':'Sliding ')+i+' / '+(i+1);
+ find('prev').disabled=position===0;
+ find('next').disabled=position===count-1;
+ document.querySelectorAll('[data-pos]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.pos===position)));
+}
+function button(container,value,text){
+ const b=document.createElement('button');
+ b.textContent=text;b.dataset.pos=value;b.onclick=()=>go(value);
+ find(container).append(b);return b;
+}
+for(let i=0;i<count;i++){
+ const image=new Image();
+ image.src='slides/'+String(i+1).padStart(2,'0')+'.png';
+ image.alt='Slide '+(i+1);
+ image.onerror=()=>find('label').textContent='Keep slides/ beside this page';
+ strip.append(image);
+ const thumb=button('thumbs',i,String(i+1));thumb.prepend(image.cloneNode());
+ if(i<count-1)button('joins',i+.5,(i+1)+' / '+(i+2));
+}
+find('prev').onclick=()=>go(Math.ceil(position)-1);
+find('next').onclick=()=>go(Math.floor(position)+1);
+slider.oninput=()=>go(+slider.value);
+find('guide').onchange=e=>strip.parentNode.classList.toggle('guide',e.target.checked);
+const viewer=strip.parentElement;
+viewer.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ viewer.setPointerCapture(e.pointerId);
+ drag=[e.clientX,position,e.pointerId];
+};
+viewer.onpointermove=e=>{if(drag&&drag[2]===e.pointerId)go(drag[1]+(drag[0]-e.clientX)/strip.clientWidth)};
+viewer.onpointercancel=viewer.onpointerup=viewer.onlostpointercapture=e=>{if(drag&&drag[2]===e.pointerId)drag=null};
+go(0);
+</script>
+</html>

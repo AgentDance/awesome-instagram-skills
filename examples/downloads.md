@@ -124,6 +124,14 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - [`skills/carousel-field-manual/render.mjs`](https://github.com/taelo82/carousel-skills/blob/39398d7f053d1df42a01b97c81c2dcfbcd4a5f46/skills/carousel-field-manual/render.mjs)
 - [`skills/carousel-field-manual/template.html`](https://github.com/taelo82/carousel-skills/blob/39398d7f053d1df42a01b97c81c2dcfbcd4a5f46/skills/carousel-field-manual/template.html)
 
+### Carousel Forge
+
+[Open instructions](https://github.com/madelacruzs/carousel-forge/blob/1aa2e1096b02b905de163de94d6e1f14f2c647a3/skills/instagram-carousel/SKILL.md) · [Source ZIP](https://codeload.github.com/madelacruzs/carousel-forge/zip/1aa2e1096b02b905de163de94d6e1f14f2c647a3) · [Terms](https://github.com/madelacruzs/carousel-forge/blob/1aa2e1096b02b905de163de94d6e1f14f2c647a3/LICENSE)
+
+- Start at `skills/instagram-carousel/SKILL.md`
+- [`examples/demo/carousel.yaml`](https://github.com/madelacruzs/carousel-forge/blob/1aa2e1096b02b905de163de94d6e1f14f2c647a3/examples/demo/carousel.yaml)
+- [`package.json`](https://github.com/madelacruzs/carousel-forge/blob/1aa2e1096b02b905de163de94d6e1f14f2c647a3/package.json)
+
 ### Carousel MP4
 
 [Open instructions](https://github.com/Yupzao/instagram-carousel-skill/blob/25d2044d80becedae8db60aa8f7abde47d755a65/skills/carousel-mp4/SKILL.md) · [Source ZIP](https://codeload.github.com/Yupzao/instagram-carousel-skill/zip/25d2044d80becedae8db60aa8f7abde47d755a65) · [Terms](https://github.com/Yupzao/instagram-carousel-skill/blob/25d2044d80becedae8db60aa8f7abde47d755a65/LICENSE)
@@ -811,6 +819,14 @@ Review permissions and metric definitions before making any live requests.
 - Start at `skills/instagram-growth-manager/SKILL.md`
 - [`README.md`](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/README.md)
 
+### Instagram Image Ad Concepts
+
+[Open instructions](https://github.com/treasure-data/td-skills/blob/9dc56afa428735598cf09e68edcf2958762b8a23/creative-skills/multi-channel-ad-ideation/channels/instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/treasure-data/td-skills/zip/9dc56afa428735598cf09e68edcf2958762b8a23) · [Terms](https://github.com/treasure-data/td-skills/blob/9dc56afa428735598cf09e68edcf2958762b8a23/LICENSE)
+
+- Start at `creative-skills/multi-channel-ad-ideation/channels/instagram/SKILL.md`
+- [`creative-skills/multi-channel-ad-ideation/SKILL.md`](https://github.com/treasure-data/td-skills/blob/9dc56afa428735598cf09e68edcf2958762b8a23/creative-skills/multi-channel-ad-ideation/SKILL.md)
+- [`creative-skills/multi-channel-ad-ideation/examples/complete-campaign.md`](https://github.com/treasure-data/td-skills/blob/9dc56afa428735598cf09e68edcf2958762b8a23/creative-skills/multi-channel-ad-ideation/examples/complete-campaign.md)
+
 ### Instagram Insights Verifier
 
 [Open instructions](https://github.com/mohitagw15856/pm-claude-skills/blob/e987bc0672583be113493cb28759c2f5426898a4/skills/instagram-insights-verifier/SKILL.md) · [Source ZIP](https://codeload.github.com/mohitagw15856/pm-claude-skills/zip/e987bc0672583be113493cb28759c2f5426898a4) · [Terms](https://github.com/mohitagw15856/pm-claude-skills/blob/e987bc0672583be113493cb28759c2f5426898a4/LICENSE)
@@ -1159,6 +1175,22 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `skills/performance-auditor/SKILL.md`
 - [`skills/performance-auditor/examples/cases.json`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/performance-auditor/examples/cases.json)
 - [`skills/performance-auditor/scripts/audit.py`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/performance-auditor/scripts/audit.py)
+
+### Photo Studio Exports
+
+[Open instructions](https://github.com/yuvalkolodkingal/photo-studio/blob/f800e7464f4a65f66c4c2806d0e6de3881361766/SKILL.md) · [Source ZIP](https://codeload.github.com/yuvalkolodkingal/photo-studio/zip/f800e7464f4a65f66c4c2806d0e6de3881361766) · [Terms](https://github.com/yuvalkolodkingal/photo-studio/blob/f800e7464f4a65f66c4c2806d0e6de3881361766/LICENSE)
+
+- Start at `SKILL.md`
+- [`references/export.md`](https://github.com/yuvalkolodkingal/photo-studio/blob/f800e7464f4a65f66c4c2806d0e6de3881361766/references/export.md)
+- [`photostudio/presets/export/instagram_portrait.yaml`](https://github.com/yuvalkolodkingal/photo-studio/blob/f800e7464f4a65f66c4c2806d0e6de3881361766/photostudio/presets/export/instagram_portrait.yaml)
+
+### Photoshop Carousel Split
+
+[Open instructions](https://github.com/alisaitteke/photoshop-mcp/blob/d68a74f33d8f3e4e95f28499e1b1258d2073c5af/skills/photoshop-recipes/SKILL.md) · [Source ZIP](https://codeload.github.com/alisaitteke/photoshop-mcp/zip/d68a74f33d8f3e4e95f28499e1b1258d2073c5af) · [Terms](https://github.com/alisaitteke/photoshop-mcp/blob/d68a74f33d8f3e4e95f28499e1b1258d2073c5af/LICENSE)
+
+- Start at `skills/photoshop-recipes/SKILL.md`
+- [`src/tools/recipes/split-carousel.ts`](https://github.com/alisaitteke/photoshop-mcp/blob/d68a74f33d8f3e4e95f28499e1b1258d2073c5af/src/tools/recipes/split-carousel.ts)
+- [`src/prompts/templates/split-carousel.ts`](https://github.com/alisaitteke/photoshop-mcp/blob/d68a74f33d8f3e4e95f28499e1b1258d2073c5af/src/prompts/templates/split-carousel.ts)
 
 ### Platform Safe Zones
 
@@ -1641,6 +1673,14 @@ Run each Python builder in a separate, freshly created output directory. Both re
 - Start at `skills/viral-instagram-reels/SKILL.md`
 - [`skills/viral-instagram-reels/assets/reels-hook-checklist.md`](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-instagram-reels/assets/reels-hook-checklist.md)
 - [`skills/viral-instagram-reels/assets/trial-reels-decision.md`](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-instagram-reels/assets/trial-reels-decision.md)
+
+### Website Showcase Carousel
+
+[Open instructions](https://github.com/Marius203/claude-skills/blob/45e04c96153282192725453a413cf3dcb60ea91f/romanticized-carousel/SKILL.md) · [Source ZIP](https://codeload.github.com/Marius203/claude-skills/zip/45e04c96153282192725453a413cf3dcb60ea91f) · [Terms](https://github.com/Marius203/claude-skills/blob/45e04c96153282192725453a413cf3dcb60ea91f/LICENSE)
+
+- Start at `romanticized-carousel/SKILL.md`
+- [`romanticized-carousel/scripts/compose_slide.py`](https://github.com/Marius203/claude-skills/blob/45e04c96153282192725453a413cf3dcb60ea91f/romanticized-carousel/scripts/compose_slide.py)
+- [`romanticized-carousel/scripts/render_site.js`](https://github.com/Marius203/claude-skills/blob/45e04c96153282192725453a413cf3dcb60ea91f/romanticized-carousel/scripts/render_site.js)
 
 ### Weekly Creator Report
 

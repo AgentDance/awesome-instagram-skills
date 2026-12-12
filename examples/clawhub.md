@@ -116,6 +116,14 @@ Turn an owned video podcast into a timestamped quote list, carousel slides and a
 
 Reviewed 2026-12-13 · SHA-256 `0ecfa5210e2a6c367d699c168d75c1f8daec087708e9a7a317c2b715f0a5f80b`
 
+## AdaptlyPost
+
+Prepare an Instagram carousel with a specific fit mode, separate platform media and a draft or publishing time. Requires curl, an AdaptlyPost API token, a connected account and the appropriate workspace role. Check the selected account and authorize storage uploads and live publishing separately.
+
+[SKILL.md v1.43.0](https://clawhub.ai/api/v1/skills/adaptlypost/file?path=SKILL.md&version=1.43.0) · [Release manifest and MIT-0 license](https://clawhub.ai/api/v1/skills/adaptlypost/versions/1.43.0) · [@tarasshyn on ClawHub](https://clawhub.ai/tarasshyn/skills/adaptlypost)
+
+Reviewed 2026-12-13 · SHA-256 `4349a5583759b4f10d2a04c3d8c1fa61b5bd410fa78a2590b334d36e7e832484`
+
 ## Publisher guides
 
 These guides explain setup for skills already listed in the GitHub directory. The guides can change independently of the reviewed revisions.
