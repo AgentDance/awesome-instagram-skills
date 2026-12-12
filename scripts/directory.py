@@ -8,7 +8,8 @@ from pathlib import Path
 
 CATEGORIES = ['Strategy & niche research', 'Profile & Instagram SEO', 'Ideas, hooks & scripts',
               'Reels editing & repurposing', 'Captions & accessibility', 'Carousels & design',
-              'Stories & community', 'Publishing & scheduling', 'Analytics & experiments']
+              'Stories & community', 'Publishing & scheduling', 'Analytics & experiments',
+              'Brand partnerships & media kits']
 STAGES = ['Plan & design trials', 'Prepare variants', 'Publish trials', 'Measure & iterate']
 META = 'https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best/'
 WIDE = 'https://github.com/AgentDance/awesome-instagram-skills'
@@ -81,6 +82,7 @@ def render(rows,view):
                '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
                '## Original skills by ReelTrials',
                'These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. All work offline with Python 3.10+.',
+               '- [Reel Media Kit](skills/instagram-reel-media-kit/SKILL.md) · Summarize typical Instagram views at a fixed post age and include your own itemized quote on a printable card.\n'
                '- [Reel Subtitle Check](skills/instagram-reel-subtitle-check/SKILL.md) · Measure SRT cues with your local font, preview line breaks and flag overlapping timestamps before export. Requires Pillow 10.1+.\n'
                '- [Mixed Carousel](skills/instagram-mixed-carousel/SKILL.md) · Fit landscape photos, vertical images and video clips to one canvas with borders, ordered exports and a proof sheet. Requires Pillow 10.1+ and FFmpeg for clips.\n'
                '- [Reel Period Views](skills/instagram-reel-period-views/SKILL.md) · Compare two lifetime exports and split observed gains between new and older Reels in an offline HTML report.\n'

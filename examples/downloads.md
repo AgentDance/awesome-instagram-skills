@@ -176,6 +176,13 @@ Use the shared safety and connector guides even when working from a paste.
 
 - Start at `SKILL.md`
 
+### Creator Collab
+
+[Open instructions](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/creator-collab/SKILL.md) · [Source ZIP](https://codeload.github.com/ottowebmaster/otto-content-skills/zip/115610eabe9df911c32c1201faa31652a9fdb30c) · [Terms](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/LICENSE)
+
+- Start at `skills/creator-collab/SKILL.md`
+- [`skills/creator-collab/otto-rules.md`](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/creator-collab/otto-rules.md)
+
 ### Edit Style
 
 [Open instructions](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/edit-style/SKILL.md) · [Source ZIP](https://codeload.github.com/jsath/claude-skills/zip/e84c14576a2a800bba44a3297edfff77727dfb60) · [Terms](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
@@ -465,6 +472,35 @@ Inspect the connector configuration and permissions before enabling it. A ZIP do
 
 The swipe script lives here. The scoring script and formulas live in ig-reel.
 
+### Influencer Brief
+
+[Open instructions](https://github.com/mohitagw15856/pm-claude-skills/blob/e987bc0672583be113493cb28759c2f5426898a4/skills/influencer-brief/SKILL.md) · [Source ZIP](https://codeload.github.com/mohitagw15856/pm-claude-skills/zip/e987bc0672583be113493cb28759c2f5426898a4) · [Terms](https://github.com/mohitagw15856/pm-claude-skills/blob/e987bc0672583be113493cb28759c2f5426898a4/LICENSE)
+
+- Start at `skills/influencer-brief/SKILL.md`
+- [`README.md`](https://github.com/mohitagw15856/pm-claude-skills/blob/e987bc0672583be113493cb28759c2f5426898a4/README.md)
+
+### Influencer Marketing
+
+[Open instructions](https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/influencer-marketing/SKILL.md) · [Source ZIP](https://codeload.github.com/coreyhaines31/marketingskills/zip/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1) · [Terms](https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/LICENSE)
+
+- Start at `skills/influencer-marketing/SKILL.md`
+- [`skills/influencer-marketing/references/newsletter-sponsorships.md`](https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/influencer-marketing/references/newsletter-sponsorships.md)
+- [`skills/influencer-marketing/references/paid-ads-creator-program.md`](https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/influencer-marketing/references/paid-ads-creator-program.md)
+
+### Influencer Outreach
+
+[Open instructions](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/influencer-outreach/SKILL.md) · [Source ZIP](https://codeload.github.com/milad-ahmd/agent-skills/zip/45dc009244f12e1f3f8766d74f1df70e7b37e1f4) · [Terms](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/LICENSE)
+
+- Start at `skills/influencer-outreach/SKILL.md`
+- [`README.md`](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/README.md)
+
+### Influencer ROI
+
+[Open instructions](https://github.com/brainbytes-dev/everything-claude-marketing/blob/35043d7f0ca19ebcdd6972286b87776c13560ece/skills/influencer/influencer-roi/SKILL.md) · [Source ZIP](https://codeload.github.com/brainbytes-dev/everything-claude-marketing/zip/35043d7f0ca19ebcdd6972286b87776c13560ece) · [Terms](https://github.com/brainbytes-dev/everything-claude-marketing/blob/35043d7f0ca19ebcdd6972286b87776c13560ece/LICENSE)
+
+- Start at `skills/influencer/influencer-roi/SKILL.md`
+- [`README.md`](https://github.com/brainbytes-dev/everything-claude-marketing/blob/35043d7f0ca19ebcdd6972286b87776c13560ece/README.md)
+
 ### Inrō Account Audit
 
 [Open instructions](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/instagram-account-audit/SKILL.md) · [Source ZIP](https://codeload.github.com/inro-app/instagram-agent-skills/zip/9c6932f74c862d35d5371f08abf46b440022c423) · [Terms](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/LICENSE)
@@ -683,6 +719,14 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `opengrowth/skills/trial-reels/SKILL.md`
 - [`opengrowth/skills/trial-reels/scripts/build.py`](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/opengrowth/skills/trial-reels/scripts/build.py)
 
+### Optimize Creator Brand
+
+[Open instructions](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/skills/optimize-creator-brand/SKILL.md) · [Source ZIP](https://codeload.github.com/kabo-sh/kabo-mcp-plugin/zip/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a) · [Terms](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/LICENSE)
+
+- Start at `skills/optimize-creator-brand/SKILL.md`
+- [`skills/optimize-creator-brand/references/brand-kit.md`](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/skills/optimize-creator-brand/references/brand-kit.md)
+- [`skills/optimize-creator-brand/references/creator-brand-kit.schema.json`](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/skills/optimize-creator-brand/references/creator-brand-kit.schema.json)
+
 ### Orshot Carousel
 
 [Open instructions](https://github.com/Orshot-HQ/orshot-agent-skills/blob/9e81414928eb41c8af68577101d91783cef28ef4/skills/orshot-carousel/SKILL.md) · [Source ZIP](https://codeload.github.com/Orshot-HQ/orshot-agent-skills/zip/9e81414928eb41c8af68577101d91783cef28ef4) · [Terms](https://github.com/Orshot-HQ/orshot-agent-skills/blob/9e81414928eb41c8af68577101d91783cef28ef4/LICENSE)
@@ -777,6 +821,14 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `skills/thumbnail/SKILL.md`
 - [`skills/thumbnail/references/concepts.md`](https://github.com/Predisai/predis-skills/blob/ecc32e50e65b67de2f4b497bfc0567a5c4db72fc/skills/thumbnail/references/concepts.md)
 - [`skills/thumbnail/references/predis-mcp.md`](https://github.com/Predisai/predis-skills/blob/ecc32e50e65b67de2f4b497bfc0567a5c4db72fc/skills/thumbnail/references/predis-mcp.md)
+
+### Price Creator Brand Deals
+
+[Open instructions](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/skills/price-creator-brand-deals/SKILL.md) · [Source ZIP](https://codeload.github.com/kabo-sh/kabo-mcp-plugin/zip/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a) · [Terms](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/LICENSE)
+
+- Start at `skills/price-creator-brand-deals/SKILL.md`
+- [`skills/price-creator-brand-deals/references/brand_deal_quote.schema.json`](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/skills/price-creator-brand-deals/references/brand_deal_quote.schema.json)
+- [`skills/price-creator-brand-deals/references/brand_deal_request.schema.json`](https://github.com/kabo-sh/kabo-mcp-plugin/blob/b586b6e1cf22871fef9b1368d3724f2c2e85dc5a/skills/price-creator-brand-deals/references/brand_deal_request.schema.json)
 
 ### Profile Glowup
 
@@ -954,6 +1006,13 @@ Copy the example configuration into your own project and keep account credential
 - Start at `sonido-reel/SKILL.md`
 - [`sonido-reel/assets/music/.gitkeep`](https://github.com/clabza16/skills-edicion/blob/830dea78ccb80ac693b26aa6b52b783a006d7f19/sonido-reel/assets/music/.gitkeep)
 - [`sonido-reel/assets/sfx/.gitkeep`](https://github.com/clabza16/skills-edicion/blob/830dea78ccb80ac693b26aa6b52b783a006d7f19/sonido-reel/assets/sfx/.gitkeep)
+
+### Sponsorship Pitch
+
+[Open instructions](https://github.com/m-binimran/creator-pack/blob/07052a3b47cd6dba976417419be9f8dffc639d95/skills/sponsorship-pitch/SKILL.md) · [Source ZIP](https://codeload.github.com/m-binimran/creator-pack/zip/07052a3b47cd6dba976417419be9f8dffc639d95) · [Terms](https://github.com/m-binimran/creator-pack/blob/07052a3b47cd6dba976417419be9f8dffc639d95/LICENSE)
+
+- Start at `skills/sponsorship-pitch/SKILL.md`
+- [`README.md`](https://github.com/m-binimran/creator-pack/blob/07052a3b47cd6dba976417419be9f8dffc639d95/README.md)
 
 ### Story Funnel
 
