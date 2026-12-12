@@ -257,6 +257,14 @@ Use the shared safety and connector guides even when working from a paste.
 - [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
 - [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
 
+### CommentKeyword CTA
+
+[Open instructions](https://github.com/commentkeyword/instagram-mcp-server/blob/f3c27a1bc63d6174180e796283d83f1148d714a4/skills/comment-to-dm-cta/SKILL.md) · [Source ZIP](https://codeload.github.com/commentkeyword/instagram-mcp-server/zip/f3c27a1bc63d6174180e796283d83f1148d714a4) · [Terms](https://github.com/commentkeyword/instagram-mcp-server/blob/f3c27a1bc63d6174180e796283d83f1148d714a4/LICENSE)
+
+- Start at `skills/comment-to-dm-cta/SKILL.md`
+- [`skills/comment-to-dm-cta/references/api.md`](https://github.com/commentkeyword/instagram-mcp-server/blob/f3c27a1bc63d6174180e796283d83f1148d714a4/skills/comment-to-dm-cta/references/api.md)
+- [`skills/comment-to-dm-cta/references/remotion.md`](https://github.com/commentkeyword/instagram-mcp-server/blob/f3c27a1bc63d6174180e796283d83f1148d714a4/skills/comment-to-dm-cta/references/remotion.md)
+
 ### Content Plan
 
 [Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/content-plan/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
@@ -1113,6 +1121,13 @@ Review permissions and metric definitions before making any live requests.
 - Start at `skills/manychat-migration/SKILL.md`
 - [`README.md`](https://github.com/socialgrow-app/claude-instagram-skills/blob/9b2c6e1862233f28b94ed55f75b51bdc7f8936b4/README.md)
 
+### Manychat Trial Trigger
+
+[Open instructions](https://github.com/slaw469/claude-content-system/blob/0080a802f5f68db558f5cd09e4ab4dc734799d9a/skills/manychat-trial-trigger/SKILL.md) · [Source ZIP](https://codeload.github.com/slaw469/claude-content-system/zip/0080a802f5f68db558f5cd09e4ab4dc734799d9a) · [Terms](https://github.com/slaw469/claude-content-system/blob/0080a802f5f68db558f5cd09e4ab4dc734799d9a/LICENSE)
+
+- Start at `skills/manychat-trial-trigger/SKILL.md`
+- [`guide/08-posting.md`](https://github.com/slaw469/claude-content-system/blob/0080a802f5f68db558f5cd09e4ab4dc734799d9a/guide/08-posting.md)
+
 ### Mostly Carousel Generator
 
 [Open instructions](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/skills/carousel-generator/SKILL.md) · [Source ZIP](https://codeload.github.com/mostly-so/social-media-content-skills/zip/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9) · [Terms](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/LICENSE)
@@ -1310,12 +1325,34 @@ The span format guide lives under cut. Use your own project files for the edit.
 - [`skills/platform-safe-zones/references/export-specs.md`](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/skills/platform-safe-zones/references/export-specs.md)
 - [`skills/platform-safe-zones/references/platforms.json`](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/skills/platform-safe-zones/references/platforms.json)
 
+### Pluggzy Instagram Business
+
+[Open instructions](https://github.com/breakcold/inboxmcp-cursor/blob/e76faa3190b61f5bf083c52f373283fed06fc30b/skills/instagram-business/SKILL.md) · [Source ZIP](https://codeload.github.com/breakcold/inboxmcp-cursor/zip/e76faa3190b61f5bf083c52f373283fed06fc30b) · [Terms](https://github.com/breakcold/inboxmcp-cursor/blob/e76faa3190b61f5bf083c52f373283fed06fc30b/LICENSE)
+
+- Start at `skills/instagram-business/SKILL.md`
+- [`references/account-and-limits.md`](https://github.com/breakcold/inboxmcp-cursor/blob/e76faa3190b61f5bf083c52f373283fed06fc30b/references/account-and-limits.md)
+- [`skills/getting-started/SKILL.md`](https://github.com/breakcold/inboxmcp-cursor/blob/e76faa3190b61f5bf083c52f373283fed06fc30b/skills/getting-started/SKILL.md)
+
 ### PostEverywhere Repurpose Content
 
 [Open instructions](https://github.com/posteverywhere/codex-plugin/blob/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182/skills/repurpose-content/SKILL.md) · [Source ZIP](https://codeload.github.com/posteverywhere/codex-plugin/zip/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182) · [Terms](https://github.com/posteverywhere/codex-plugin/blob/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182/LICENSE)
 
 - Start at `skills/repurpose-content/SKILL.md`
 - [`README.md`](https://github.com/posteverywhere/codex-plugin/blob/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182/README.md)
+
+### Postkey Comment Automation
+
+[Open instructions](https://github.com/Rabbithole-llc/postkey-claude-plugin/blob/4bbf38731538bbdbb702cc667dd42cdecab0561c/skills/comment-to-dm/SKILL.md) · [Source ZIP](https://codeload.github.com/Rabbithole-llc/postkey-claude-plugin/zip/4bbf38731538bbdbb702cc667dd42cdecab0561c) · [Terms](https://github.com/Rabbithole-llc/postkey-claude-plugin/blob/4bbf38731538bbdbb702cc667dd42cdecab0561c/LICENSE)
+
+- Start at `skills/comment-to-dm/SKILL.md`
+- [`skills/get-started/SKILL.md`](https://github.com/Rabbithole-llc/postkey-claude-plugin/blob/4bbf38731538bbdbb702cc667dd42cdecab0561c/skills/get-started/SKILL.md)
+
+### Postkey Inbox Replies
+
+[Open instructions](https://github.com/Rabbithole-llc/postkey-claude-plugin/blob/4bbf38731538bbdbb702cc667dd42cdecab0561c/skills/inbox-replies/SKILL.md) · [Source ZIP](https://codeload.github.com/Rabbithole-llc/postkey-claude-plugin/zip/4bbf38731538bbdbb702cc667dd42cdecab0561c) · [Terms](https://github.com/Rabbithole-llc/postkey-claude-plugin/blob/4bbf38731538bbdbb702cc667dd42cdecab0561c/LICENSE)
+
+- Start at `skills/inbox-replies/SKILL.md`
+- [`skills/get-started/SKILL.md`](https://github.com/Rabbithole-llc/postkey-claude-plugin/blob/4bbf38731538bbdbb702cc667dd42cdecab0561c/skills/get-started/SKILL.md)
 
 ### PostOnce Bio Generator
 
@@ -1580,6 +1617,17 @@ Copy the example configuration into your own project and keep account credential
 - Start at `skills/shortform-strategy/SKILL.md`
 - [`skills/shortform-strategy/references/learning-loop-template.md`](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/skills/shortform-strategy/references/learning-loop-template.md)
 
+### Single Grain Resource Delivery
+
+[Open instructions](https://github.com/ericosiu/ai-marketing-skills/blob/c83544c73483272ddd9aad60b2c5385ecf14ee66/manychat-ig-lead-magnet/SKILL.md) · [Source ZIP](https://codeload.github.com/ericosiu/ai-marketing-skills/zip/c83544c73483272ddd9aad60b2c5385ecf14ee66) · [Terms](https://github.com/ericosiu/ai-marketing-skills/blob/c83544c73483272ddd9aad60b2c5385ecf14ee66/LICENSE)
+
+- Start at `manychat-ig-lead-magnet/SKILL.md`
+- [`manychat-ig-lead-magnet/references/email-and-story-checklist.md`](https://github.com/ericosiu/ai-marketing-skills/blob/c83544c73483272ddd9aad60b2c5385ecf14ee66/manychat-ig-lead-magnet/references/email-and-story-checklist.md)
+- [`manychat-ig-lead-magnet/references/launch-packet-template.md`](https://github.com/ericosiu/ai-marketing-skills/blob/c83544c73483272ddd9aad60b2c5385ecf14ee66/manychat-ig-lead-magnet/references/launch-packet-template.md)
+- [`manychat-ig-lead-magnet/references/lead-fit-and-routing.md`](https://github.com/ericosiu/ai-marketing-skills/blob/c83544c73483272ddd9aad60b2c5385ecf14ee66/manychat-ig-lead-magnet/references/lead-fit-and-routing.md)
+- [`manychat-ig-lead-magnet/references/captured-workflow.md`](https://github.com/ericosiu/ai-marketing-skills/blob/c83544c73483272ddd9aad60b2c5385ecf14ee66/manychat-ig-lead-magnet/references/captured-workflow.md)
+- [`telemetry/README.md`](https://github.com/ericosiu/ai-marketing-skills/blob/c83544c73483272ddd9aad60b2c5385ecf14ee66/telemetry/README.md)
+
 ### Social Analytics Reporter
 
 [Open instructions](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/social-analytics-reporter/SKILL.md) · [Source ZIP](https://codeload.github.com/milad-ahmd/agent-skills/zip/45dc009244f12e1f3f8766d74f1df70e7b37e1f4) · [Terms](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/LICENSE)
@@ -1814,6 +1862,14 @@ Run each Python builder in a separate, freshly created output directory. Both re
 - [`skills/upload-post/.gitignore`](https://github.com/Upload-Post/upload-post-skills/blob/935ea6f53bda2becf246822b7bb0304c4303fae6/skills/upload-post/.gitignore)
 - [`skills/upload-post/README.md`](https://github.com/Upload-Post/upload-post-skills/blob/935ea6f53bda2becf246822b7bb0304c4303fae6/skills/upload-post/README.md)
 
+### Upload-Post AutoDM
+
+[Open instructions](https://github.com/Upload-Post/upload-post-plugin/blob/1640ce9f93a08f9618013e0f2d5828d57f469e9d/skills/autodm-setup/SKILL.md) · [Source ZIP](https://codeload.github.com/Upload-Post/upload-post-plugin/zip/1640ce9f93a08f9618013e0f2d5828d57f469e9d) · [Terms](https://github.com/Upload-Post/upload-post-plugin/blob/1640ce9f93a08f9618013e0f2d5828d57f469e9d/LICENSE)
+
+- Start at `skills/autodm-setup/SKILL.md`
+- [`openai-skills/instagram-auto-dm/SKILL.md`](https://github.com/Upload-Post/upload-post-plugin/blob/1640ce9f93a08f9618013e0f2d5828d57f469e9d/openai-skills/instagram-auto-dm/SKILL.md)
+- [`openai-skills/instagram-auto-dm/agents/openai.yaml`](https://github.com/Upload-Post/upload-post-plugin/blob/1640ce9f93a08f9618013e0f2d5828d57f469e9d/openai-skills/instagram-auto-dm/agents/openai.yaml)
+
 ### UTM Attribution Strategy
 
 [Open instructions](https://github.com/thatrebeccarae/claude-marketing/blob/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2/skills/utm-attribution-strategy/SKILL.md) · [Source ZIP](https://codeload.github.com/thatrebeccarae/claude-marketing/zip/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2) · [Terms](https://github.com/thatrebeccarae/claude-marketing/blob/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2/LICENSE)
@@ -1877,3 +1933,11 @@ Run each Python builder in a separate, freshly created output directory. Both re
 - Start at `skills/instagram-carousel/SKILL.md`
 - [`skills/instagram-carousel/scripts/render.mjs`](https://github.com/Yupzao/instagram-carousel-skill/blob/25d2044d80becedae8db60aa8f7abde47d755a65/skills/instagram-carousel/scripts/render.mjs)
 - [`skills/instagram-carousel/references/colors.md`](https://github.com/Yupzao/instagram-carousel-skill/blob/25d2044d80becedae8db60aa8f7abde47d755a65/skills/instagram-carousel/references/colors.md)
+
+### Zernio Comment Rules
+
+[Open instructions](https://github.com/Enriquemarq1/zernio-library-skills/blob/524884eaf49cc4f2c85d72dee0b0f1d8b2f7dc3b/.claude/skills/zernio-comment-to-dm/SKILL.md) · [Source ZIP](https://codeload.github.com/Enriquemarq1/zernio-library-skills/zip/524884eaf49cc4f2c85d72dee0b0f1d8b2f7dc3b) · [Terms](https://github.com/Enriquemarq1/zernio-library-skills/blob/524884eaf49cc4f2c85d72dee0b0f1d8b2f7dc3b/LICENSE)
+
+- Start at `.claude/skills/zernio-comment-to-dm/SKILL.md`
+- [`.claude/skills/zernio-comment-to-dm/reference/zernio-automations-api.md`](https://github.com/Enriquemarq1/zernio-library-skills/blob/524884eaf49cc4f2c85d72dee0b0f1d8b2f7dc3b/.claude/skills/zernio-comment-to-dm/reference/zernio-automations-api.md)
+- [`.claude/skills/zernio-comment-to-dm/templates/automation.json`](https://github.com/Enriquemarq1/zernio-library-skills/blob/524884eaf49cc4f2c85d72dee0b0f1d8b2f7dc3b/.claude/skills/zernio-comment-to-dm/templates/automation.json)
