@@ -94,6 +94,14 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - [`skills/ugc-and-influencer/references/briefs-rights-and-disclosure.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/ugc-and-influencer/references/briefs-rights-and-disclosure.md)
 - [`skills/ugc-and-influencer/references/scope-and-connections.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/ugc-and-influencer/references/scope-and-connections.md)
 
+### Broomva Reel Loop
+
+[Open instructions](https://github.com/broomva/skills/blob/e0e08fec14a0c8749f1e3a5762e487857966f234/skills/video/reel-loop/SKILL.md) · [Source ZIP](https://codeload.github.com/broomva/skills/zip/e0e08fec14a0c8749f1e3a5762e487857966f234) · [Terms](https://github.com/broomva/skills/blob/e0e08fec14a0c8749f1e3a5762e487857966f234/LICENSE)
+
+- Start at `skills/video/reel-loop/SKILL.md`
+- [`skills/video/reel-loop/references/platform-contract.md`](https://github.com/broomva/skills/blob/e0e08fec14a0c8749f1e3a5762e487857966f234/skills/video/reel-loop/references/platform-contract.md)
+- [`skills/video/reel-loop/scripts/reel_loop.py`](https://github.com/broomva/skills/blob/e0e08fec14a0c8749f1e3a5762e487857966f234/skills/video/reel-loop/scripts/reel_loop.py)
+
 ### Caption Styles
 
 [Open instructions](https://github.com/vargHQ/skills/blob/ea339bfc5daa15682ebc730130180c5384517992/caption-styles/SKILL.md) · [Source ZIP](https://codeload.github.com/vargHQ/skills/zip/ea339bfc5daa15682ebc730130180c5384517992) · [Terms](https://github.com/vargHQ/skills/blob/ea339bfc5daa15682ebc730130180c5384517992/LICENSE)
@@ -331,6 +339,15 @@ Use the shared safety and connector guides even when working from a paste.
 - Start at `influencer/activate/content-amplifier/SKILL.md`
 - [`influencer/activate/content-amplifier/references/atom-extraction.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/activate/content-amplifier/references/atom-extraction.md)
 - [`influencer/activate/content-amplifier/references/templates.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/activate/content-amplifier/references/templates.md)
+
+### Creator OS Reel Variations
+
+[Open instructions](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/.claude/skills/creator-reel/SKILL.md) · [Source ZIP](https://codeload.github.com/CamiloRincon96/creator-os/zip/a62c2365bc9be87e2a76f489c2e56fba9eb3da27) · [Terms](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/LICENSE)
+
+- Start at `.claude/skills/creator-reel/SKILL.md`
+- [`production/variations/PROMPT.md`](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/production/variations/PROMPT.md)
+- [`production/tools/variations.py`](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/production/tools/variations.py)
+- [`production/INSTAGRAM.md`](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/production/INSTAGRAM.md)
 
 ### Crewm8 Story Poll
 
@@ -795,6 +812,14 @@ The swipe script lives here. The scoring script and formulas live in ig-reel.
 - [`plugins/inro-agency-skills/skills/monthly-client-report/references/metrics.md`](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/references/metrics.md)
 - [`plugins/inro-agency-skills/skills/monthly-client-report/references/writing-rules.md`](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/references/writing-rules.md)
 
+### Insta Audit with Treg
+
+[Open instructions](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/insta-audit/SKILL.md) · [Source ZIP](https://codeload.github.com/Melvynx/video-agent-skills/zip/ac7a3025ac407be3c00ce777e5e08bf7eca1f136) · [Terms](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/LICENSE)
+
+- Start at `skills/insta-audit/SKILL.md`
+- [`skills/insta-audit/references/report.md`](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/insta-audit/references/report.md)
+- [`skills/insta-audit/references/workflow.md`](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/insta-audit/references/workflow.md)
+
 ### Insta Search Research
 
 [Open instructions](https://github.com/R-Dilipkumar/insta-search/blob/9c9d43d16be3b953a816022272da9a1c1c29b523/skills/instagram-research/SKILL.md) · [Source ZIP](https://codeload.github.com/R-Dilipkumar/insta-search/zip/9c9d43d16be3b953a816022272da9a1c1c29b523) · [Terms](https://github.com/R-Dilipkumar/insta-search/blob/9c9d43d16be3b953a816022272da9a1c1c29b523/LICENSE)
@@ -1058,6 +1083,14 @@ Review permissions and metric definitions before making any live requests.
 - Start at `skills/live-funnel/SKILL.md`
 - [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
 - [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+### Manifold Instagram Research
+
+[Open instructions](https://github.com/manifoldmcp/marketing-skills/blob/c22ee20ac7faf8903a5a60cf63256cb33b994929/skills/instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/manifoldmcp/marketing-skills/zip/c22ee20ac7faf8903a5a60cf63256cb33b994929) · [Terms](https://github.com/manifoldmcp/marketing-skills/blob/c22ee20ac7faf8903a5a60cf63256cb33b994929/LICENSE)
+
+- Start at `skills/instagram/SKILL.md`
+- [`skills/instagram/references/data.md`](https://github.com/manifoldmcp/marketing-skills/blob/c22ee20ac7faf8903a5a60cf63256cb33b994929/skills/instagram/references/data.md)
+- [`skills/instagram/references/audit.md`](https://github.com/manifoldmcp/marketing-skills/blob/c22ee20ac7faf8903a5a60cf63256cb33b994929/skills/instagram/references/audit.md)
 
 ### ManyChat Migration
 
@@ -1487,6 +1520,14 @@ Copy the example configuration into your own project and keep account credential
 - Start at `skills/series-planner/SKILL.md`
 - [`skills/instagram-playbook/algorithm.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/algorithm.md)
 - [`skills/instagram-playbook/hooks.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/hooks.md)
+
+### Setor Reels
+
+[Open instructions](https://github.com/alexgodlewski/ai-skills/blob/81702ef65aabdda8748d1821f596e3d5d44fe35f/claude/setor-reels/SKILL.md) · [Source ZIP](https://codeload.github.com/alexgodlewski/ai-skills/zip/81702ef65aabdda8748d1821f596e3d5d44fe35f) · [Terms](https://github.com/alexgodlewski/ai-skills/blob/81702ef65aabdda8748d1821f596e3d5d44fe35f/LICENSE)
+
+- Start at `claude/setor-reels/SKILL.md`
+- [`claude/setor-reels/publish.md`](https://github.com/alexgodlewski/ai-skills/blob/81702ef65aabdda8748d1821f596e3d5d44fe35f/claude/setor-reels/publish.md)
+- [`claude/setor-reels/measure.md`](https://github.com/alexgodlewski/ai-skills/blob/81702ef65aabdda8748d1821f596e3d5d44fe35f/claude/setor-reels/measure.md)
 
 ### Short Form Content Principles
 
