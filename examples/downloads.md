@@ -320,6 +320,25 @@ Use the shared safety and connector guides even when working from a paste.
 - [`influencer/target/brief-generator/references/brief-templates.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/target/brief-generator/references/brief-templates.md)
 - [`influencer/target/brief-generator/references/creator-voice-intake.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/target/brief-generator/references/creator-voice-intake.md)
 
+### Creator Campaign Measurement Plan
+
+[Open instructions](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/pipeline/08-influencer-marketing-strategy/SKILL.md) · [Source ZIP](https://codeload.github.com/peterbamuhigire/social-media-skills/zip/d581aaf168fac6bb9cfafcd9585e8a30e78f7518) · [Terms](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/LICENSE)
+
+- Start at `skills/pipeline/08-influencer-marketing-strategy/SKILL.md`
+- [`docs/quality-gates/creative-review-gate.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/docs/quality-gates/creative-review-gate.md)
+- [`docs/quality-gates/legal-market-release-gate.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/docs/quality-gates/legal-market-release-gate.md)
+- [`skills/advertising/programmatic-and-brand-safety/SKILL.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/advertising/programmatic-and-brand-safety/SKILL.md)
+- [`skills/ai-marketing/ai-slop-audit/SKILL.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/ai-marketing/ai-slop-audit/SKILL.md)
+- [`skills/ai-marketing/anti-ai-slop/SKILL.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/ai-marketing/anti-ai-slop/SKILL.md)
+- [`skills/pipeline/08-influencer-marketing-strategy/references/ai-assisted-influencer-discovery-and-virtual-creators.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/pipeline/08-influencer-marketing-strategy/references/ai-assisted-influencer-discovery-and-virtual-creators.md)
+- [`skills/pipeline/08-influencer-marketing-strategy/references/creator-due-diligence-and-pricing.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/pipeline/08-influencer-marketing-strategy/references/creator-due-diligence-and-pricing.md)
+- [`skills/pipeline/08-influencer-marketing-strategy/references/influencer-strategy-document-sections.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/pipeline/08-influencer-marketing-strategy/references/influencer-strategy-document-sections.md)
+- [`skills/pipeline/08-influencer-marketing-strategy/references/influencer-term-sheet-and-disclosure.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/pipeline/08-influencer-marketing-strategy/references/influencer-term-sheet-and-disclosure.md)
+- [`skills/pipeline/08-influencer-marketing-strategy/references/ugc-creator-and-customer-content.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/pipeline/08-influencer-marketing-strategy/references/ugc-creator-and-customer-content.md)
+- [`skills/pipeline/09-campaign-strategy/SKILL.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/pipeline/09-campaign-strategy/SKILL.md)
+- [`skills/policies/policy-ai-content-ethics/references/ai-transparency-and-provenance.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/policies/policy-ai-content-ethics/references/ai-transparency-and-provenance.md)
+- [`skills/strategy/strategy-creator-monetisation/SKILL.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/strategy/strategy-creator-monetisation/SKILL.md)
+
 ### Creator Campaign Performance
 
 [Open instructions](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/report/performance-analyzer/SKILL.md) · [Source ZIP](https://codeload.github.com/aaron-he-zhu/aaron-marketing-skills/zip/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc) · [Terms](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/LICENSE)
@@ -476,6 +495,13 @@ Use the shared safety and connector guides even when working from a paste.
 - [`skills/crew/SKILL.md`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/SKILL.md)
 - [`skills/crew/bin/crew.py`](https://github.com/Dhawansumit/creator-crew-instagram/blob/d473310faf106353c31f6aa0d719a874836e5b87/skills/crew/bin/crew.py)
 
+### Creator Marketplace Setup
+
+[Open instructions](https://github.com/finsilabs/awesome-ecommerce-skills/blob/fa38550a7fa27626246146dd856a5c4775fb3254/skills/marketing-growth/influencer-marketplace-integration/SKILL.md) · [Source ZIP](https://codeload.github.com/finsilabs/awesome-ecommerce-skills/zip/fa38550a7fa27626246146dd856a5c4775fb3254) · [Terms](https://github.com/finsilabs/awesome-ecommerce-skills/blob/fa38550a7fa27626246146dd856a5c4775fb3254/LICENSE)
+
+- Start at `skills/marketing-growth/influencer-marketplace-integration/SKILL.md`
+- [`skills/marketing-growth/influencer-marketplace-integration/tile.json`](https://github.com/finsilabs/awesome-ecommerce-skills/blob/fa38550a7fa27626246146dd856a5c4775fb3254/skills/marketing-growth/influencer-marketplace-integration/tile.json)
+
 ### Creator OS Reel Variations
 
 [Open instructions](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/.claude/skills/creator-reel/SKILL.md) · [Source ZIP](https://codeload.github.com/CamiloRincon96/creator-os/zip/a62c2365bc9be87e2a76f489c2e56fba9eb3da27) · [Terms](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/LICENSE)
@@ -538,6 +564,25 @@ Use the shared safety and connector guides even when working from a paste.
 - [`skills/strategy/strategy-video-content/references/organic-video-method.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/strategy/strategy-video-content/references/organic-video-method.md)
 - [`skills/strategy/strategy-video-content/references/podcast-and-audio-series.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/strategy/strategy-video-content/references/podcast-and-audio-series.md)
 - [`skills/advertising/ad-copy-and-hook-lab/references/abcd-video-craft-and-ai-volume.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/advertising/ad-copy-and-hook-lab/references/abcd-video-craft-and-ai-volume.md)
+
+### ECM Creator Outreach
+
+[Open instructions](https://github.com/brainbytes-dev/everything-claude-marketing/blob/35043d7f0ca19ebcdd6972286b87776c13560ece/skills/influencer/influencer-outreach/SKILL.md) · [Source ZIP](https://codeload.github.com/brainbytes-dev/everything-claude-marketing/zip/35043d7f0ca19ebcdd6972286b87776c13560ece) · [Terms](https://github.com/brainbytes-dev/everything-claude-marketing/blob/35043d7f0ca19ebcdd6972286b87776c13560ece/LICENSE)
+
+- Start at `skills/influencer/influencer-outreach/SKILL.md`
+
+### Edge Creator ROI Review
+
+[Open instructions](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/lambrecht-creator-roi/SKILL.md) · [Source ZIP](https://codeload.github.com/getedgehq/skills/zip/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f) · [Terms](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/LICENSE)
+
+- Start at `lambrecht-creator-roi/SKILL.md`
+- [`lambrecht-creator-roi/DERIVATION.json`](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/lambrecht-creator-roi/DERIVATION.json)
+- [`lambrecht-creator-roi/LICENSE`](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/lambrecht-creator-roi/LICENSE)
+- [`lambrecht-creator-roi/checklists/review-checklist.md`](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/lambrecht-creator-roi/checklists/review-checklist.md)
+- [`lambrecht-creator-roi/examples/worked-examples.md`](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/lambrecht-creator-roi/examples/worked-examples.md)
+- [`lambrecht-creator-roi/references/method.md`](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/lambrecht-creator-roi/references/method.md)
+- [`lambrecht-creator-roi/references/sources.md`](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/lambrecht-creator-roi/references/sources.md)
+- [`lambrecht-creator-roi/templates/output-template.md`](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/lambrecht-creator-roi/templates/output-template.md)
 
 ### Edit Style
 

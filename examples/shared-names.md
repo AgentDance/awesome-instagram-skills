@@ -1,8 +1,8 @@
 # Which Instagram skill did you mean?
 
-31 listings share 11 names. Compare what each version produces and what it needs before choosing one. The links open the reviewed instruction files.
+33 listings share 12 names. Compare what each version produces and what it needs before choosing one. The links open the reviewed instruction files.
 
-[trial-reels (6)](#trial-reels) · [instagram-carousel (5)](#instagram-carousel) · [instagram (3)](#instagram) · [reel-editor (3)](#reel-editor) · [ig-story (2)](#ig-story) · [insta-carousel (2)](#insta-carousel) · [reel-analyzer (2)](#reel-analyzer) · [reel-loop (2)](#reel-loop) · [repurpose-content (2)](#repurpose-content) · [series-planner (2)](#series-planner) · [social-media-analytics (2)](#social-media-analytics)
+[trial-reels (6)](#trial-reels) · [instagram-carousel (5)](#instagram-carousel) · [instagram (3)](#instagram) · [reel-editor (3)](#reel-editor) · [ig-story (2)](#ig-story) · [influencer-outreach (2)](#influencer-outreach) · [insta-carousel (2)](#insta-carousel) · [reel-analyzer (2)](#reel-analyzer) · [reel-loop (2)](#reel-loop) · [repurpose-content (2)](#repurpose-content) · [series-planner (2)](#series-planner) · [social-media-analytics (2)](#social-media-analytics)
 
 ## Check a local copy
 
@@ -62,6 +62,13 @@ The comparison covers listed GitHub skills, unflagged [registry releases](clawhu
 | --- | --- | --- |
 | [IG Story](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-story/SKILL.md) | Write a full day of Instagram Stories with shot directions, spoken lines, one interaction and a follow-up for people who respond. | Needs a topic and assets. The creator adds stickers and handles replies. |
 | [Uplika Story Planner](https://github.com/uplika/uplika-plugin/blob/0f5475e7e5482a9bc7c0a831e41677c52c630f6f/skills/ig-story/SKILL.md) | Plan individual frames and separate interactive stickers that need the Instagram app from media that can be published through Uplika. | Adapted from Jake Schincariol’s Instagram agent skill. Manual planning works without Uplika. Publishing needs a connected account, OAuth and approval per frame. |
+
+## influencer-outreach
+
+| Source | Choose it to | Requirements and cautions |
+| --- | --- | --- |
+| [ECM Creator Outreach](https://github.com/brainbytes-dev/everything-claude-marketing/blob/35043d7f0ca19ebcdd6972286b87776c13560ece/skills/influencer/influencer-outreach/SKILL.md) | Compare potential Instagram partners, draft an introduction and specify the Reel and Story package for the campaign. | Bring approved audience data and deliverables. Treat sample benchmarks as illustrative and keep outreach in draft. Shares a skill name with Influencer Outreach. |
+| [Influencer Outreach](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/influencer-outreach/SKILL.md) | Vet Instagram partners and draft first contact, follow-ups and campaign briefs. | Use approved contact information and check each message before sending. |
 
 ## insta-carousel
 
