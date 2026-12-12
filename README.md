@@ -6,6 +6,8 @@
 
 [Try four offline examples](examples/README.md) · Rank 30 sample comments, plan a Story poll, check a caption and improve a profile name.
 
+[Find files in the downloads](examples/downloads.md) · Browse pinned source archives, companion scripts, shared references and upstream terms.
+
 [Collections](#collections) · [Strategy & niche research](#strategy--niche-research) · [Profile & Instagram SEO](#profile--instagram-seo) · [Ideas, hooks & scripts](#ideas-hooks--scripts) · [Reels editing & repurposing](#reels-editing--repurposing) · [Captions & accessibility](#captions--accessibility) · [Carousels & design](#carousels--design) · [Stories & community](#stories--community) · [Publishing & scheduling](#publishing--scheduling) · [Analytics & experiments](#analytics--experiments)
 
 For testing edits with non-followers, browse [Awesome Trial Reels Skills](https://github.com/AgentDance/awesome-trial-reels-skills).

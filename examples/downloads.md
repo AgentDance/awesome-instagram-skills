@@ -1,0 +1,421 @@
+# Find the right files in the download
+
+Select Open instructions to inspect its pinned instructions on GitHub. The ZIP link downloads the full repository from the author at the same revision. Open the outer folder first. Every path below starts there.
+
+These are selected companions. Keep the folder structure intact. Review scripts, service permissions and the author’s terms before use. A file check does not establish runtime compatibility or rights to reuse embedded media.
+
+### Analytics and Reporting
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/analytics-and-reporting/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/analytics-and-reporting/SKILL.md`
+- [`skills/analytics-and-reporting/references/metrics-by-goal-and-report.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/analytics-and-reporting/references/metrics-by-goal-and-report.md)
+
+### Brand Pitch
+
+[Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/brand-pitch/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
+
+- Start at `skills/brand-pitch/SKILL.md`
+- [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
+- [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+### Carousel Writer
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/carousel-writer/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/carousel-writer/SKILL.md`
+- [`skills/carousel-writer/references/architecture.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/carousel-writer/references/architecture.md)
+- [`skills/carousel-writer/references/slide-craft.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/carousel-writer/references/slide-craft.md)
+
+### Client Report
+
+[Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/client-report/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
+
+- Start at `skills/client-report/SKILL.md`
+- [`skills/instagram-playbook/algorithm.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/algorithm.md)
+- [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
+- [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+### Comment Mining
+
+[Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/comment-mining/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
+
+- Start at `skills/comment-mining/SKILL.md`
+- [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
+- [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+Use the shared safety and connector guides even when working from a paste.
+
+### Content Repurposer
+
+[Open instructions](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/content-repurposer/SKILL.md) · [Source ZIP](https://codeload.github.com/rajbchoudhary79/instagram-agent-skills/zip/02fe0f0e56afb8243e5002633331df1ffdc9617c) · [Terms](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/LICENSE)
+
+- Start at `skills/content-repurposer/SKILL.md`
+- [`skills/content-repurposer/references/format-mapping.md`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/content-repurposer/references/format-mapping.md)
+- [`skills/content-repurposer/scripts/segment.py`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/content-repurposer/scripts/segment.py)
+
+### ContentStudio Agent
+
+[Open instructions](https://github.com/contentstudioio/contentstudio-agent/blob/e0a7fc0a3aa484dfdf3a77059d91730db8847f4e/SKILL.md) · [Source ZIP](https://codeload.github.com/contentstudioio/contentstudio-agent/zip/e0a7fc0a3aa484dfdf3a77059d91730db8847f4e) · [Terms](https://github.com/contentstudioio/contentstudio-agent/blob/e0a7fc0a3aa484dfdf3a77059d91730db8847f4e/LICENSE)
+
+- Start at `SKILL.md`
+
+### Edit Style
+
+[Open instructions](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/edit-style/SKILL.md) · [Source ZIP](https://codeload.github.com/jsath/claude-skills/zip/e84c14576a2a800bba44a3297edfff77727dfb60) · [Terms](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
+
+- Start at `skills/video/edit-style/SKILL.md`
+- [`skills/video/footage-ingest/scripts/conform.py`](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/footage-ingest/scripts/conform.py)
+- [`skills/video/edit-style/references/edit-craft.md`](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/edit-style/references/edit-craft.md)
+
+The footage preparation script lives in footage-ingest. Keep the sibling tools together.
+
+### Experimentation and A/B Testing
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/experimentation-and-ab-testing/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/experimentation-and-ab-testing/SKILL.md`
+- [`skills/experimentation-and-ab-testing/references/the-test-framework.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/experimentation-and-ab-testing/references/the-test-framework.md)
+
+### Hermoso Instagram
+
+[Open instructions](https://github.com/hermoso-ai/hermoso/blob/c66c27be2fc1ddacb221ae44dd7580d11e3cb974/skills/hermoso-instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/hermoso-ai/hermoso/zip/c66c27be2fc1ddacb221ae44dd7580d11e3cb974) · [Terms](https://github.com/hermoso-ai/hermoso/blob/c66c27be2fc1ddacb221ae44dd7580d11e3cb974/README.md)
+
+- Start at `skills/hermoso-instagram/SKILL.md`
+
+Read the License section of the README for the distinction between skills, the CLI and other repository components.
+
+### IG Affiliate
+
+[Open instructions](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/skills/ig-affiliate/SKILL.md) · [Source ZIP](https://codeload.github.com/nicojunk/claude-ig/zip/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0) · [Terms](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/LICENSE)
+
+- Start at `skills/ig-affiliate/SKILL.md`
+- [`skills/ig/references/affiliate-compliance.md`](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/skills/ig/references/affiliate-compliance.md)
+- [`skills/ig/references/format-specs.md`](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/skills/ig/references/format-specs.md)
+- [`skills/ig/references/hook-library.md`](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/skills/ig/references/hook-library.md)
+- [`skills/ig/references/scoring-system.md`](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/skills/ig/references/scoring-system.md)
+
+The four references live under skills/ig, a sibling of ig-affiliate. Keep both folders.
+
+### IG Audit
+
+[Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-audit/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+
+- Start at `skills/ig-audit/SKILL.md`
+- [`skills/ig-reel/hooks.json`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/hooks.json)
+
+### IG Caption
+
+[Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-caption/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+
+- Start at `skills/ig-caption/SKILL.md`
+- [`skills/ig-human/SKILL.md`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-human/SKILL.md)
+- [`skills/ig-caption/caption.py`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-caption/caption.py)
+
+Keep ig-human for the language pass. The checker can miss a repeated request.
+
+### IG Carousel
+
+[Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-carousel/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+
+- Start at `skills/ig-carousel/SKILL.md`
+- [`skills/ig-human/SKILL.md`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-human/SKILL.md)
+
+### IG Hashtag Strategist
+
+[Open instructions](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-hashtag-strategist/SKILL.md) · [Source ZIP](https://codeload.github.com/sergebulaev/instagram-skills/zip/449b17944f3731b6702a66315dda1f723272a06f) · [Terms](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/LICENSE)
+
+- Start at `skills/ig-hashtag-strategist/SKILL.md`
+- [`references/hashtag-strategy.md`](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/references/hashtag-strategy.md)
+- [`references/operating-rules.md`](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/references/operating-rules.md)
+
+### IG Plan
+
+[Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-plan/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+
+- Start at `skills/ig-plan/SKILL.md`
+- [`skills/ig-reel/hooks.json`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/hooks.json)
+
+The hook formulas live in ig-reel. Supply your own planning history.
+
+### IG Profile
+
+[Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-profile/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+
+- Start at `skills/ig-profile/SKILL.md`
+- [`skills/ig-human/SKILL.md`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-human/SKILL.md)
+- [`skills/ig-profile/rubric.json`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-profile/rubric.json)
+
+Keep the rubric with the Skill. Its scores reflect editorial judgment.
+
+### IG Publish
+
+[Open instructions](https://github.com/postzen-dev/instagram-agent-skill/blob/b345e91bdf1c16d5f1c2d57c238d9cfbfb9d5786/skills/ig-publish/SKILL.md) · [Source ZIP](https://codeload.github.com/postzen-dev/instagram-agent-skill/zip/b345e91bdf1c16d5f1c2d57c238d9cfbfb9d5786) · [Terms](https://github.com/postzen-dev/instagram-agent-skill/blob/b345e91bdf1c16d5f1c2d57c238d9cfbfb9d5786/LICENSE)
+
+- Start at `skills/ig-publish/SKILL.md`
+- [`.mcp.json`](https://github.com/postzen-dev/instagram-agent-skill/blob/b345e91bdf1c16d5f1c2d57c238d9cfbfb9d5786/.mcp.json)
+
+Inspect the connector configuration and permissions before enabling it. A ZIP download does not authorize posting.
+
+### IG Reel
+
+[Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+
+- Start at `skills/ig-reel/SKILL.md`
+- [`skills/ig-reel/hooks.json`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/hooks.json)
+- [`skills/ig-reel/hookscore.py`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/hookscore.py)
+- [`skills/ig-reel/beats.py`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/beats.py)
+
+### IG Reply
+
+[Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reply/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+
+- Start at `skills/ig-reply/SKILL.md`
+
+### IG Repurpose
+
+[Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-repurpose/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+
+- Start at `skills/ig-repurpose/SKILL.md`
+- [`skills/ig-reel/hooks.json`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/hooks.json)
+- [`skills/ig-human/SKILL.md`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-human/SKILL.md)
+
+### IG Story
+
+[Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-story/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+
+- Start at `skills/ig-story/SKILL.md`
+
+### IG Viral
+
+[Open instructions](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-viral/SKILL.md) · [Source ZIP](https://codeload.github.com/Jakeschincariol/instagram-agent-skill/zip/d03c56bb598be770c60b201f94237e5d1a4268a6) · [Terms](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/LICENSE)
+
+- Start at `skills/ig-viral/SKILL.md`
+- [`skills/ig-reel/hooks.json`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/hooks.json)
+- [`skills/ig-reel/hookscore.py`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/hookscore.py)
+- [`skills/ig-viral/swipe.py`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-viral/swipe.py)
+
+The swipe script lives here. The scoring script and formulas live in ig-reel.
+
+### Instagram Carousel Skill
+
+[Open instructions](https://github.com/social-media-skills/instagram-carousel-skill/blob/00722be062e804f8ff3ea4b031ebf139116b81e4/skills/instagram-carousel-skill/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/instagram-carousel-skill/zip/00722be062e804f8ff3ea4b031ebf139116b81e4) · [Terms](https://github.com/social-media-skills/instagram-carousel-skill/blob/00722be062e804f8ff3ea4b031ebf139116b81e4/LICENSE)
+
+- Start at `skills/instagram-carousel-skill/SKILL.md`
+- [`skills/instagram-carousel-skill/references/carousel-formats.md`](https://github.com/social-media-skills/instagram-carousel-skill/blob/00722be062e804f8ff3ea4b031ebf139116b81e4/skills/instagram-carousel-skill/references/carousel-formats.md)
+- [`skills/instagram-carousel-skill/scripts/render_carousel.py`](https://github.com/social-media-skills/instagram-carousel-skill/blob/00722be062e804f8ff3ea4b031ebf139116b81e4/skills/instagram-carousel-skill/scripts/render_carousel.py)
+
+### Instagram Graph API
+
+[Open instructions](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/skills/instagram-api/SKILL.md) · [Source ZIP](https://codeload.github.com/ericrisco/rsc-harness/zip/deb7f0945dc44392899b6462193c69f8193d289b) · [Terms](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/LICENSE)
+
+- Start at `skills/instagram-api/SKILL.md`
+- [`skills/instagram-api/references/publish-reel.md`](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/skills/instagram-api/references/publish-reel.md)
+- [`skills/instagram-api/references/insights-metrics.md`](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/skills/instagram-api/references/insights-metrics.md)
+
+Review permissions and metric definitions before making any live requests.
+
+### Instagram Growth
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-growth/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/instagram-growth/SKILL.md`
+- [`skills/instagram-growth/references/format-and-diagnosis.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-growth/references/format-and-diagnosis.md)
+
+### Instagram Marketing
+
+[Open instructions](https://github.com/TerminalSkills/skills/blob/42289059901710441bfa8081c08c3a9f36b93f9c/skills/instagram-marketing/SKILL.md) · [Source ZIP](https://codeload.github.com/TerminalSkills/skills/zip/42289059901710441bfa8081c08c3a9f36b93f9c) · [Terms](https://github.com/TerminalSkills/skills/blob/42289059901710441bfa8081c08c3a9f36b93f9c/LICENSE)
+
+- Start at `skills/instagram-marketing/SKILL.md`
+
+### Instagram Organic
+
+[Open instructions](https://github.com/vidual-labs/digital-marketing-skills/blob/dd2540512398693bd41e7f761b0fb3c8607290c2/skills/marketing/instagram-organic/SKILL.md) · [Source ZIP](https://codeload.github.com/vidual-labs/digital-marketing-skills/zip/dd2540512398693bd41e7f761b0fb3c8607290c2) · [Terms](https://github.com/vidual-labs/digital-marketing-skills/blob/dd2540512398693bd41e7f761b0fb3c8607290c2/LICENSE)
+
+- Start at `skills/marketing/instagram-organic/SKILL.md`
+
+### Instagram Reels Publishing
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-reels-publishing/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/instagram-reels-publishing/SKILL.md`
+- [`skills/instagram-reels-publishing/references/specs-cover-and-publish.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-reels-publishing/references/specs-cover-and-publish.md)
+
+### Instagram SEO
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-seo/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/instagram-seo/SKILL.md`
+- [`skills/instagram-seo/references/keyword-research-and-surfaces.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-seo/references/keyword-research-and-surfaces.md)
+
+### Instagram Skill
+
+[Open instructions](https://github.com/social-media-skills/instagram-skill/blob/840fad350ba6ac948f6536e5e4130856f6e0065a/skills/instagram-skill/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/instagram-skill/zip/840fad350ba6ac948f6536e5e4130856f6e0065a) · [Terms](https://github.com/social-media-skills/instagram-skill/blob/840fad350ba6ac948f6536e5e4130856f6e0065a/LICENSE)
+
+- Start at `skills/instagram-skill/SKILL.md`
+- [`skills/instagram-skill/references/plan-json.md`](https://github.com/social-media-skills/instagram-skill/blob/840fad350ba6ac948f6536e5e4130856f6e0065a/skills/instagram-skill/references/plan-json.md)
+- [`skills/instagram-skill/scripts/ig_check.py`](https://github.com/social-media-skills/instagram-skill/blob/840fad350ba6ac948f6536e5e4130856f6e0065a/skills/instagram-skill/scripts/ig_check.py)
+
+### Live Funnel
+
+[Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/live-funnel/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
+
+- Start at `skills/live-funnel/SKILL.md`
+- [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
+- [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+### NextWork Trial Reels
+
+[Open instructions](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/plugins/ai-editor/skills/trial-reels/SKILL.md) · [Source ZIP](https://codeload.github.com/nextwork-projects/ai-video-editor-cooked/zip/9ac7dafd5a273baf006e58a30b622636a247e923) · [Terms](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/LICENSE)
+
+- Start at `plugins/ai-editor/skills/trial-reels/SKILL.md`
+- [`plugins/ai-editor/skills/cut/references/shapes.md`](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/plugins/ai-editor/skills/cut/references/shapes.md)
+
+The span format guide lives under cut. Use your own project files for the edit.
+
+### Nuzky Edit
+
+[Open instructions](https://github.com/nuzkyapp/nuzky/blob/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9/skills/nuzky-edit/SKILL.md) · [Source ZIP](https://codeload.github.com/nuzkyapp/nuzky/zip/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9) · [Terms](https://github.com/nuzkyapp/nuzky/blob/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9/LICENSE)
+
+- Start at `skills/nuzky-edit/SKILL.md`
+- [`skills/nuzky-edit/choosing-transitions.md`](https://github.com/nuzkyapp/nuzky/blob/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9/skills/nuzky-edit/choosing-transitions.md)
+- [`skills/nuzky-edit/clean-voice.md`](https://github.com/nuzkyapp/nuzky/blob/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9/skills/nuzky-edit/clean-voice.md)
+
+### OmniSocials
+
+[Open instructions](https://github.com/OmniSocials/omnisocials-agent-skills/blob/8b98524da9cc794b87cb81ad88819a7d06c3aff9/skills/omnisocials/SKILL.md) · [Source ZIP](https://codeload.github.com/OmniSocials/omnisocials-agent-skills/zip/8b98524da9cc794b87cb81ad88819a7d06c3aff9) · [Terms](https://github.com/OmniSocials/omnisocials-agent-skills/blob/8b98524da9cc794b87cb81ad88819a7d06c3aff9/LICENSE)
+
+- Start at `skills/omnisocials/SKILL.md`
+- [`skills/omnisocials/scripts/omnisocials.js`](https://github.com/OmniSocials/omnisocials-agent-skills/blob/8b98524da9cc794b87cb81ad88819a7d06c3aff9/skills/omnisocials/scripts/omnisocials.js)
+
+### OpenGrowth Trial Reels
+
+[Open instructions](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/opengrowth/skills/trial-reels/SKILL.md) · [Source ZIP](https://codeload.github.com/monid-ai/skills/zip/ee3bec4b759c063143aa7489343d62b2457fb9fb) · [Terms](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/LICENSE)
+
+- Start at `opengrowth/skills/trial-reels/SKILL.md`
+- [`opengrowth/skills/trial-reels/scripts/build.py`](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/opengrowth/skills/trial-reels/scripts/build.py)
+
+### Performance Auditor
+
+[Open instructions](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/performance-auditor/SKILL.md) · [Source ZIP](https://codeload.github.com/rajbchoudhary79/instagram-agent-skills/zip/02fe0f0e56afb8243e5002633331df1ffdc9617c) · [Terms](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/LICENSE)
+
+- Start at `skills/performance-auditor/SKILL.md`
+- [`skills/performance-auditor/examples/cases.json`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/performance-auditor/examples/cases.json)
+- [`skills/performance-auditor/scripts/audit.py`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/performance-auditor/scripts/audit.py)
+
+### Profile Optimization
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/profile-optimization/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/profile-optimization/SKILL.md`
+- [`skills/profile-optimization/references/element-playbook.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/profile-optimization/references/element-playbook.md)
+
+### Reel Captions
+
+[Open instructions](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/reel-captions/SKILL.md) · [Source ZIP](https://codeload.github.com/jsath/claude-skills/zip/e84c14576a2a800bba44a3297edfff77727dfb60) · [Terms](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
+
+- Start at `skills/video/reel-captions/SKILL.md`
+- [`skills/video/reel-captions/config.example.json`](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/reel-captions/config.example.json)
+- [`skills/video/reel-captions/scripts/check_captions.py`](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/reel-captions/scripts/check_captions.py)
+
+### Reel Loop
+
+[Open instructions](https://github.com/bagelunit/bagelunit-reel-kit/blob/42cbf840aca03fed71c038872c14985b3ac710bb/template/.claude/skills/reel-loop/SKILL.md) · [Source ZIP](https://codeload.github.com/bagelunit/bagelunit-reel-kit/zip/42cbf840aca03fed71c038872c14985b3ac710bb) · [Terms](https://github.com/bagelunit/bagelunit-reel-kit/blob/42cbf840aca03fed71c038872c14985b3ac710bb/LICENSE)
+
+- Start at `template/.claude/skills/reel-loop/SKILL.md`
+- [`template/.claude/skills/content-calendar/refresh.mjs`](https://github.com/bagelunit/bagelunit-reel-kit/blob/42cbf840aca03fed71c038872c14985b3ac710bb/template/.claude/skills/content-calendar/refresh.mjs)
+
+Review the custom license before using the kit. The calendar script lives in a separate folder. Your brand files are project inputs and outputs.
+
+### Reel Scorecard
+
+[Open instructions](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/reel-scorecard/SKILL.md) · [Source ZIP](https://codeload.github.com/jsath/claude-skills/zip/e84c14576a2a800bba44a3297edfff77727dfb60) · [Terms](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
+
+- Start at `skills/social/reel-scorecard/SKILL.md`
+- [`skills/social/reel-scorecard/config.example.json`](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/reel-scorecard/config.example.json)
+- [`skills/social/reel-scorecard/scripts/scorecard.py`](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/reel-scorecard/scripts/scorecard.py)
+
+Copy the example configuration into your own project and keep account credentials private.
+
+### Reels Script
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/reels-script/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/reels-script/SKILL.md`
+- [`skills/reels-script/references/hooks-and-retention.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/reels-script/references/hooks-and-retention.md)
+
+### Series Planner
+
+[Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/series-planner/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
+
+- Start at `skills/series-planner/SKILL.md`
+- [`skills/instagram-playbook/algorithm.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/algorithm.md)
+- [`skills/instagram-playbook/hooks.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/hooks.md)
+
+### Shortform Strategy
+
+[Open instructions](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/skills/shortform-strategy/SKILL.md) · [Source ZIP](https://codeload.github.com/ericrisco/rsc-harness/zip/deb7f0945dc44392899b6462193c69f8193d289b) · [Terms](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/LICENSE)
+
+- Start at `skills/shortform-strategy/SKILL.md`
+- [`skills/shortform-strategy/references/learning-loop-template.md`](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/skills/shortform-strategy/references/learning-loop-template.md)
+
+### Story Strategist
+
+[Open instructions](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/story-strategist/SKILL.md) · [Source ZIP](https://codeload.github.com/rajbchoudhary79/instagram-agent-skills/zip/02fe0f0e56afb8243e5002633331df1ffdc9617c) · [Terms](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/LICENSE)
+
+- Start at `skills/story-strategist/SKILL.md`
+- [`skills/story-strategist/examples/bad-sequence.json`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/story-strategist/examples/bad-sequence.json)
+- [`skills/story-strategist/examples/good-sequence.json`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/story-strategist/examples/good-sequence.json)
+- [`skills/story-strategist/scripts/story.py`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/story-strategist/scripts/story.py)
+
+### Story Writer
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/story-writer/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/story-writer/SKILL.md`
+- [`skills/story-writer/references/sequence-and-sticker-recipes.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/story-writer/references/sequence-and-sticker-recipes.md)
+
+### Talking-head Trial Reels
+
+[Open instructions](https://github.com/artemnovitckii/claude-editing-skills/blob/beff6b868a8c1bdfad8661bd8a298497e75568a3/skills/trial-reels/SKILL.md) · [Source ZIP](https://codeload.github.com/artemnovitckii/claude-editing-skills/zip/beff6b868a8c1bdfad8661bd8a298497e75568a3) · [Terms](https://github.com/artemnovitckii/claude-editing-skills/blob/beff6b868a8c1bdfad8661bd8a298497e75568a3/LICENSE)
+
+- Start at `skills/trial-reels/SKILL.md`
+- [`skills/trial-reels/build.py`](https://github.com/artemnovitckii/claude-editing-skills/blob/beff6b868a8c1bdfad8661bd8a298497e75568a3/skills/trial-reels/build.py)
+
+Check separate font and media terms before reusing any assets.
+
+### Trial Post
+
+[Open instructions](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/trial-post/SKILL.md) · [Source ZIP](https://codeload.github.com/jsath/claude-skills/zip/e84c14576a2a800bba44a3297edfff77727dfb60) · [Terms](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
+
+- Start at `skills/social/trial-post/SKILL.md`
+- [`skills/social/trial-post/config.example.json`](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/trial-post/config.example.json)
+- [`skills/social/trial-post/scripts/build_post.py`](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/trial-post/scripts/build_post.py)
+- [`skills/social/trial-post/scripts/verify_post.py`](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/trial-post/scripts/verify_post.py)
+
+Review both the build and verification scripts before connecting any accounts.
+
+### UGC Brief
+
+[Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/ugc-brief/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
+
+- Start at `skills/ugc-brief/SKILL.md`
+- [`skills/instagram-playbook/hooks.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/hooks.md)
+- [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+### Viral Hooks
+
+[Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/viral-hooks/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
+
+- Start at `skills/viral-hooks/SKILL.md`
+- [`skills/instagram-playbook/hooks.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/hooks.md)
+- [`skills/instagram-playbook/post-log.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/post-log.md)
+- [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+### Viral Instagram Reels
+
+[Open instructions](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-instagram-reels/SKILL.md) · [Source ZIP](https://codeload.github.com/vyralcontent/content-skills/zip/349e495d97029a3e6303a7510e3f39c73f36d8fe) · [Terms](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/LICENSE)
+
+- Start at `skills/viral-instagram-reels/SKILL.md`
+- [`skills/viral-instagram-reels/assets/reels-hook-checklist.md`](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-instagram-reels/assets/reels-hook-checklist.md)
+- [`skills/viral-instagram-reels/assets/trial-reels-decision.md`](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-instagram-reels/assets/trial-reels-decision.md)
