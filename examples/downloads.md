@@ -511,6 +511,12 @@ Use the shared safety and connector guides even when working from a paste.
 - [`production/tools/variations.py`](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/production/tools/variations.py)
 - [`production/INSTAGRAM.md`](https://github.com/CamiloRincon96/creator-os/blob/a62c2365bc9be87e2a76f489c2e56fba9eb3da27/production/INSTAGRAM.md)
 
+### Creator Program Operations
+
+[Open instructions](https://github.com/kostja94/marketing-skills/blob/1fd979a0d04d8f99c257526f42d4545343c6285f/skills/channels/partnerships/creator-program/SKILL.md) · [Source ZIP](https://codeload.github.com/kostja94/marketing-skills/zip/1fd979a0d04d8f99c257526f42d4545343c6285f) · [Terms](https://github.com/kostja94/marketing-skills/blob/1fd979a0d04d8f99c257526f42d4545343c6285f/LICENSE)
+
+- Start at `skills/channels/partnerships/creator-program/SKILL.md`
+
 ### Crewm8 Story Poll
 
 [Open instructions](https://github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph/blob/6166e18e31069d19dc490d2bbfaed72ed9a65179/skills/engagement/engagement-poll/SKILL.md) · [Source ZIP](https://codeload.github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph/zip/6166e18e31069d19dc490d2bbfaed72ed9a65179) · [Terms](https://github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph/blob/6166e18e31069d19dc490d2bbfaed72ed9a65179/LICENSE)
@@ -1064,6 +1070,25 @@ The swipe script lives here. The scoring script and formulas live in ig-reel.
 - Start at `skills/insta-audit/SKILL.md`
 - [`skills/insta-audit/references/report.md`](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/insta-audit/references/report.md)
 - [`skills/insta-audit/references/workflow.md`](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/insta-audit/references/workflow.md)
+
+### Insta Master
+
+[Open instructions](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/SKILL.md) · [Source ZIP](https://codeload.github.com/pedronauck/skills/zip/2a4eebe0e25375b1707c82a9f82bfca5a8522007) · [Terms](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/LICENSE)
+
+- Start at `skills/mine/insta-master/SKILL.md`
+- [`skills/mine/insta-master/assets/briefing-conteudo.template.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/assets/briefing-conteudo.template.md)
+- [`skills/mine/insta-master/assets/prompts-ia.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/assets/prompts-ia.md)
+- [`skills/mine/insta-master/references/algoritmo-e-distribuicao.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/references/algoritmo-e-distribuicao.md)
+- [`skills/mine/insta-master/references/busca-seo-ia.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/references/busca-seo-ia.md)
+- [`skills/mine/insta-master/references/checklist-publicacao.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/references/checklist-publicacao.md)
+- [`skills/mine/insta-master/references/estrategia-de-conteudo.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/references/estrategia-de-conteudo.md)
+- [`skills/mine/insta-master/references/monetizacao-creator.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/references/monetizacao-creator.md)
+- [`skills/mine/insta-master/references/perfil-nicho-autoridade.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/references/perfil-nicho-autoridade.md)
+- [`skills/mine/insta-master/references/reels.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/references/reels.md)
+- [`skills/mine/insta-master/references/social-media-negocio.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/references/social-media-negocio.md)
+- [`skills/mine/insta-master/references/stories-e-cadencia.md`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/references/stories-e-cadencia.md)
+- [`skills/mine/insta-master/scripts/post-check.py`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/scripts/post-check.py)
+- [`skills/mine/insta-master/scripts/retencao-check.py`](https://github.com/pedronauck/skills/blob/2a4eebe0e25375b1707c82a9f82bfca5a8522007/skills/mine/insta-master/scripts/retencao-check.py)
 
 ### Insta Pack Posting Times
 
@@ -2140,6 +2165,13 @@ Review both the build and verification scripts before connecting any accounts.
 - [`skills/trial-reels-studio/scripts/build_home.py`](https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/skills/trial-reels-studio/scripts/build_home.py)
 
 Run each Python builder in a separate, freshly created output directory. Both remove existing files. The example builds eight hook previews. You supply the results.
+
+### UGC Ad Production Review
+
+[Open instructions](https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/ugc-ad-production/SKILL.md) · [Source ZIP](https://codeload.github.com/calesthio/generative-media-skills/zip/8c85352d5d75d4dcbe58480bd138e37b9742bab1) · [Terms](https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/LICENSE)
+
+- Start at `skills/production/content-formats/ugc-ad-production/SKILL.md`
+- [`skills/production/content-formats/ugc-ad-production/EVAL.md`](https://github.com/calesthio/generative-media-skills/blob/8c85352d5d75d4dcbe58480bd138e37b9742bab1/skills/production/content-formats/ugc-ad-production/EVAL.md)
 
 ### UGC Ad Studio
 
