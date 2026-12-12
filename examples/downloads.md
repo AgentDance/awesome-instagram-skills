@@ -148,6 +148,13 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - Start at `SKILL.md`
 - [`README.md`](https://github.com/celticmatheus/claude-carrossel-vivo/blob/a01c801260bc62411da1bd3973a8e540516f21e2/README.md)
 
+### Cinematic Reel
+
+[Open instructions](https://github.com/ukvalley/video-editing-skills/blob/80f90078d72ecd63e792358bfb9b582edd0f4f47/skills/cinematic-reel/SKILL.md) · [Source ZIP](https://codeload.github.com/ukvalley/video-editing-skills/zip/80f90078d72ecd63e792358bfb9b582edd0f4f47) · [Terms](https://github.com/ukvalley/video-editing-skills/blob/80f90078d72ecd63e792358bfb9b582edd0f4f47/LICENSE)
+
+- Start at `skills/cinematic-reel/SKILL.md`
+- [`README.md`](https://github.com/ukvalley/video-editing-skills/blob/80f90078d72ecd63e792358bfb9b582edd0f4f47/README.md)
+
 ### Claude IG Analyze
 
 [Open instructions](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/skills/ig-analyze/SKILL.md) · [Source ZIP](https://codeload.github.com/nicojunk/claude-ig/zip/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0) · [Terms](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/LICENSE)
@@ -217,6 +224,14 @@ Use the shared safety and connector guides even when working from a paste.
 
 - Start at `skills/creator-collab/SKILL.md`
 - [`skills/creator-collab/otto-rules.md`](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/creator-collab/otto-rules.md)
+
+### Demo Reel
+
+[Open instructions](https://github.com/shashankswe2020-ux/demo-reel/blob/96eb0ea64cb119d315004836e399e19576996477/skills/demo-reel/SKILL.md) · [Source ZIP](https://codeload.github.com/shashankswe2020-ux/demo-reel/zip/96eb0ea64cb119d315004836e399e19576996477) · [Terms](https://github.com/shashankswe2020-ux/demo-reel/blob/96eb0ea64cb119d315004836e399e19576996477/LICENSE)
+
+- Start at `skills/demo-reel/SKILL.md`
+- [`skills/demo-reel/references/build.md`](https://github.com/shashankswe2020-ux/demo-reel/blob/96eb0ea64cb119d315004836e399e19576996477/skills/demo-reel/references/build.md)
+- [`skills/demo-reel/references/case-studies.md`](https://github.com/shashankswe2020-ux/demo-reel/blob/96eb0ea64cb119d315004836e399e19576996477/skills/demo-reel/references/case-studies.md)
 
 ### Dialogue Reels Editing
 
@@ -341,6 +356,13 @@ The footage preparation script lives in footage-ingest. Keep the sibling tools t
 
 - Start at `skills/experimentation-and-ab-testing/SKILL.md`
 - [`skills/experimentation-and-ab-testing/references/the-test-framework.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/experimentation-and-ab-testing/references/the-test-framework.md)
+
+### FFmpeg Animated Captions
+
+[Open instructions](https://github.com/JosiahSiegel/claude-plugin-marketplace/blob/5a1b1123b9e50aa9a66a61005ca6fe012cc7442d/plugins/ffmpeg-social-video/skills/viral-video-animated-captions/SKILL.md) · [Source ZIP](https://codeload.github.com/JosiahSiegel/claude-plugin-marketplace/zip/5a1b1123b9e50aa9a66a61005ca6fe012cc7442d) · [Terms](https://github.com/JosiahSiegel/claude-plugin-marketplace/blob/5a1b1123b9e50aa9a66a61005ca6fe012cc7442d/LICENSE)
+
+- Start at `plugins/ffmpeg-social-video/skills/viral-video-animated-captions/SKILL.md`
+- [`plugins/ffmpeg-social-video/skills/viral-video-animated-captions/references/caption-styles-and-generation.md`](https://github.com/JosiahSiegel/claude-plugin-marketplace/blob/5a1b1123b9e50aa9a66a61005ca6fe012cc7442d/plugins/ffmpeg-social-video/skills/viral-video-animated-captions/references/caption-styles-and-generation.md)
 
 ### Genfeed Instagram Carousel
 
@@ -790,6 +812,13 @@ The span format guide lives under cut. Use your own project files for the edit.
 - [`skills/nuzky-edit/choosing-transitions.md`](https://github.com/nuzkyapp/nuzky/blob/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9/skills/nuzky-edit/choosing-transitions.md)
 - [`skills/nuzky-edit/clean-voice.md`](https://github.com/nuzkyapp/nuzky/blob/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9/skills/nuzky-edit/clean-voice.md)
 
+### Octomind Short-Form Editing
+
+[Open instructions](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/skills/video-editing/SKILL.md) · [Source ZIP](https://codeload.github.com/Muvon/octomind-tap/zip/4c383854b4ec2fdf7694e91adb0c6350ae95b53b) · [Terms](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/LICENSE)
+
+- Start at `skills/video-editing/SKILL.md`
+- [`skills/video-editing/references/ffmpeg-recipes.md`](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/skills/video-editing/references/ffmpeg-recipes.md)
+
 ### OmniSocials
 
 [Open instructions](https://github.com/OmniSocials/omnisocials-agent-skills/blob/8b98524da9cc794b87cb81ad88819a7d06c3aff9/skills/omnisocials/SKILL.md) · [Source ZIP](https://codeload.github.com/OmniSocials/omnisocials-agent-skills/zip/8b98524da9cc794b87cb81ad88819a7d06c3aff9) · [Terms](https://github.com/OmniSocials/omnisocials-agent-skills/blob/8b98524da9cc794b87cb81ad88819a7d06c3aff9/LICENSE)
@@ -922,6 +951,14 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `skills/thumbnail/SKILL.md`
 - [`skills/thumbnail/references/concepts.md`](https://github.com/Predisai/predis-skills/blob/ecc32e50e65b67de2f4b497bfc0567a5c4db72fc/skills/thumbnail/references/concepts.md)
 - [`skills/thumbnail/references/predis-mcp.md`](https://github.com/Predisai/predis-skills/blob/ecc32e50e65b67de2f4b497bfc0567a5c4db72fc/skills/thumbnail/references/predis-mcp.md)
+
+### Premiere Reel Editor
+
+[Open instructions](https://github.com/jakob2912/claude-premiere-pro-skills/blob/316b5f336a2cce0d1a33846175cf1f7efdb9815b/skills/reel-editor/SKILL.md) · [Source ZIP](https://codeload.github.com/jakob2912/claude-premiere-pro-skills/zip/316b5f336a2cce0d1a33846175cf1f7efdb9815b) · [Terms](https://github.com/jakob2912/claude-premiere-pro-skills/blob/316b5f336a2cce0d1a33846175cf1f7efdb9815b/LICENSE)
+
+- Start at `skills/reel-editor/SKILL.md`
+- [`skills/reel-editor/requirements.txt`](https://github.com/jakob2912/claude-premiere-pro-skills/blob/316b5f336a2cce0d1a33846175cf1f7efdb9815b/skills/reel-editor/requirements.txt)
+- [`skills/reel-editor/scripts/build_imagefilm.py`](https://github.com/jakob2912/claude-premiere-pro-skills/blob/316b5f336a2cce0d1a33846175cf1f7efdb9815b/skills/reel-editor/scripts/build_imagefilm.py)
 
 ### Price Creator Brand Deals
 
@@ -1199,6 +1236,22 @@ Copy the example configuration into your own project and keep account credential
 
 Check separate font and media terms before reusing any assets.
 
+### Text Overlay Hooks
+
+[Open instructions](https://github.com/geethikaisuru/viral-hook-writer-for-textheavy-formats/blob/25c2e61dcd5d245f17662ae79a316495bb4f3ced/plugins/viral-hook-writer/skills/viral-hook-writer/SKILL.md) · [Source ZIP](https://codeload.github.com/geethikaisuru/viral-hook-writer-for-textheavy-formats/zip/25c2e61dcd5d245f17662ae79a316495bb4f3ced) · [Terms](https://github.com/geethikaisuru/viral-hook-writer-for-textheavy-formats/blob/25c2e61dcd5d245f17662ae79a316495bb4f3ced/LICENSE)
+
+- Start at `plugins/viral-hook-writer/skills/viral-hook-writer/SKILL.md`
+- [`plugins/viral-hook-writer/skills/viral-hook-writer/references/anti-patterns.md`](https://github.com/geethikaisuru/viral-hook-writer-for-textheavy-formats/blob/25c2e61dcd5d245f17662ae79a316495bb4f3ced/plugins/viral-hook-writer/skills/viral-hook-writer/references/anti-patterns.md)
+- [`plugins/viral-hook-writer/skills/viral-hook-writer/references/archetypes.md`](https://github.com/geethikaisuru/viral-hook-writer-for-textheavy-formats/blob/25c2e61dcd5d245f17662ae79a316495bb4f3ced/plugins/viral-hook-writer/skills/viral-hook-writer/references/archetypes.md)
+
+### Tiger Reel Editor
+
+[Open instructions](https://github.com/tigermendez/tiger-reel-editor/blob/48f55899ecb5874e130f56a065d3611552f00442/skills/edit-reel/SKILL.md) · [Source ZIP](https://codeload.github.com/tigermendez/tiger-reel-editor/zip/48f55899ecb5874e130f56a065d3611552f00442) · [Terms](https://github.com/tigermendez/tiger-reel-editor/blob/48f55899ecb5874e130f56a065d3611552f00442/LICENSE)
+
+- Start at `skills/edit-reel/SKILL.md`
+- [`skills/edit-reel/references/behind.md`](https://github.com/tigermendez/tiger-reel-editor/blob/48f55899ecb5874e130f56a065d3611552f00442/skills/edit-reel/references/behind.md)
+- [`skills/edit-reel/references/effects.md`](https://github.com/tigermendez/tiger-reel-editor/blob/48f55899ecb5874e130f56a065d3611552f00442/skills/edit-reel/references/effects.md)
+
 ### Transcript to Carousel
 
 [Open instructions](https://github.com/Otfataok/transcript-to-carousel/blob/b146a0a749520c6493bbeefa865687c01ccdec74/SKILL.md) · [Source ZIP](https://codeload.github.com/Otfataok/transcript-to-carousel/zip/b146a0a749520c6493bbeefa865687c01ccdec74) · [Terms](https://github.com/Otfataok/transcript-to-carousel/blob/b146a0a749520c6493bbeefa865687c01ccdec74/LICENSE)
@@ -1250,6 +1303,14 @@ Run each Python builder in a separate, freshly created output directory. Both re
 - Start at `skills/upload-post/SKILL.md`
 - [`skills/upload-post/.gitignore`](https://github.com/Upload-Post/upload-post-skills/blob/935ea6f53bda2becf246822b7bb0304c4303fae6/skills/upload-post/.gitignore)
 - [`skills/upload-post/README.md`](https://github.com/Upload-Post/upload-post-skills/blob/935ea6f53bda2becf246822b7bb0304c4303fae6/skills/upload-post/README.md)
+
+### Video Agent Reel Editor
+
+[Open instructions](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/plugins/video-editor/skills/reel-editor/SKILL.md) · [Source ZIP](https://codeload.github.com/sunithvs/video-agent-skill/zip/6ccc8f2fdbd177a3306377e866c8724a512bffcb) · [Terms](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/LICENSE)
+
+- Start at `plugins/video-editor/skills/reel-editor/SKILL.md`
+- [`plugins/video-editor/skills/reel-editor/assets/project/edit.js`](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/plugins/video-editor/skills/reel-editor/assets/project/edit.js)
+- [`plugins/video-editor/skills/reel-editor/assets/project/index.html`](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/plugins/video-editor/skills/reel-editor/assets/project/index.html)
 
 ### Viral Hooks
 
