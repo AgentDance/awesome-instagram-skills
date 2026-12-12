@@ -1,4 +1,4 @@
-# Seventeen Instagram tasks to try offline
+# Eighteen Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -305,3 +305,29 @@ Want to try it?
 ```
 
 Save the five lines as `pitch.txt` in the downloaded repository. Run `python3 skills/polish/scripts/polish.py pitch.txt --mode dm`. Our revised draft passed with one question. The checker cannot tell whether you watched the tutorial. Replace the opening with a detail you actually noticed before contacting anyone.
+
+## Plan a Live across time zones
+
+Use [Live Funnel](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/live-funnel/SKILL.md) with its [companion files](downloads.md#live-funnel).
+
+> My Instagram Live teaches sharper night portraits. The sample event starts Friday 17 July 2026 at 16:00 UTC. Work backwards three days and draft one promotional action per day. Use New York and London local times. Include a question I can answer on camera. Leave everything offline.
+
+| Day | Draft |
+| --- | --- |
+| Tue 14 July | A teaser Reel compares two portraits of the same subject under a streetlight. |
+| Wed 15 July | A Story question sticker asks “What blurs your night shots?” |
+| Thu 16 July | Add a countdown. Show both local times in the reminder. |
+| Fri 17 July | Go live at noon in New York and 17:00 in London. |
+
+**Check the times.** Use the standard library on Python 3.9 or newer with a time zone database. Replace the sample UTC date when planning your own event. The offset between cities can change around daylight saving transitions.
+
+```python
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+event = datetime.fromisoformat("2026-07-17T16:00:00+00:00")
+for city in ("America/New_York", "Europe/London"):
+    print(city, event.astimezone(ZoneInfo(city)).strftime("%a %d %b %H:%M"))
+```
+
+A separate draft can outline keyword replies. Check each destination and how requests will be handled before promising a download. This exercise leaves scheduling and automation off.
