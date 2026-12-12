@@ -508,6 +508,16 @@ Use the shared safety and connector guides even when working from a paste.
 - [`skills/dialogue-reels-editing/references/organic-reach-playbook.md`](https://github.com/icelab-research/skills/blob/694afcf80314e806bb97a6ea07a0d56c4462f8c5/skills/dialogue-reels-editing/references/organic-reach-playbook.md)
 - [`skills/dialogue-reels-editing/scripts/reels_preflight.sh`](https://github.com/icelab-research/skills/blob/694afcf80314e806bb97a6ea07a0d56c4462f8c5/skills/dialogue-reels-editing/scripts/reels_preflight.sh)
 
+### East African Video Strategy
+
+[Open instructions](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/strategy/strategy-video-content/SKILL.md) · [Source ZIP](https://codeload.github.com/peterbamuhigire/social-media-skills/zip/d581aaf168fac6bb9cfafcd9585e8a30e78f7518) · [Terms](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/LICENSE)
+
+- Start at `skills/strategy/strategy-video-content/SKILL.md`
+- [`skills/strategy/strategy-video-content/references/ai-avatar-and-personalised-video.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/strategy/strategy-video-content/references/ai-avatar-and-personalised-video.md)
+- [`skills/strategy/strategy-video-content/references/organic-video-method.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/strategy/strategy-video-content/references/organic-video-method.md)
+- [`skills/strategy/strategy-video-content/references/podcast-and-audio-series.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/strategy/strategy-video-content/references/podcast-and-audio-series.md)
+- [`skills/advertising/ad-copy-and-hook-lab/references/abcd-video-craft-and-ai-volume.md`](https://github.com/peterbamuhigire/social-media-skills/blob/d581aaf168fac6bb9cfafcd9585e8a30e78f7518/skills/advertising/ad-copy-and-hook-lab/references/abcd-video-craft-and-ai-volume.md)
+
 ### Edit Style
 
 [Open instructions](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/video/edit-style/SKILL.md) · [Source ZIP](https://codeload.github.com/jsath/claude-skills/zip/e84c14576a2a800bba44a3297edfff77727dfb60) · [Terms](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
@@ -714,6 +724,19 @@ The footage preparation script lives in footage-ingest. Keep the sibling tools t
 - [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
 - [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
 - [`skills/growth-audit/scripts/outliers.py`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/growth-audit/scripts/outliers.py)
+
+### HasBrains Social Writer
+
+[Open instructions](https://github.com/endorphin-ai/hasbrains-agent-kit/blob/2ac20bfdf24b293b67064ea84f9ccc679c6a350d/content-creation/skills/soc-media-writer/SKILL.md) · [Source ZIP](https://codeload.github.com/endorphin-ai/hasbrains-agent-kit/zip/2ac20bfdf24b293b67064ea84f9ccc679c6a350d) · [Terms](https://github.com/endorphin-ai/hasbrains-agent-kit/blob/2ac20bfdf24b293b67064ea84f9ccc679c6a350d/LICENSE)
+
+- Start at `content-creation/skills/soc-media-writer/SKILL.md`
+- [`content-creation/skills/soc-media-writer/assets/content-matrix-template.md`](https://github.com/endorphin-ai/hasbrains-agent-kit/blob/2ac20bfdf24b293b67064ea84f9ccc679c6a350d/content-creation/skills/soc-media-writer/assets/content-matrix-template.md)
+- [`content-creation/skills/soc-media-writer/assets/video-script-template.md`](https://github.com/endorphin-ai/hasbrains-agent-kit/blob/2ac20bfdf24b293b67064ea84f9ccc679c6a350d/content-creation/skills/soc-media-writer/assets/video-script-template.md)
+- [`content-creation/skills/soc-media-writer/references/copywriting-frameworks.md`](https://github.com/endorphin-ai/hasbrains-agent-kit/blob/2ac20bfdf24b293b67064ea84f9ccc679c6a350d/content-creation/skills/soc-media-writer/references/copywriting-frameworks.md)
+- [`content-creation/skills/soc-media-writer/references/creator-systems.md`](https://github.com/endorphin-ai/hasbrains-agent-kit/blob/2ac20bfdf24b293b67064ea84f9ccc679c6a350d/content-creation/skills/soc-media-writer/references/creator-systems.md)
+- [`content-creation/skills/soc-media-writer/references/hooks.md`](https://github.com/endorphin-ai/hasbrains-agent-kit/blob/2ac20bfdf24b293b67064ea84f9ccc679c6a350d/content-creation/skills/soc-media-writer/references/hooks.md)
+- [`content-creation/skills/soc-media-writer/references/platform-rules.md`](https://github.com/endorphin-ai/hasbrains-agent-kit/blob/2ac20bfdf24b293b67064ea84f9ccc679c6a350d/content-creation/skills/soc-media-writer/references/platform-rules.md)
+- [`content-creation/skills/soc-media-writer/references/video-scripting.md`](https://github.com/endorphin-ai/hasbrains-agent-kit/blob/2ac20bfdf24b293b67064ea84f9ccc679c6a350d/content-creation/skills/soc-media-writer/references/video-scripting.md)
 
 ### Hermoso Instagram
 
@@ -1361,6 +1384,13 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `skills/reel-analyzer/SKILL.md`
 - [`skills/reel-scripter/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/reel-scripter/SKILL.md)
 - [`skills/viral-hook-writer/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/viral-hook-writer/SKILL.md)
+
+### Ootto Series Planner
+
+[Open instructions](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/series-planner/SKILL.md) · [Source ZIP](https://codeload.github.com/Ootto-AI/claude-content-skills/zip/691875ac3eafaf84ec0bdb0283728c85d2cb3413) · [Terms](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/LICENSE)
+
+- Start at `skills/series-planner/SKILL.md`
+- [`skills/content-calendar/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/content-calendar/SKILL.md)
 
 ### OpenCut Subtitles
 
@@ -2093,6 +2123,16 @@ Run each Python builder in a separate, freshly created output directory. Both re
 - Start at `skills/ai-instagram-carousel-generator/SKILL.md`
 - [`skills/ai-instagram-carousel-generator/README.md`](https://github.com/wireflowINC/skills/blob/8aebd769fa47e543f7ca95f1621043d1951f39cc/skills/ai-instagram-carousel-generator/README.md)
 - [`skills/ai-instagram-carousel-generator/reference/carousel-planner.md`](https://github.com/wireflowINC/skills/blob/8aebd769fa47e543f7ca95f1621043d1951f39cc/skills/ai-instagram-carousel-generator/reference/carousel-planner.md)
+
+### WoopSocial Bio Traffic
+
+[Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/link-in-bio-and-traffic/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
+
+- Start at `skills/link-in-bio-and-traffic/SKILL.md`
+- [`skills/link-in-bio-and-traffic/references/placement-and-recipes.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/link-in-bio-and-traffic/references/placement-and-recipes.md)
+- [`skills/link-in-bio-and-traffic/references/scope-and-connections.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/link-in-bio-and-traffic/references/scope-and-connections.md)
+- [`skills/link-in-bio-and-traffic/references/the-click-framework.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/link-in-bio-and-traffic/references/the-click-framework.md)
+- [`skills/link-in-bio-and-traffic/references/traffic-2026-reality.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/link-in-bio-and-traffic/references/traffic-2026-reality.md)
 
 ### Yupzao Instagram Carousel
 
