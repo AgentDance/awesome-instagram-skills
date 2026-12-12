@@ -1926,6 +1926,41 @@
         "checked_at": "2026-12-10T15:57:24.322026+00:00",
         "default_branch": "main"
       }
+    },
+    {
+      "id": "ritu-dadhwal4/instagram-video-skills/skills/trial-reels-studio/SKILL.md",
+      "canonical_id": "ritu-dadhwal4/instagram-video-skills/skills/trial-reels-studio/SKILL.md",
+      "name": "Trial Reels Studio",
+      "repo": "ritu-dadhwal4/instagram-video-skills",
+      "author": "Ritu Dadhwal",
+      "family": "instagram-video-skills",
+      "kind": "agent-skill",
+      "origin": "external",
+      "skill_path": "skills/trial-reels-studio/SKILL.md",
+      "source_url": "https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/skills/trial-reels-studio/SKILL.md",
+      "install_url": "https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/README.md",
+      "wide_category": "Ideas, hooks & scripts",
+      "trial_level": "native",
+      "trial_stage": "Plan & design trials",
+      "trial_reason": "Plan alternative openings with a shared script and closing line. Record the outcome you report.",
+      "summary": "Compare two opening lines on phone mockups while keeping the rest of the Reel fixed. The board records the winner you report.",
+      "requirements": "Claude Whiteboard for the live board. Use the format table for private projects. The Python builders delete files in the output folder. Always supply a new empty directory.",
+      "notes": "Local builder checks only. Whiteboard, Drive and publishing untested.",
+      "license": "MIT",
+      "license_url": "https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/LICENSE",
+      "distribution": "link_only",
+      "state": "listed",
+      "runtime_status": "not_tested",
+      "reviewer": "AgentDance directory editorial review (Codex)",
+      "checked_at": "2026-12-12",
+      "reviewed_at": "2026-12-12",
+      "evidence": {
+        "url": "https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/skills/trial-reels-studio/SKILL.md",
+        "blob_sha": "c480aa72c9af75d1cb3bbfb9f9288b7dba380c17",
+        "pinned_ref": "e58f149e50659066fe3557544db70402fcf5f9af",
+        "checked_at": "2026-12-12T12:44:29.569623+00:00",
+        "default_branch": "main"
+      }
     }
   ]
 }

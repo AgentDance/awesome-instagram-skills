@@ -395,6 +395,17 @@ Check separate font and media terms before reusing any assets.
 
 Review both the build and verification scripts before connecting any accounts.
 
+### Trial Reels Studio
+
+[Open instructions](https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/skills/trial-reels-studio/SKILL.md) · [Source ZIP](https://codeload.github.com/ritu-dadhwal4/instagram-video-skills/zip/e58f149e50659066fe3557544db70402fcf5f9af) · [Terms](https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/LICENSE)
+
+- Start at `skills/trial-reels-studio/SKILL.md`
+- [`skills/trial-reels-studio/examples/example-reel.json`](https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/skills/trial-reels-studio/examples/example-reel.json)
+- [`skills/trial-reels-studio/scripts/build_board.py`](https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/skills/trial-reels-studio/scripts/build_board.py)
+- [`skills/trial-reels-studio/scripts/build_home.py`](https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/skills/trial-reels-studio/scripts/build_home.py)
+
+Run each Python builder in a separate, freshly created output directory. Both remove existing files. The example builds eight hook previews. You supply the results.
+
 ### UGC Brief
 
 [Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/ugc-brief/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
