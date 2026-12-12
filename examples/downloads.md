@@ -410,6 +410,14 @@ The footage preparation script lives in footage-ingest. Keep the sibling tools t
 - Start at `plugins/ffmpeg-social-video/skills/viral-video-animated-captions/SKILL.md`
 - [`plugins/ffmpeg-social-video/skills/viral-video-animated-captions/references/caption-styles-and-generation.md`](https://github.com/JosiahSiegel/claude-plugin-marketplace/blob/5a1b1123b9e50aa9a66a61005ca6fe012cc7442d/plugins/ffmpeg-social-video/skills/viral-video-animated-captions/references/caption-styles-and-generation.md)
 
+### Flop Doctor
+
+[Open instructions](https://github.com/niyonx/flop-doctor/blob/7cadcb7330df69c95ca4db6ff925860e3186a388/SKILL.md) · [Source ZIP](https://codeload.github.com/niyonx/flop-doctor/zip/7cadcb7330df69c95ca4db6ff925860e3186a388) · [Terms](https://github.com/niyonx/flop-doctor/blob/7cadcb7330df69c95ca4db6ff925860e3186a388/LICENSE)
+
+- Start at `SKILL.md`
+- [`doctor.py`](https://github.com/niyonx/flop-doctor/blob/7cadcb7330df69c95ca4db6ff925860e3186a388/doctor.py)
+- [`tests/fixture-analytics.json`](https://github.com/niyonx/flop-doctor/blob/7cadcb7330df69c95ca4db6ff925860e3186a388/tests/fixture-analytics.json)
+
 ### Genfeed Content Atomizer
 
 [Open instructions](https://github.com/genfeedai/skills/blob/4c832bdc924bd62e2438df5ea8ce4eebd8418a4e/content/content-atomizer/SKILL.md) · [Source ZIP](https://codeload.github.com/genfeedai/skills/zip/4c832bdc924bd62e2438df5ea8ce4eebd8418a4e) · [Terms](https://github.com/genfeedai/skills/blob/4c832bdc924bd62e2438df5ea8ce4eebd8418a4e/LICENSE)
@@ -457,11 +465,19 @@ The footage preparation script lives in footage-ingest. Keep the sibling tools t
 
 ### Hermoso Instagram
 
-[Open instructions](https://github.com/hermoso-ai/hermoso/blob/c66c27be2fc1ddacb221ae44dd7580d11e3cb974/skills/hermoso-instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/hermoso-ai/hermoso/zip/c66c27be2fc1ddacb221ae44dd7580d11e3cb974) · [Terms](https://github.com/hermoso-ai/hermoso/blob/c66c27be2fc1ddacb221ae44dd7580d11e3cb974/README.md)
+[Open instructions](https://github.com/hermoso-ai/hermoso/blob/74d7e24d40f72a4be4cf1b89eec34d250f911764/skills/hermoso-instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/hermoso-ai/hermoso/zip/74d7e24d40f72a4be4cf1b89eec34d250f911764) · [Terms](https://github.com/hermoso-ai/hermoso/blob/74d7e24d40f72a4be4cf1b89eec34d250f911764/README.md)
 
 - Start at `skills/hermoso-instagram/SKILL.md`
 
 Read the License section of the README for the distinction between skills, the CLI and other repository components.
+
+### Hook Tester
+
+[Open instructions](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/.claude/skills/hook-tester/SKILL.md) · [Source ZIP](https://codeload.github.com/jameselle/hook-tester/zip/2747b625b91a0d45f0120fe80d907fe517909b49) · [Terms](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/LICENSE)
+
+- Start at `.claude/skills/hook-tester/SKILL.md`
+- [`docs/SETUP.md`](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/docs/SETUP.md)
+- [`hooktester/rank.py`](https://github.com/jameselle/hook-tester/blob/2747b625b91a0d45f0120fe80d907fe517909b49/hooktester/rank.py)
 
 ### IG Affiliate
 
@@ -657,6 +673,14 @@ The swipe script lives here. The scoring script and formulas live in ig-reel.
 - [`skills/instagram-carousel-skill/references/carousel-formats.md`](https://github.com/social-media-skills/instagram-carousel-skill/blob/00722be062e804f8ff3ea4b031ebf139116b81e4/skills/instagram-carousel-skill/references/carousel-formats.md)
 - [`skills/instagram-carousel-skill/scripts/render_carousel.py`](https://github.com/social-media-skills/instagram-carousel-skill/blob/00722be062e804f8ff3ea4b031ebf139116b81e4/skills/instagram-carousel-skill/scripts/render_carousel.py)
 
+### Instagram Edits for Mac
+
+[Open instructions](https://github.com/iamjeeth/claude-edits-skill/blob/94f99e28ea8dfbcac288e81ec4991d7991f426f4/ig-edits/SKILL.md) · [Source ZIP](https://codeload.github.com/iamjeeth/claude-edits-skill/zip/94f99e28ea8dfbcac288e81ec4991d7991f426f4) · [Terms](https://github.com/iamjeeth/claude-edits-skill/blob/94f99e28ea8dfbcac288e81ec4991d7991f426f4/LICENSE)
+
+- Start at `ig-edits/SKILL.md`
+- [`ig-edits/TOOLS.md`](https://github.com/iamjeeth/claude-edits-skill/blob/94f99e28ea8dfbcac288e81ec4991d7991f426f4/ig-edits/TOOLS.md)
+- [`ig-edits/edits_client.py`](https://github.com/iamjeeth/claude-edits-skill/blob/94f99e28ea8dfbcac288e81ec4991d7991f426f4/ig-edits/edits_client.py)
+
 ### Instagram Graph API
 
 [Open instructions](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/skills/instagram-api/SKILL.md) · [Source ZIP](https://codeload.github.com/ericrisco/rsc-harness/zip/deb7f0945dc44392899b6462193c69f8193d289b) · [Terms](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/LICENSE)
@@ -848,6 +872,13 @@ Review permissions and metric definitions before making any live requests.
 - Start at `skills/content-performance-review/SKILL.md`
 - [`README.md`](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/README.md)
 
+### Neuro Trials
+
+[Open instructions](https://github.com/kewinfuture/neuro-skills/blob/a9f40e7d21e7ea47a82373318a917650d380c83c/neuro-trials/SKILL.md) · [Source ZIP](https://codeload.github.com/kewinfuture/neuro-skills/zip/a9f40e7d21e7ea47a82373318a917650d380c83c) · [Terms](https://github.com/kewinfuture/neuro-skills/blob/a9f40e7d21e7ea47a82373318a917650d380c83c/LICENSE)
+
+- Start at `neuro-trials/SKILL.md`
+- [`neuro-trials/scripts/trials.py`](https://github.com/kewinfuture/neuro-skills/blob/a9f40e7d21e7ea47a82373318a917650d380c83c/neuro-trials/scripts/trials.py)
+
 ### NextWork Trial Reels
 
 [Open instructions](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/plugins/ai-editor/skills/trial-reels/SKILL.md) · [Source ZIP](https://codeload.github.com/nextwork-projects/ai-video-editor-cooked/zip/9ac7dafd5a273baf006e58a30b622636a247e923) · [Terms](https://github.com/nextwork-projects/ai-video-editor-cooked/blob/9ac7dafd5a273baf006e58a30b622636a247e923/LICENSE)
@@ -859,11 +890,11 @@ The span format guide lives under cut. Use your own project files for the edit.
 
 ### Nuzky Edit
 
-[Open instructions](https://github.com/nuzkyapp/nuzky/blob/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9/skills/nuzky-edit/SKILL.md) · [Source ZIP](https://codeload.github.com/nuzkyapp/nuzky/zip/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9) · [Terms](https://github.com/nuzkyapp/nuzky/blob/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9/LICENSE)
+[Open instructions](https://github.com/nuzkyapp/nuzky/blob/7090bf37c8fc779325310bb5f241ba63a02059ea/skills/nuzky-edit/SKILL.md) · [Source ZIP](https://codeload.github.com/nuzkyapp/nuzky/zip/7090bf37c8fc779325310bb5f241ba63a02059ea) · [Terms](https://github.com/nuzkyapp/nuzky/blob/7090bf37c8fc779325310bb5f241ba63a02059ea/LICENSE)
 
 - Start at `skills/nuzky-edit/SKILL.md`
-- [`skills/nuzky-edit/choosing-transitions.md`](https://github.com/nuzkyapp/nuzky/blob/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9/skills/nuzky-edit/choosing-transitions.md)
-- [`skills/nuzky-edit/clean-voice.md`](https://github.com/nuzkyapp/nuzky/blob/25a9435cc9d2ce594d1b48955a5d1bb7f7f0c4e9/skills/nuzky-edit/clean-voice.md)
+- [`skills/nuzky-edit/choosing-transitions.md`](https://github.com/nuzkyapp/nuzky/blob/7090bf37c8fc779325310bb5f241ba63a02059ea/skills/nuzky-edit/choosing-transitions.md)
+- [`skills/nuzky-edit/clean-voice.md`](https://github.com/nuzkyapp/nuzky/blob/7090bf37c8fc779325310bb5f241ba63a02059ea/skills/nuzky-edit/clean-voice.md)
 
 ### Octomind Short-Form Editing
 
@@ -1347,6 +1378,14 @@ Review both the build and verification scripts before connecting any accounts.
 - [`skills/trial-reels-studio/scripts/build_home.py`](https://github.com/ritu-dadhwal4/instagram-video-skills/blob/e58f149e50659066fe3557544db70402fcf5f9af/skills/trial-reels-studio/scripts/build_home.py)
 
 Run each Python builder in a separate, freshly created output directory. Both remove existing files. The example builds eight hook previews. You supply the results.
+
+### UGC Ad Studio
+
+[Open instructions](https://github.com/niyonx/ugc-ad-studio/blob/a1e32776625f905ad954c14eceec45247c9bae18/SKILL.md) · [Source ZIP](https://codeload.github.com/niyonx/ugc-ad-studio/zip/a1e32776625f905ad954c14eceec45247c9bae18) · [Terms](https://github.com/niyonx/ugc-ad-studio/blob/a1e32776625f905ad954c14eceec45247c9bae18/LICENSE)
+
+- Start at `SKILL.md`
+- [`ugc.py`](https://github.com/niyonx/ugc-ad-studio/blob/a1e32776625f905ad954c14eceec45247c9bae18/ugc.py)
+- [`examples/angles.json`](https://github.com/niyonx/ugc-ad-studio/blob/a1e32776625f905ad954c14eceec45247c9bae18/examples/angles.json)
 
 ### UGC Brief
 
