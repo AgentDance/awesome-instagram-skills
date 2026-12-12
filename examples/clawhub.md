@@ -44,6 +44,46 @@ Schedule vertical videos, read Reel results and manage keyword replies for a con
 
 Reviewed 2026-12-12 · SHA-256 `e20b9b0f85987c1b12aea758b2879bf621fde9e5b24e3c81fda0621fa9c21577`
 
+## Reelary Vertical Video
+
+Reframe existing widescreen footage for a portrait Reel and check the rough cut against a short beat list. Requires Reelary for Mac or Windows, its core skill and locally indexed footage.
+
+[SKILL.md v0.1.0](https://clawhub.ai/api/v1/skills/reelary-vertical-video/file?path=SKILL.md&version=0.1.0) · [Release manifest and MIT-0 license](https://clawhub.ai/api/v1/skills/reelary-vertical-video/versions/0.1.0) · [@reelary on ClawHub](https://clawhub.ai/reelary/skills/reelary-vertical-video)
+
+Reviewed 2026-12-12 · SHA-256 `78cc74cf7935f4f1f9be512d080136ff396f0154437bc5c3af22d85a346301e6`
+
+## PostNitro
+
+Turn a source article into a branded carousel and check rendered images before scheduling. Requires the PostNitro CLI, a paid Embed API subscription and an API key. Scheduling needs a connected channel.
+
+[SKILL.md v1.3.0](https://clawhub.ai/api/v1/skills/postnitro/file?path=SKILL.md&version=1.3.0) · [Release manifest and MIT-0 license](https://clawhub.ai/api/v1/skills/postnitro/versions/1.3.0) · [@iammuneeb on ClawHub](https://clawhub.ai/iammuneeb/skills/postnitro)
+
+Reviewed 2026-12-12 · SHA-256 `5a1d224644b7e8a536739f205e370aba7363ab0e99f496c5c84e30d5274c6185`
+
+## ReelsFarm Social Scheduler
+
+Preview how an approved slideshow or video will be sent to each connected profile, then review the delivery status. Paid ReelsFarm account, MCP key and publisher setup. Creating assets uses credits. Publishing can go live.
+
+[SKILL.md v1.0.0](https://clawhub.ai/api/v1/skills/reelsfarm-social-scheduler/file?path=SKILL.md&version=1.0.0) · [Release manifest and MIT-0 license](https://clawhub.ai/api/v1/skills/reelsfarm-social-scheduler/versions/1.0.0) · [@mateohysa on ClawHub](https://clawhub.ai/mateohysa/skills/reelsfarm-social-scheduler)
+
+Reviewed 2026-12-12 · SHA-256 `3cb04b5bfca6ce998653671096e24c9a348f5cebdddb6e4a5f7f45c55432eb34`
+
+## PostWharf
+
+Adapt a cross-post for each linked network and inspect individual delivery outcomes. Requires PostWharf MCP with OAuth. Check selected accounts before authorizing a live post. Plan limits apply.
+
+[SKILL.md v1.0.0](https://clawhub.ai/api/v1/skills/postwharf/file?path=SKILL.md&version=1.0.0) · [Release manifest and MIT-0 license](https://clawhub.ai/api/v1/skills/postwharf/versions/1.0.0) · [@rarora2026-gif on ClawHub](https://clawhub.ai/rarora2026-gif/skills/postwharf)
+
+Reviewed 2026-12-12 · SHA-256 `f64965b30001bef94bc1fad6c2bdcbe7b1d2f8eb99f5578a9edf9172e02c5810`
+
+## Boring Instagram Publisher
+
+Send photos, carousels or Reels through the Boring connector. The MCP link contains a secret. Media is uploaded to the service and the connector can publish to Instagram. The file declares version 1.0.0.
+
+[SKILL.md v1.0.3](https://clawhub.ai/api/v1/skills/boring-instagram-publisher/file?path=SKILL.md&version=1.0.3) · [Release manifest and MIT-0 license](https://clawhub.ai/api/v1/skills/boring-instagram-publisher/versions/1.0.3) · [@snoopyrain on ClawHub](https://clawhub.ai/snoopyrain/skills/boring-instagram-publisher)
+
+Reviewed 2026-12-12 · SHA-256 `9febee96523d04f6d271b7807dfbc4e22241a6bdf41e87c8cb678df7a1fda4c6`
+
 ## Publisher guides
 
 These guides explain setup for skills already listed in the GitHub directory. The guides can change independently of the reviewed revisions.

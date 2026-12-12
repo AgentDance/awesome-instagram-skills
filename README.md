@@ -12,8 +12,9 @@
 
 ## Original skills by ReelTrials
 
-These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. Both work offline with Python 3.10+.
+These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. All work offline with Python 3.10+.
 
+- [Trial Checkpoints](skills/instagram-trial-checkpoints/SKILL.md) · Create a local review calendar for staggered trials and flag mismatched snapshots in a CSV log.
 - [Reel View Check](skills/instagram-reel-view-check/SKILL.md) · Check Instagram, Facebook and combined views without double-counting a cross-post. Start with the [CSV template](skills/instagram-reel-view-check/assets/views.csv).
 - [Cover Crop Check](skills/instagram-cover-crop-check/SKILL.md) · Preview a cover in several shapes and calculate how far to move a title to keep it visible. Requires Pillow 10.1+.
 
