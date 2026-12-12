@@ -1,0 +1,18 @@
+[
+  {
+    "id": "A", "service": "postfast", "goal": "manual", "partners": [],
+    "options": {"controls": {"instagramPublishType": "REEL", "instagramTrialReelStrategy": "SS_PERFORMANCE"}}
+  },
+  {
+    "id": "B", "service": "adaptlypost", "goal": "collab", "partners": ["studio"],
+    "options": {"contentType": "VIDEO", "instagramConfigs": [{"postType": "REEL", "trialGraduation": "MANUAL", "collaborators": ["studio"]}]}
+  },
+  {
+    "id": "C", "service": "postbridge", "goal": "collab", "partners": ["studio"],
+    "options": {"platform_configurations": {"instagram": {"collaborators": ["studio"]}}}
+  },
+  {
+    "id": "D", "service": "bulkpublish", "goal": "auto", "partners": [],
+    "options": {"postTypeOverrides": {"instagram": "reel"}, "platformSpecific": {"instagram": {"trialReel": true, "graduationStrategy": "auto"}}}
+  }
+]

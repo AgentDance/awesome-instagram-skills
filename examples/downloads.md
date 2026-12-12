@@ -22,6 +22,13 @@ For [Creator Crew](#creator-crew-setup), extract the source ZIP once. Keep the f
 - Start at `SKILL.md`
 - [`README.md`](https://github.com/whatsuppiyush/ad-maker-claude-skill/blob/649ef9329da2804d44b0a4b41eed31442f35d775/README.md)
 
+### AdaptlyPost Instagram Settings
+
+[Open instructions](https://github.com/adaptlypost/agent/blob/adf3144bb3764108ecf6bda8b7aa505be4177642/skills/adaptlypost/SKILL.md) · [Source ZIP](https://codeload.github.com/adaptlypost/agent/zip/adf3144bb3764108ecf6bda8b7aa505be4177642) · [Terms](https://github.com/adaptlypost/agent/blob/adf3144bb3764108ecf6bda8b7aa505be4177642/LICENSE)
+
+- Start at `skills/adaptlypost/SKILL.md`
+- [`skills/adaptlypost/scripts/adaptlypost.js`](https://github.com/adaptlypost/agent/blob/adf3144bb3764108ecf6bda8b7aa505be4177642/skills/adaptlypost/scripts/adaptlypost.js)
+
 ### Analytics and Reporting
 
 [Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/analytics-and-reporting/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
@@ -110,6 +117,12 @@ For [Creator Crew](#creator-crew-setup), extract the source ZIP once. Keep the f
 - Start at `skills/video/reel-loop/SKILL.md`
 - [`skills/video/reel-loop/references/platform-contract.md`](https://github.com/broomva/skills/blob/e0e08fec14a0c8749f1e3a5762e487857966f234/skills/video/reel-loop/references/platform-contract.md)
 - [`skills/video/reel-loop/scripts/reel_loop.py`](https://github.com/broomva/skills/blob/e0e08fec14a0c8749f1e3a5762e487857966f234/skills/video/reel-loop/scripts/reel_loop.py)
+
+### BulkPublish Platform Reference
+
+[Open instructions](https://github.com/bulkpublish/bulkpublish-ai-toolkit/blob/ae38ca4645390ba5e1c7a9004413ac10bab81a9a/skills/platform-reference/SKILL.md) · [Source ZIP](https://codeload.github.com/bulkpublish/bulkpublish-ai-toolkit/zip/ae38ca4645390ba5e1c7a9004413ac10bab81a9a) · [Terms](https://github.com/bulkpublish/bulkpublish-ai-toolkit/blob/ae38ca4645390ba5e1c7a9004413ac10bab81a9a/LICENSE)
+
+- Start at `skills/platform-reference/SKILL.md`
 
 ### Caption Styles
 
@@ -233,6 +246,12 @@ For [Creator Crew](#creator-crew-setup), extract the source ZIP once. Keep the f
 - [`skills/instagram-playbook/algorithm.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/algorithm.md)
 - [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
 - [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+### CodivUpload Instagram
+
+[Open instructions](https://github.com/Codivion/codivupload-skills/blob/a477d0906c47ac28906f0ca541a189c97b2fc27c/instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/Codivion/codivupload-skills/zip/a477d0906c47ac28906f0ca541a189c97b2fc27c) · [Terms](https://github.com/Codivion/codivupload-skills/blob/a477d0906c47ac28906f0ca541a189c97b2fc27c/LICENSE)
+
+- Start at `instagram/SKILL.md`
 
 ### Comentários
 
@@ -1629,12 +1648,25 @@ The span format guide lives under cut. Use your own project files for the edit.
 - [`references/account-and-limits.md`](https://github.com/breakcold/inboxmcp-cursor/blob/e76faa3190b61f5bf083c52f373283fed06fc30b/references/account-and-limits.md)
 - [`skills/getting-started/SKILL.md`](https://github.com/breakcold/inboxmcp-cursor/blob/e76faa3190b61f5bf083c52f373283fed06fc30b/skills/getting-started/SKILL.md)
 
+### Post Bridge Agent Mode
+
+[Open instructions](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/skills/post-bridge/SKILL.md) · [Source ZIP](https://codeload.github.com/post-bridge-hq/agent-mode/zip/fa84799d3baba7ace6788f32210179752b397a65) · [Terms](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/LICENSE)
+
+- Start at `skills/post-bridge/SKILL.md`
+- [`skills/post-bridge/scripts/post-bridge.js`](https://github.com/post-bridge-hq/agent-mode/blob/fa84799d3baba7ace6788f32210179752b397a65/skills/post-bridge/scripts/post-bridge.js)
+
 ### PostEverywhere Repurpose Content
 
 [Open instructions](https://github.com/posteverywhere/codex-plugin/blob/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182/skills/repurpose-content/SKILL.md) · [Source ZIP](https://codeload.github.com/posteverywhere/codex-plugin/zip/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182) · [Terms](https://github.com/posteverywhere/codex-plugin/blob/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182/LICENSE)
 
 - Start at `skills/repurpose-content/SKILL.md`
 - [`README.md`](https://github.com/posteverywhere/codex-plugin/blob/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182/README.md)
+
+### PostFast Social Post
+
+[Open instructions](https://github.com/peturgeorgievv-factory/postfast-mcp/blob/a3639d5d112e93d2b08ecbc6962353d708d6e3d5/skills/social-media-post/SKILL.md) · [Source ZIP](https://codeload.github.com/peturgeorgievv-factory/postfast-mcp/zip/a3639d5d112e93d2b08ecbc6962353d708d6e3d5) · [Terms](https://github.com/peturgeorgievv-factory/postfast-mcp/blob/a3639d5d112e93d2b08ecbc6962353d708d6e3d5/LICENSE)
+
+- Start at `skills/social-media-post/SKILL.md`
 
 ### Postkey Comment Automation
 

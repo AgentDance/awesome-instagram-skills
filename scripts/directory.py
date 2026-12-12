@@ -83,6 +83,7 @@ def render(rows,view):
                '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
                '## Original skills by ReelTrials',
                'These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. All work offline with Python 3.10+.',
+               '- [Trial Draft](skills/instagram-trial-draft/SKILL.md) · Check a Reel draft against the requested sharing mode and Collab list across four scheduling tools.\n'
                '- [Usage Calendar](skills/instagram-usage-calendar/SKILL.md) · Track repost and ad dates separately. Resolve missing start dates before adding calendar reminders.\n'
                '- [Creator Codes](skills/instagram-creator-codes/SKILL.md) · Compare Instagram keyword requests with distinct Shopify orders by creator code. Check refunds and repeated order lines offline.\n'
                '- [Follower Balance](skills/instagram-follower-balance/SKILL.md) · Check why Reel follows and profile growth can differ. Reconcile account totals and spot gaps in daily reports.\n'
@@ -114,6 +115,7 @@ def render(rows,view):
                '- [Reel View Check](skills/instagram-reel-view-check/SKILL.md) · Check Instagram, Facebook and combined views without double-counting a cross-post. Start with the [CSV template](skills/instagram-reel-view-check/assets/views.csv).\n'
                '- [Cover Crop Check](skills/instagram-cover-crop-check/SKILL.md) · Preview a cover in several shapes and calculate how far to move a title to keep it visible. Requires Pillow 10.1+.',
                '## Choose a workflow',
+               f"- **Review trial and Collab settings.** Inspect a draft from {by_name['PostFast Social Post']}, {by_name['AdaptlyPost Instagram Settings']}, {by_name['Post Bridge Agent Mode']} or {by_name['BulkPublish Platform Reference']} with [Trial Draft](skills/instagram-trial-draft/SKILL.md). For accepted invitations, reconcile the shared post with [Collab Report](skills/instagram-collab-report/SKILL.md).",
                f"- **Review sponsored Reel dates.** Specify placements with {by_name['UGC Brief']}, review assets with {by_name['UGC Ad Production Review']} and put confirmed dates in [Usage Calendar](skills/instagram-usage-calendar/SKILL.md).",
                f"- **Compare two creator codes.** Set up tracking with {by_name['Creator Campaign Measurement Plan']}. Check requests and orders with [Creator Codes](skills/instagram-creator-codes/SKILL.md) before reviewing attribution with {by_name['Edge Creator ROI Review']}.",
                f"- **Explain a flat follower count.** Collect snapshots with {by_name['Statur Social Analytics']}. Compare account events with [Follower Balance](skills/instagram-follower-balance/SKILL.md) and document unresolved differences in {by_name['Nova Monthly Report']}.",
