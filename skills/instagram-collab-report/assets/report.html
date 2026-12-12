@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram Collab report</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:#202639;font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1024px;margin:auto;padding:clamp(12px,4vw,48px)}header{border-top:6px solid #303cac;padding:18px 0}
+header b,h2{font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:#303cac}h1{font:normal clamp(34px,5vw,56px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:16px 0}
+p,h3,h2{margin:6px 0}h2{margin-top:26px}span,small,header p{color:#50576a;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.grid div,section{overflow-wrap:anywhere}
+section,aside,article{background:white;padding:16px;border:1px solid #deddd7;border-radius:12px;break-inside:avoid}
+strong{font:normal clamp(26px,3vw,38px)/1.2 Georgia,serif;color:#303cac;margin:6px 0;display:block}
+section:nth-child(2) strong{font-size:clamp(22px,2.4vw,26px)}aside{margin-top:14px;background:#e7e9ff;border:none}aside p{margin-bottom:0}
+article{margin:8px 0;padding-top:8px}h3{font-size:16px}article b{display:block;font-size:18px}
+footer{margin-top:22px;max-width:75ch;font-size:14px}footer p{margin:10px 0}
+@media(max-width:830px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}section{padding:12px}section:nth-child(2) strong{font-size:23px}}
+@media(max-width:370px){section{padding:9px}span,small{font-size:13px}strong{font-size:23px}}
+@media print{body{background:white;font-size:13px}span,small,header p,footer{font-size:12px}section,aside,article{padding:10px}section:nth-child(2) strong{font-size:20px}article b{font-size:15px}footer p{margin:6px 0}main{padding:0}.grid{grid-template-columns:repeat(4,minmax(0,1fr))}strong{font-size:22px}h2{break-after:avoid}header{padding:10px 0}footer{break-inside:avoid}}
+</style></head><body><main>
+<header><b>Instagram Collabs · @@scope@@</b><h1>Shared post report</h1>
+<p>@@rows@@ submitted rows · @@count@@ distinct posts</p><p>Snapshot window · @@period@@</p></header>
+<div class="grid">@@cards@@</div>@@note@@
+<h2>Post breakdown</h2>@@detail@@
+<footer><h2>How to read these numbers</h2>
+<p>Each shared post counts once. A missing or conflicting figure holds back that metric across the campaign. Other metrics can still be reported.</p>
+<p>Across posts, the same accounts may appear more than once. Combined reach can range from the largest single reach to the sum if audiences do not overlap. Actual overlap is unknown.</p>
+<p>Follows count only events explicitly credited to the target account on each post. The totals cannot identify unique people, split credit between partners or establish incremental growth.</p>
+</footer></main></body></html>

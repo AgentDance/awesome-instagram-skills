@@ -27,6 +27,13 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - Start at `skills/analytics-and-reporting/SKILL.md`
 - [`skills/analytics-and-reporting/references/metrics-by-goal-and-report.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/analytics-and-reporting/references/metrics-by-goal-and-report.md)
 
+### Appeeky Creator Marketing
+
+[Open instructions](https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/creator-ugc-marketing/SKILL.md) · [Source ZIP](https://codeload.github.com/appeeky/aso-skills/zip/ed3ede48e242866a85b9bb88c5bcdb1771cbc655) · [Terms](https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/LICENSE)
+
+- Start at `plugin/skills/creator-ugc-marketing/SKILL.md`
+- [`plugin/skills/app-marketing-context/SKILL.md`](https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/plugin/skills/app-marketing-context/SKILL.md)
+
 ### ApsteQ Content Calendar
 
 [Open instructions](https://github.com/Arsh-Singh1/content-marketing-skills/blob/dc732b4c61d8cfee82ea32431cfb34bdc54653b5/skills/social-media-scheduler/SKILL.md) · [Source ZIP](https://codeload.github.com/Arsh-Singh1/content-marketing-skills/zip/dc732b4c61d8cfee82ea32431cfb34bdc54653b5) · [Terms](https://github.com/Arsh-Singh1/content-marketing-skills/blob/dc732b4c61d8cfee82ea32431cfb34bdc54653b5/LICENSE)
@@ -555,6 +562,13 @@ The footage preparation script lives in footage-ingest. Keep the sibling tools t
 
 - Start at `instagram/instagram-story/SKILL.md`
 - [`instagram/instagram-story/README.md`](https://github.com/genfeedai/skills/blob/4c832bdc924bd62e2438df5ea8ce4eebd8418a4e/instagram/instagram-story/README.md)
+
+### GMHCO Instagram Growth
+
+[Open instructions](https://github.com/gmmh1/claude-paid-media-skills/blob/ee19e8e51d170fb36b1e0aa1de4c76860254e8bf/skills/instagram-organic-growth/SKILL.md) · [Source ZIP](https://codeload.github.com/gmmh1/claude-paid-media-skills/zip/ee19e8e51d170fb36b1e0aa1de4c76860254e8bf) · [Terms](https://github.com/gmmh1/claude-paid-media-skills/blob/ee19e8e51d170fb36b1e0aa1de4c76860254e8bf/LICENSE)
+
+- Start at `skills/instagram-organic-growth/SKILL.md`
+- [`skills/meta-ads-video-reels/SKILL.md`](https://github.com/gmmh1/claude-paid-media-skills/blob/ee19e8e51d170fb36b1e0aa1de4c76860254e8bf/skills/meta-ads-video-reels/SKILL.md)
 
 ### Growth Audit
 
@@ -1174,6 +1188,21 @@ The span format guide lives under cut. Use your own project files for the edit.
 
 - Start at `skills/omnisocials/SKILL.md`
 - [`skills/omnisocials/scripts/omnisocials.js`](https://github.com/OmniSocials/omnisocials-agent-skills/blob/8b98524da9cc794b87cb81ad88819a7d06c3aff9/skills/omnisocials/scripts/omnisocials.js)
+
+### Ootto Collab Pitch
+
+[Open instructions](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/collab-outreach/SKILL.md) · [Source ZIP](https://codeload.github.com/Ootto-AI/claude-content-skills/zip/691875ac3eafaf84ec0bdb0283728c85d2cb3413) · [Terms](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/LICENSE)
+
+- Start at `skills/collab-outreach/SKILL.md`
+- [`skills/dm-script-writer/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/dm-script-writer/SKILL.md)
+
+### Ootto Partnership Review
+
+[Open instructions](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/influencer-partnerships/SKILL.md) · [Source ZIP](https://codeload.github.com/Ootto-AI/claude-content-skills/zip/691875ac3eafaf84ec0bdb0283728c85d2cb3413) · [Terms](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/LICENSE)
+
+- Start at `skills/influencer-partnerships/SKILL.md`
+- [`skills/campaign-brief/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/campaign-brief/SKILL.md)
+- [`skills/utm-campaign-plan/SKILL.md`](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/utm-campaign-plan/SKILL.md)
 
 ### OpenCut Subtitles
 

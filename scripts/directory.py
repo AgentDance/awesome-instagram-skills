@@ -82,6 +82,7 @@ def render(rows,view):
                '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
                '## Original skills by ReelTrials',
                'These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. All work offline with Python 3.10+.',
+               '- [Collab Report](skills/instagram-collab-report/SKILL.md) · Reconcile creator and brand snapshots of shared posts. Count each post once and separate attributed follows from account growth.\n'
                '- [Trial Hook Review](skills/instagram-trial-hook-review/SKILL.md) · Compare skip rate and watch time for two matched openings at one checkpoint. See how display precision affects the decision.\n'
                '- [Story Split](skills/instagram-story-split/SKILL.md) · Cut a long video at pauses, keep subtitle cues together and listen across each join. Requires FFmpeg and ffprobe.\n'
                '- [Saved Library](skills/instagram-saved-library/SKILL.md) · Search old Instagram saves by creator, text, folder and saved month. Export a shortlist without uploading your archive.\n'
@@ -104,6 +105,7 @@ def render(rows,view):
                '- [Reel View Check](skills/instagram-reel-view-check/SKILL.md) · Check Instagram, Facebook and combined views without double-counting a cross-post. Start with the [CSV template](skills/instagram-reel-view-check/assets/views.csv).\n'
                '- [Cover Crop Check](skills/instagram-cover-crop-check/SKILL.md) · Preview a cover in several shapes and calculate how far to move a title to keep it visible. Requires Pillow 10.1+.',
                '## Choose a workflow',
+               f"- **Report a creator partnership.** Agree on metrics with {by_name['Ootto Partnership Review']}. Check the source reports with {by_name['Instagram Insights Verifier']}. Reconcile shared posts with [Collab Report](skills/instagram-collab-report/SKILL.md).",
                f"- **Compare two openings.** Plan a test with {by_name['Setor Reels']}. Check both files with [Reel Variant Check](skills/instagram-reel-variant-check/SKILL.md). Record each snapshot with [Trial Checkpoints](skills/instagram-trial-checkpoints/SKILL.md) and use [Trial Hook Review](skills/instagram-trial-hook-review/SKILL.md) to decide what to retest.",
                f"- **Choose an older Reel to retest.** Find your source clip with [Reel Archive](skills/instagram-reel-archive/SKILL.md). Compare verified performance snapshots with [Reel Retest](skills/instagram-reel-retest/SKILL.md). Revise the opening with {by_name['Kirocut Trial Reels']}, check the exports with [Reel Variant Check](skills/instagram-reel-variant-check/SKILL.md) and plan observations with [Trial Checkpoints](skills/instagram-trial-checkpoints/SKILL.md).",
                "- **Review a trial after sharing.** Keep the last trial count and first everyone count for the same Reel. Use [Trial Share Review](skills/instagram-trial-share-review/SKILL.md) to see how much growth can be placed after the switch.",
