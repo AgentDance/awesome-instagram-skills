@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "instagram-carousel-release-v1",
+    "owner": "blablainvest",
+    "name": "Instagram Carousel Generator",
+    "version": "1.0.0",
+    "summary": "Design a swipeable HTML carousel with portrait slides, colors and type chosen from a brand brief.",
+    "requirements": "Use a browser to preview and capture the slides. Font loading may contact Google Fonts.",
+    "license": "MIT-0",
+    "sha256": "7a782cb30a2bd9ee45842a4728b677372c8bc750888eb2fa381f135df15ed8eb",
+    "blob_sha": "7c0a175fd6957e087b88e082937142d827ae7ef9",
+    "reviewed_at": "2026-12-12",
+    "runtime_status": "not_tested",
+    "distribution": "link_only"
+  },
+  {
+    "slug": "canvora-instagram-carousel",
+    "owner": "canvora",
+    "name": "Canvora Instagram Carousel",
+    "version": "1.4.2",
+    "summary": "Choose a brand kit, turn a list into a deck and refine selected slides through Canvora.",
+    "requirements": "Requires the Canvora CLI, an API key and service credits. The file declares version 1.1.0.",
+    "license": "MIT-0",
+    "sha256": "5e948017d4446fd1f7672aae577923995eab7508370e841b665f938016a51d5a",
+    "blob_sha": "2f1e5f3693e3630136a3101e4d603a99fc3548e3",
+    "reviewed_at": "2026-12-12",
+    "runtime_status": "not_tested",
+    "distribution": "link_only"
+  },
+  {
+    "slug": "instagram-analytics",
+    "owner": "snoopyrain",
+    "name": "Instagram Analytics",
+    "version": "1.0.1",
+    "summary": "Read reach, interactions and Reel performance for a connected business account through Boring.",
+    "requirements": "The MCP URL contains a credential. Keep it private and review connector access. The file declares version 1.0.0.",
+    "license": "MIT-0",
+    "sha256": "58b43103483a502ac6e638989a4566084ee5859889d5d63f9467324bcc4fa4cf",
+    "blob_sha": "72937de0947deeed48ddea0b1038c7db8c0f9d89",
+    "reviewed_at": "2026-12-12",
+    "runtime_status": "not_tested",
+    "distribution": "link_only"
+  },
+  {
+    "slug": "publora-instagram",
+    "owner": "sergebulaev",
+    "name": "Publora Instagram",
+    "version": "2.0.1",
+    "summary": "Prepare an image, carousel or Reel for immediate publication or scheduling.",
+    "requirements": "Requires the Publora core instructions, an API key and Instagram OAuth. Use a Business account. This can publish live content.",
+    "license": "MIT-0",
+    "sha256": "2364d976d72315bc92646308b88358368eb4a028ba0477a2eea66ae475ae2341",
+    "blob_sha": "8453757288aa1077f62386640f2e2c09a427ac57",
+    "reviewed_at": "2026-12-12",
+    "runtime_status": "not_tested",
+    "distribution": "link_only"
+  },
+  {
+    "slug": "motion-reel",
+    "owner": "tunedtech",
+    "name": "Motion Reel",
+    "version": "1.0.1",
+    "summary": "Schedule vertical videos, read Reel results and manage keyword replies for a connected account.",
+    "requirements": "Paid service with MCP or REST access. Confirm the destination and audience before publishing or enabling real DMs.",
+    "license": "MIT-0",
+    "sha256": "e20b9b0f85987c1b12aea758b2879bf621fde9e5b24e3c81fda0621fa9c21577",
+    "blob_sha": "0f196209c84b5a46c886ba1b66b5db3077a6bfca",
+    "reviewed_at": "2026-12-12",
+    "runtime_status": "not_tested",
+    "distribution": "link_only"
+  }
+]

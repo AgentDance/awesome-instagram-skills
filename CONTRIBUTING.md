@@ -10,3 +10,11 @@ Open the **Suggest a skill** issue form. Link to the original instruction file a
 4. The weekly upstream review compares source blobs on the current default branches and looks for new source repositories. Its JSON queue is for editors. A changed file, a missing page or a transient access error requires review before an entry changes. Run `python3 scripts/recheck.py` for the same report. A source change stays pinned until reviewed.
 
 Suggest removals or corrections through Issues. Include the affected URL and what changed. A maintainer reviews both directories when a shared source changes. Use the private contact route in SECURITY.md for sensitive reports.
+
+## Releases outside GitHub
+
+Search public directories, publisher sites and community write-ups for leads. Trace each result to the original instruction file. Treat mirrors, marketplace cards and installation guides as additional ways to find an existing skill. Record a new entry only for a distinct workflow with a verifiable source.
+
+For ClawHub, review a specific release and its instructions. Record the publisher, permissions, manifest license, version and both file digests in `data/clawhub.json`. Flag conflicting version labels in the requirements. Run `python3 scripts/clawhub.py --live --write` to check each release against its manifest, compare its content with GitHub records and regenerate the guide. The weekly GitHub scan covers GitHub sources only. Run the live registry check separately when reviewing releases.
+
+Run `node check.mjs` to validate both published views offline.

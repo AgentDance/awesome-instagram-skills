@@ -74,10 +74,16 @@ def render(rows,view):
     if view=='wide':
         collections=[r for r in rows if r['kind']=='collection']
         parts=['# Awesome Instagram Skills',
-               f'**{len(skills)} third-party Agent Skills** for Instagram creators and the people who work with them. Find the original instructions for a specific job, from planning a Story to reading a retention graph.',
+               f'**{len(skills)} third-party Agent Skills on GitHub** for Instagram creators and the people who work with them. Find the original instructions for a specific job, from planning a Story to reading a retention graph.',
                f"**Try a task** · Rewrite a bio with {by_name['IG Profile']} · Storyboard a swipe post with {by_name['Carousel Writer']} · Review client results with {by_name['Client Report']}.",
                '[Try nine offline examples](examples/README.md) · Rank comments, plan a Story poll, check a caption or turn a [subtitle file](examples/README.md#choose-where-to-cut-a-reel) into an edit decision.',
                '[Find files in the downloads](examples/downloads.md) · Browse pinned source archives, companion scripts, shared references and upstream terms.',
+               '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
+               '## Choose a workflow',
+               f"- **Test a new opening.** Draft two lines with {by_name['Instagram Reels Hooks']}. Cut alternate versions in {by_name['Edits Variants']} or use {by_name['Trial Reels en español']} for title overlays. Publish trials manually, then compare the same metric at the same elapsed age with {by_name['Reel Scorecard']}.",
+               f"- **Check a carousel before posting.** Draft slide copy with {by_name['Genfeed Instagram Carousel']}. Use {by_name['IG Card Generator']} for a Traditional Chinese deck, then check the exported files with {by_name['Social Media Image Sizes']}.",
+               f"- **Review an account.** Start with screenshots in {by_name['Growth Audit']} or use the connected {by_name['SocialGrow Weekly Report']}. Check timing against your own exports with {by_name['Best Time']}.",
+               '## Browse by task',
                nav(['Collections']+CATEGORIES),f'For testing edits with non-followers, browse [Awesome Trial Reels Skills]({TRIAL}).',
                '## Collections',f'{len(collections)} starting points for exploring a whole suite. The individual count above excludes collections.',
                '\n'.join(f"- **{source(r)}** — {r['summary']} {r['author']}." for r in collections)]
@@ -112,6 +118,20 @@ def render(rows,view):
         f'Maintained by [ReelTrials](https://reeltrials.com/), which develops Trial Reels automation.'])
     return '\n\n'.join(parts)+'\n'
 
+def check_downloads(rows, text):
+    sections = text.split('\n### ')[1:]
+    by_name = {section.splitlines()[0]: section for section in sections}
+    skills = [r for r in rows if r['kind'] == 'agent-skill']
+    if len(sections) != len(skills) or len(by_name) != len(sections):
+        raise ValueError('Download index count or headings differ from catalog')
+    for row in skills:
+        section = by_name.get(row['name'], '')
+        archive = f"https://codeload.github.com/{row['repo']}/zip/{row['evidence']['pinned_ref']}"
+        for link in [row['source_url'], archive, row.get('license_url')]:
+            if link and f'({link})' not in section:
+                raise ValueError('Missing pinned download reference for ' + row['name'])
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--write',action='store_true')
@@ -119,6 +139,8 @@ def main():
     root=Path(__file__).resolve().parents[1]
     data=json.loads((root/'data/directory.json').read_text())
     result=render(data['records'],data['view'])
+    if data['view'] == 'wide':
+        check_downloads(data['records'], (root/'examples/downloads.md').read_text())
     file=root/'README.md'
     if args.write:file.write_text(result)
     elif file.read_text()!=result:raise SystemExit('README differs from the reviewed catalog')
