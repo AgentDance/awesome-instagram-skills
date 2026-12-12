@@ -81,6 +81,7 @@ def render(rows,view):
                '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
                '## Original skills by ReelTrials',
                'These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. All work offline with Python 3.10+.',
+               '- [Reel Subtitle Check](skills/instagram-reel-subtitle-check/SKILL.md) · Measure SRT cues with your local font, preview line breaks and flag overlapping timestamps before export. Requires Pillow 10.1+.\n'
                '- [Mixed Carousel](skills/instagram-mixed-carousel/SKILL.md) · Fit landscape photos, vertical images and video clips to one canvas with borders, ordered exports and a proof sheet. Requires Pillow 10.1+ and FFmpeg for clips.\n'
                '- [Reel Period Views](skills/instagram-reel-period-views/SKILL.md) · Compare two lifetime exports and split observed gains between new and older Reels in an offline HTML report.\n'
                '- [Trial Checkpoints](skills/instagram-trial-checkpoints/SKILL.md) · Create a local review calendar for staggered trials and flag mismatched snapshots in a CSV log.\n'

@@ -11,6 +11,14 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - Start at `skills/analytics-and-reporting/SKILL.md`
 - [`skills/analytics-and-reporting/references/metrics-by-goal-and-report.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/analytics-and-reporting/references/metrics-by-goal-and-report.md)
 
+### Auto Captions
+
+[Open instructions](https://github.com/social-media-skills/auto-captions-skill/blob/ee1c465277e74797f5268d5a0f678665c32756fe/skills/auto-captions-skill/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/auto-captions-skill/zip/ee1c465277e74797f5268d5a0f678665c32756fe) · [Terms](https://github.com/social-media-skills/auto-captions-skill/blob/ee1c465277e74797f5268d5a0f678665c32756fe/LICENSE)
+
+- Start at `skills/auto-captions-skill/SKILL.md`
+- [`skills/auto-captions-skill/scripts/check_setup.py`](https://github.com/social-media-skills/auto-captions-skill/blob/ee1c465277e74797f5268d5a0f678665c32756fe/skills/auto-captions-skill/scripts/check_setup.py)
+- [`skills/auto-captions-skill/references/proofreading.md`](https://github.com/social-media-skills/auto-captions-skill/blob/ee1c465277e74797f5268d5a0f678665c32756fe/skills/auto-captions-skill/references/proofreading.md)
+
 ### AZIRAL Instagram Insights
 
 [Open instructions](https://github.com/azirali/instagram-agent-skill/blob/af39f55953d84db1783bada39bed38b87c0c0e18/skills/aziral-instagram-insights/SKILL.md) · [Source ZIP](https://codeload.github.com/azirali/instagram-agent-skill/zip/af39f55953d84db1783bada39bed38b87c0c0e18) · [Terms](https://github.com/azirali/instagram-agent-skill/blob/af39f55953d84db1783bada39bed38b87c0c0e18/LICENSE)
@@ -33,6 +41,14 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - Start at `skills/brand-pitch/SKILL.md`
 - [`skills/instagram-playbook/connectors.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/connectors.md)
 - [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+### Caption Styles
+
+[Open instructions](https://github.com/vargHQ/skills/blob/ea339bfc5daa15682ebc730130180c5384517992/caption-styles/SKILL.md) · [Source ZIP](https://codeload.github.com/vargHQ/skills/zip/ea339bfc5daa15682ebc730130180c5384517992) · [Terms](https://github.com/vargHQ/skills/blob/ea339bfc5daa15682ebc730130180c5384517992/LICENSE)
+
+- Start at `caption-styles/SKILL.md`
+- [`caption-styles/README.md`](https://github.com/vargHQ/skills/blob/ea339bfc5daa15682ebc730130180c5384517992/caption-styles/README.md)
+- [`caption-styles/assets/presets/active-word-color-captions.json`](https://github.com/vargHQ/skills/blob/ea339bfc5daa15682ebc730130180c5384517992/caption-styles/assets/presets/active-word-color-captions.json)
 
 ### Caption Writer
 
@@ -561,6 +577,13 @@ Review permissions and metric definitions before making any live requests.
 - Start at `skills/instagram-story-poster/SKILL.md`
 - [`README.md`](https://github.com/Zeptap/iphone-use/blob/20c1d1d418066cc9919bb64ab114d22195f2e49a/README.md)
 
+### Instagram Trend Scout
+
+[Open instructions](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/instagram-trend-scout/SKILL.md) · [Source ZIP](https://codeload.github.com/SkillMedev/skills/zip/97a13607d669157a4a16d5ba79b77f208319f7b9) · [Terms](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/LICENSE)
+
+- Start at `skills/instagram-trend-scout/SKILL.md`
+- [`README.md`](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/README.md)
+
 ### Korea Archive Carousel
 
 [Open instructions](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/SKILL.md) · [Source ZIP](https://codeload.github.com/changgi/insta-carousel-skill/zip/f08476ee119520908656a06bdc5555435338324b) · [Terms](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/LICENSE)
@@ -645,6 +668,14 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `skills/omnisocials/SKILL.md`
 - [`skills/omnisocials/scripts/omnisocials.js`](https://github.com/OmniSocials/omnisocials-agent-skills/blob/8b98524da9cc794b87cb81ad88819a7d06c3aff9/skills/omnisocials/scripts/omnisocials.js)
 
+### OpenCut Subtitles
+
+[Open instructions](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/skills/subtitles/SKILL.md) · [Source ZIP](https://codeload.github.com/emu479p01/opencut-skill/zip/00de791ceb560eefe472b7ef6e2d558c61dcfaaa) · [Terms](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/LICENSE)
+
+- Start at `skills/subtitles/SKILL.md`
+- [`skills/subtitles/references/formats.md`](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/skills/subtitles/references/formats.md)
+- [`skills/subtitles/references/troubleshooting.md`](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/skills/subtitles/references/troubleshooting.md)
+
 ### OpenGrowth Trial Reels
 
 [Open instructions](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/opengrowth/skills/trial-reels/SKILL.md) · [Source ZIP](https://codeload.github.com/monid-ai/skills/zip/ee3bec4b759c063143aa7489343d62b2457fb9fb) · [Terms](https://github.com/monid-ai/skills/blob/ee3bec4b759c063143aa7489343d62b2457fb9fb/LICENSE)
@@ -687,6 +718,14 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `skills/performance-auditor/SKILL.md`
 - [`skills/performance-auditor/examples/cases.json`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/performance-auditor/examples/cases.json)
 - [`skills/performance-auditor/scripts/audit.py`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/performance-auditor/scripts/audit.py)
+
+### Platform Safe Zones
+
+[Open instructions](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/skills/platform-safe-zones/SKILL.md) · [Source ZIP](https://codeload.github.com/emu479p01/opencut-skill/zip/00de791ceb560eefe472b7ef6e2d558c61dcfaaa) · [Terms](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/LICENSE)
+
+- Start at `skills/platform-safe-zones/SKILL.md`
+- [`skills/platform-safe-zones/references/export-specs.md`](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/skills/platform-safe-zones/references/export-specs.md)
+- [`skills/platform-safe-zones/references/platforms.json`](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/skills/platform-safe-zones/references/platforms.json)
 
 ### PostOnce Bio Generator
 
@@ -777,6 +816,13 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `skills/reel-export/SKILL.md`
 - [`README.md`](https://github.com/charlie947/motion-graphics-skills/blob/229022ebca76972e119e36ada23a1648d51665ab/README.md)
 
+### Reel Localizer
+
+[Open instructions](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reel-localizer/SKILL.md) · [Source ZIP](https://codeload.github.com/qiyascc/ai-skills/zip/828c3760da3185e5d21b177af1df1dc9bf7b8a03) · [Terms](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/LICENSE)
+
+- Start at `skills/reel-localizer/SKILL.md`
+- [`skills/reel-localizer/scripts/localize.py`](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reel-localizer/scripts/localize.py)
+
 ### Reel Loop
 
 [Open instructions](https://github.com/bagelunit/bagelunit-reel-kit/blob/42cbf840aca03fed71c038872c14985b3ac710bb/template/.claude/skills/reel-loop/SKILL.md) · [Source ZIP](https://codeload.github.com/bagelunit/bagelunit-reel-kit/zip/42cbf840aca03fed71c038872c14985b3ac710bb) · [Terms](https://github.com/bagelunit/bagelunit-reel-kit/blob/42cbf840aca03fed71c038872c14985b3ac710bb/LICENSE)
@@ -803,6 +849,14 @@ Copy the example configuration into your own project and keep account credential
 - Start at `SKILL.md`
 - [`scripts/cut_segments.sh`](https://github.com/prashant2805/claude-skill-instagram-edits-desktop-reels/blob/e2a9ec67aaa800af095c8f202af8b869727fd944/scripts/cut_segments.sh)
 
+### Reels Edit Director
+
+[Open instructions](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reels-edit-director/SKILL.md) · [Source ZIP](https://codeload.github.com/qiyascc/ai-skills/zip/828c3760da3185e5d21b177af1df1dc9bf7b8a03) · [Terms](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/LICENSE)
+
+- Start at `skills/reels-edit-director/SKILL.md`
+- [`skills/reels-edit-director/scripts/safe_zones.py`](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reels-edit-director/scripts/safe_zones.py)
+- [`skills/reels-edit-director/scripts/beat_sheet.py`](https://github.com/qiyascc/ai-skills/blob/828c3760da3185e5d21b177af1df1dc9bf7b8a03/skills/reels-edit-director/scripts/beat_sheet.py)
+
 ### Reels Script
 
 [Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/reels-script/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
@@ -817,6 +871,13 @@ Copy the example configuration into your own project and keep account credential
 - Start at `skills/reels-editor/SKILL.md`
 - [`skills/reels-editor/references/audio-music-sfx.md`](https://github.com/andrebrito16/skill-reels-editor/blob/de35ba532f9d79a1b70344d127633b66f03e4302/skills/reels-editor/references/audio-music-sfx.md)
 - [`skills/reels-editor/references/captions-safe-area.md`](https://github.com/andrebrito16/skill-reels-editor/blob/de35ba532f9d79a1b70344d127633b66f03e4302/skills/reels-editor/references/captions-safe-area.md)
+
+### Scenario Caption Studio
+
+[Open instructions](https://github.com/scenario-labs/skills/blob/a0dcdb3e8fddec61804d28351c930729b98ea398/skills/scenario-caption-studio/SKILL.md) · [Source ZIP](https://codeload.github.com/scenario-labs/skills/zip/a0dcdb3e8fddec61804d28351c930729b98ea398) · [Terms](https://github.com/scenario-labs/skills/blob/a0dcdb3e8fddec61804d28351c930729b98ea398/LICENSE)
+
+- Start at `skills/scenario-caption-studio/SKILL.md`
+- [`README.md`](https://github.com/scenario-labs/skills/blob/a0dcdb3e8fddec61804d28351c930729b98ea398/README.md)
 
 ### Series Planner
 
@@ -918,12 +979,26 @@ Copy the example configuration into your own project and keep account credential
 - Start at `skills/story-writer/SKILL.md`
 - [`skills/story-writer/references/sequence-and-sticker-recipes.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/story-writer/references/sequence-and-sticker-recipes.md)
 
+### Subtitle Skill
+
+[Open instructions](https://github.com/kajisho5/subtitle-skill/blob/61f575dd04ddce182a27661b93660ddd83751b7d/SKILL.md) · [Source ZIP](https://codeload.github.com/kajisho5/subtitle-skill/zip/61f575dd04ddce182a27661b93660ddd83751b7d) · [Terms](https://github.com/kajisho5/subtitle-skill/blob/61f575dd04ddce182a27661b93660ddd83751b7d/LICENSE)
+
+- Start at `SKILL.md`
+- [`README.md`](https://github.com/kajisho5/subtitle-skill/blob/61f575dd04ddce182a27661b93660ddd83751b7d/README.md)
+
 ### Supermetrics Instagram Analytics
 
 [Open instructions](https://github.com/supermetrics-public/claude-marketing-plugin/blob/9a2cf968cbddbbb663584d09f9e16ac875eba71c/plugins/supermetrics-marketing/skills/instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/supermetrics-public/claude-marketing-plugin/zip/9a2cf968cbddbbb663584d09f9e16ac875eba71c) · [Terms](https://github.com/supermetrics-public/claude-marketing-plugin/blob/9a2cf968cbddbbb663584d09f9e16ac875eba71c/LICENSE)
 
 - Start at `plugins/supermetrics-marketing/skills/instagram/SKILL.md`
 - [`README.md`](https://github.com/supermetrics-public/claude-marketing-plugin/blob/9a2cf968cbddbbb663584d09f9e16ac875eba71c/README.md)
+
+### Talking Head Reel Edit
+
+[Open instructions](https://github.com/tripathiadityap/claude-skills/blob/969be6b9bdbe89c57a159f117234e621b114f665/plugins/creator-video/skills/talking-head-reel-edit/SKILL.md) · [Source ZIP](https://codeload.github.com/tripathiadityap/claude-skills/zip/969be6b9bdbe89c57a159f117234e621b114f665) · [Terms](https://github.com/tripathiadityap/claude-skills/blob/969be6b9bdbe89c57a159f117234e621b114f665/LICENSE)
+
+- Start at `plugins/creator-video/skills/talking-head-reel-edit/SKILL.md`
+- [`README.md`](https://github.com/tripathiadityap/claude-skills/blob/969be6b9bdbe89c57a159f117234e621b114f665/README.md)
 
 ### Talking Head Reel Editor
 
