@@ -993,6 +993,17 @@ The swipe script lives here. The scoring script and formulas live in ig-reel.
 - [`skills/insta-audit/references/report.md`](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/insta-audit/references/report.md)
 - [`skills/insta-audit/references/workflow.md`](https://github.com/Melvynx/video-agent-skills/blob/ac7a3025ac407be3c00ce777e5e08bf7eca1f136/skills/insta-audit/references/workflow.md)
 
+### Insta Pack Posting Times
+
+[Open instructions](https://github.com/aiwalakapil/awk-insta/blob/fce86a4d2d1b062df2d987c7083c63e23ba3bcd7/skills/awk-ig-besttime/SKILL.md) · [Source ZIP](https://codeload.github.com/aiwalakapil/awk-insta/zip/fce86a4d2d1b062df2d987c7083c63e23ba3bcd7) · [Terms](https://github.com/aiwalakapil/awk-insta/blob/fce86a4d2d1b062df2d987c7083c63e23ba3bcd7/LICENSE)
+
+- Start at `skills/awk-ig-besttime/SKILL.md`
+- [`skills/awk-ig-besttime/scripts/besttime.py`](https://github.com/aiwalakapil/awk-insta/blob/fce86a4d2d1b062df2d987c7083c63e23ba3bcd7/skills/awk-ig-besttime/scripts/besttime.py)
+- [`lib/awkg.py`](https://github.com/aiwalakapil/awk-insta/blob/fce86a4d2d1b062df2d987c7083c63e23ba3bcd7/lib/awkg.py)
+- [`lib/igdata.py`](https://github.com/aiwalakapil/awk-insta/blob/fce86a4d2d1b062df2d987c7083c63e23ba3bcd7/lib/igdata.py)
+- [`lib/igreport.py`](https://github.com/aiwalakapil/awk-insta/blob/fce86a4d2d1b062df2d987c7083c63e23ba3bcd7/lib/igreport.py)
+- [`skills/awk-ig-audit/SCREENSHOTS.md`](https://github.com/aiwalakapil/awk-insta/blob/fce86a4d2d1b062df2d987c7083c63e23ba3bcd7/skills/awk-ig-audit/SCREENSHOTS.md)
+
 ### Insta Search Research
 
 [Open instructions](https://github.com/R-Dilipkumar/insta-search/blob/9c9d43d16be3b953a816022272da9a1c1c29b523/skills/instagram-research/SKILL.md) · [Source ZIP](https://codeload.github.com/R-Dilipkumar/insta-search/zip/9c9d43d16be3b953a816022272da9a1c1c29b523) · [Terms](https://github.com/R-Dilipkumar/insta-search/blob/9c9d43d16be3b953a816022272da9a1c1c29b523/LICENSE)
@@ -1907,6 +1918,12 @@ Copy the example configuration into your own project and keep account credential
 
 - Start at `skills/story-writer/SKILL.md`
 - [`skills/story-writer/references/sequence-and-sticker-recipes.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/story-writer/references/sequence-and-sticker-recipes.md)
+
+### Subclip Social Insights
+
+[Open instructions](https://github.com/subclip-app/subclip-skills/blob/e7d0187ad3af494612ecf8a08cb78bcaf83e8acd/skills/subclip-social-media/SKILL.md) · [Source ZIP](https://codeload.github.com/subclip-app/subclip-skills/zip/e7d0187ad3af494612ecf8a08cb78bcaf83e8acd) · [Terms](https://github.com/subclip-app/subclip-skills/blob/e7d0187ad3af494612ecf8a08cb78bcaf83e8acd/LICENSE)
+
+- Start at `skills/subclip-social-media/SKILL.md`
 
 ### Subtitle Skill
 

@@ -83,6 +83,7 @@ def render(rows,view):
                '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
                '## Original skills by ReelTrials',
                'These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. All work offline with Python 3.10+.',
+               '- [Insights Clock](skills/instagram-insights-clock/SKILL.md) · Translate follower activity times across time zones, compare uncertain chart labels and export verified test slots to a calendar.\n'
                '- [Reel Series Index](skills/instagram-reel-series-index/SKILL.md) · Turn approved Reel links into a mobile episode guide with a shareable address for each part.\n'
                '- [Reel Baseline](skills/instagram-reel-baseline/SKILL.md) · Compare typical views before and after a breakout Reel. Exclude its variants, inspect representative originals and test how much one omission per side matters.\n'
                '- [Comment DM Audit](skills/instagram-comment-dm-audit/SKILL.md) · Check Manychat Runs and Sends or match keyword comments to the actual resources sent for each Reel. Works offline.\n'
@@ -109,6 +110,7 @@ def render(rows,view):
                '- [Reel View Check](skills/instagram-reel-view-check/SKILL.md) · Check Instagram, Facebook and combined views without double-counting a cross-post. Start with the [CSV template](skills/instagram-reel-view-check/assets/views.csv).\n'
                '- [Cover Crop Check](skills/instagram-cover-crop-check/SKILL.md) · Preview a cover in several shapes and calculate how far to move a title to keep it visible. Requires Pillow 10.1+.',
                '## Choose a workflow',
+               f"- **Test two posting times.** Select candidate slots with {by_name['Insta Pack Posting Times']}. Convert the chart dates with [Insights Clock](skills/instagram-insights-clock/SKILL.md). Use {by_name['Subclip Social Insights']} to confirm when posts went live and record results at the same age.",
                f"- **Help viewers find the next episode.** Plan with {by_name['Ootto Series Planner']}. Collect published links in [Reel Series Index](skills/instagram-reel-series-index/SKILL.md) and choose a profile link with {by_name['WoopSocial Bio Traffic']}.",
                f"- **Review the posts after a breakout.** Check the before and after medians with [Reel Baseline](skills/instagram-reel-baseline/SKILL.md). Inspect typical examples with {by_name['Ootto Reel Analyzer']}. Plan the next test using [Trial Checkpoints](skills/instagram-trial-checkpoints/SKILL.md).",
                f"- **Check a resource link on a Reel.** Plan the keyword with {by_name['CommentKeyword CTA']}. For Manychat, check a newly published trial with {by_name['Manychat Trial Trigger']}. Compare the promised links and message records with [Comment DM Audit](skills/instagram-comment-dm-audit/SKILL.md).",
