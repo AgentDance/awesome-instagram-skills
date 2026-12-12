@@ -97,6 +97,13 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - [`skills/carousel-proof-stack/render.mjs`](https://github.com/taelo82/carousel-skills/blob/39398d7f053d1df42a01b97c81c2dcfbcd4a5f46/skills/carousel-proof-stack/render.mjs)
 - [`skills/carousel-proof-stack/template.html`](https://github.com/taelo82/carousel-skills/blob/39398d7f053d1df42a01b97c81c2dcfbcd4a5f46/skills/carousel-proof-stack/template.html)
 
+### Carousel Scripter
+
+[Open instructions](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/carousel-scripter/SKILL.md) · [Source ZIP](https://codeload.github.com/SkillMedev/skills/zip/97a13607d669157a4a16d5ba79b77f208319f7b9) · [Terms](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/LICENSE)
+
+- Start at `skills/carousel-scripter/SKILL.md`
+- [`README.md`](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/README.md)
+
 ### Carousel Writer
 
 [Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/carousel-writer/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
@@ -104,6 +111,13 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - Start at `skills/carousel-writer/SKILL.md`
 - [`skills/carousel-writer/references/architecture.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/carousel-writer/references/architecture.md)
 - [`skills/carousel-writer/references/slide-craft.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/carousel-writer/references/slide-craft.md)
+
+### CarouselCraft
+
+[Open instructions](https://github.com/AI-Talentlabs/creator-skills/blob/34ab7c56d7ee4d2d35053309c24c414271848ef3/content-creation/carouselcraft/SKILL.md) · [Source ZIP](https://codeload.github.com/AI-Talentlabs/creator-skills/zip/34ab7c56d7ee4d2d35053309c24c414271848ef3) · [Terms](https://github.com/AI-Talentlabs/creator-skills/blob/34ab7c56d7ee4d2d35053309c24c414271848ef3/LICENSE)
+
+- Start at `content-creation/carouselcraft/SKILL.md`
+- [`content-creation/carouselcraft/references/format-prompts.md`](https://github.com/AI-Talentlabs/creator-skills/blob/34ab7c56d7ee4d2d35053309c24c414271848ef3/content-creation/carouselcraft/references/format-prompts.md)
 
 ### Carrossel
 
@@ -472,6 +486,13 @@ Inspect the connector configuration and permissions before enabling it. A ZIP do
 
 The swipe script lives here. The scoring script and formulas live in ig-reel.
 
+### Image Descriptions
+
+[Open instructions](https://github.com/AI-Talentlabs/creator-skills/blob/34ab7c56d7ee4d2d35053309c24c414271848ef3/content-creation/image-descriptions/SKILL.md) · [Source ZIP](https://codeload.github.com/AI-Talentlabs/creator-skills/zip/34ab7c56d7ee4d2d35053309c24c414271848ef3) · [Terms](https://github.com/AI-Talentlabs/creator-skills/blob/34ab7c56d7ee4d2d35053309c24c414271848ef3/LICENSE)
+
+- Start at `content-creation/image-descriptions/SKILL.md`
+- [`content-creation/image-descriptions/scripts/check_alt.py`](https://github.com/AI-Talentlabs/creator-skills/blob/34ab7c56d7ee4d2d35053309c24c414271848ef3/content-creation/image-descriptions/scripts/check_alt.py)
+
 ### Influencer Brief
 
 [Open instructions](https://github.com/mohitagw15856/pm-claude-skills/blob/e987bc0672583be113493cb28759c2f5426898a4/skills/influencer-brief/SKILL.md) · [Source ZIP](https://codeload.github.com/mohitagw15856/pm-claude-skills/zip/e987bc0672583be113493cb28759c2f5426898a4) · [Terms](https://github.com/mohitagw15856/pm-claude-skills/blob/e987bc0672583be113493cb28759c2f5426898a4/LICENSE)
@@ -516,6 +537,13 @@ The swipe script lives here. The scoring script and formulas live in ig-reel.
 - Start at `plugins/inro-agency-skills/skills/monthly-client-report/SKILL.md`
 - [`plugins/inro-agency-skills/skills/monthly-client-report/references/metrics.md`](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/references/metrics.md)
 - [`plugins/inro-agency-skills/skills/monthly-client-report/references/writing-rules.md`](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/references/writing-rules.md)
+
+### Instagram Caption to Publish
+
+[Open instructions](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/skills/instagram-caption-to-publish/SKILL.md) · [Source ZIP](https://codeload.github.com/IvanBBaev/instagram-mcp/zip/7770ab36d09dfac470ce7946768e7bcbeeb35f56) · [Terms](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/LICENSE)
+
+- Start at `skills/instagram-caption-to-publish/SKILL.md`
+- [`README.md`](https://github.com/IvanBBaev/instagram-mcp/blob/7770ab36d09dfac470ce7946768e7bcbeeb35f56/README.md)
 
 ### Instagram Carousel Skill
 
@@ -568,6 +596,21 @@ Review permissions and metric definitions before making any live requests.
 
 - Start at `skills/marketing/instagram-organic/SKILL.md`
 
+### Instagram Post Builder
+
+[Open instructions](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/instagram-post-builder/SKILL.md) · [Source ZIP](https://codeload.github.com/SkillMedev/skills/zip/97a13607d669157a4a16d5ba79b77f208319f7b9) · [Terms](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/LICENSE)
+
+- Start at `skills/instagram-post-builder/SKILL.md`
+- [`README.md`](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/README.md)
+
+### Instagram Publishing Playbook
+
+[Open instructions](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/skills/social-instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/Muvon/octomind-tap/zip/4c383854b4ec2fdf7694e91adb0c6350ae95b53b) · [Terms](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/LICENSE)
+
+- Start at `skills/social-instagram/SKILL.md`
+- [`skills/social-instagram/reference/launch.md`](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/skills/social-instagram/reference/launch.md)
+- [`skills/social-instagram/reference/mechanics.md`](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/skills/social-instagram/reference/mechanics.md)
+
 ### Instagram Reel Editor
 
 [Open instructions](https://github.com/eigent-ai/agent-skills/blob/d7d8b468c2eb74fbde1be7a946a3d8f24dd1a558/skills/image-and-video-generation/instagram-reel-editor/SKILL.md) · [Source ZIP](https://codeload.github.com/eigent-ai/agent-skills/zip/d7d8b468c2eb74fbde1be7a946a3d8f24dd1a558) · [Terms](https://github.com/eigent-ai/agent-skills/blob/d7d8b468c2eb74fbde1be7a946a3d8f24dd1a558/LICENSE)
@@ -590,6 +633,13 @@ Review permissions and metric definitions before making any live requests.
 
 - Start at `skills/instagram-reels-publishing/SKILL.md`
 - [`skills/instagram-reels-publishing/references/specs-cover-and-publish.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-reels-publishing/references/specs-cover-and-publish.md)
+
+### Instagram Repurpose
+
+[Open instructions](https://github.com/JYeswak/grok_bot_playground/blob/a4911b11529a9eb1f654db94347965addd96e9fa/plugin/skills/instagram-repurpose/SKILL.md) · [Source ZIP](https://codeload.github.com/JYeswak/grok_bot_playground/zip/a4911b11529a9eb1f654db94347965addd96e9fa) · [Terms](https://github.com/JYeswak/grok_bot_playground/blob/a4911b11529a9eb1f654db94347965addd96e9fa/LICENSE)
+
+- Start at `plugin/skills/instagram-repurpose/SKILL.md`
+- [`README.md`](https://github.com/JYeswak/grok_bot_playground/blob/a4911b11529a9eb1f654db94347965addd96e9fa/README.md)
 
 ### Instagram SEO
 
@@ -619,6 +669,13 @@ Review permissions and metric definitions before making any live requests.
 
 - Start at `skills/instagram-trend-scout/SKILL.md`
 - [`README.md`](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/README.md)
+
+### Instagram Trip Dumps
+
+[Open instructions](https://github.com/summitsingh/ai-instagram-organizer/blob/4ad316fa9a040c50d42ac8633cc35f15ed405647/skills/instagram-trip-dumps/SKILL.md) · [Source ZIP](https://codeload.github.com/summitsingh/ai-instagram-organizer/zip/4ad316fa9a040c50d42ac8633cc35f15ed405647) · [Terms](https://github.com/summitsingh/ai-instagram-organizer/blob/4ad316fa9a040c50d42ac8633cc35f15ed405647/LICENSE)
+
+- Start at `skills/instagram-trip-dumps/SKILL.md`
+- [`README.md`](https://github.com/summitsingh/ai-instagram-organizer/blob/4ad316fa9a040c50d42ac8633cc35f15ed405647/README.md)
 
 ### Korea Archive Carousel
 
@@ -969,6 +1026,13 @@ Copy the example configuration into your own project and keep account credential
 - Start at `skills/social-carousel-generator/SKILL.md`
 - [`skills/social-carousel-generator/references/design-system-schema.md`](https://github.com/idrsdev/instagram-carousel-generator/blob/44e6ee5979864a21fd9e47425fcd6fa8242bfe99/skills/social-carousel-generator/references/design-system-schema.md)
 - [`skills/social-carousel-generator/references/design-system.sample.json`](https://github.com/idrsdev/instagram-carousel-generator/blob/44e6ee5979864a21fd9e47425fcd6fa8242bfe99/skills/social-carousel-generator/references/design-system.sample.json)
+
+### Social Media Alt Text
+
+[Open instructions](https://github.com/pedropaulovc/agent-plugins/blob/36b152bfa61afaf1bd5f5d072766a39252647dcb/plugins/alt-text/skills/alt-text/SKILL.md) · [Source ZIP](https://codeload.github.com/pedropaulovc/agent-plugins/zip/36b152bfa61afaf1bd5f5d072766a39252647dcb) · [Terms](https://github.com/pedropaulovc/agent-plugins/blob/36b152bfa61afaf1bd5f5d072766a39252647dcb/LICENSE)
+
+- Start at `plugins/alt-text/skills/alt-text/SKILL.md`
+- [`README.md`](https://github.com/pedropaulovc/agent-plugins/blob/36b152bfa61afaf1bd5f5d072766a39252647dcb/README.md)
 
 ### Social Media Image Sizes
 
