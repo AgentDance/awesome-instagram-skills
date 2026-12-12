@@ -11,6 +11,13 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - Start at `skills/analytics-and-reporting/SKILL.md`
 - [`skills/analytics-and-reporting/references/metrics-by-goal-and-report.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/analytics-and-reporting/references/metrics-by-goal-and-report.md)
 
+### ApsteQ Content Calendar
+
+[Open instructions](https://github.com/Arsh-Singh1/content-marketing-skills/blob/dc732b4c61d8cfee82ea32431cfb34bdc54653b5/skills/social-media-scheduler/SKILL.md) · [Source ZIP](https://codeload.github.com/Arsh-Singh1/content-marketing-skills/zip/dc732b4c61d8cfee82ea32431cfb34bdc54653b5) · [Terms](https://github.com/Arsh-Singh1/content-marketing-skills/blob/dc732b4c61d8cfee82ea32431cfb34bdc54653b5/LICENSE)
+
+- Start at `skills/social-media-scheduler/SKILL.md`
+- [`README.md`](https://github.com/Arsh-Singh1/content-marketing-skills/blob/dc732b4c61d8cfee82ea32431cfb34bdc54653b5/README.md)
+
 ### ApsteQ Social Media Analytics
 
 [Open instructions](https://github.com/Arsh-Singh1/content-marketing-skills/blob/dc732b4c61d8cfee82ea32431cfb34bdc54653b5/skills/social-media-analytics/SKILL.md) · [Source ZIP](https://codeload.github.com/Arsh-Singh1/content-marketing-skills/zip/dc732b4c61d8cfee82ea32431cfb34bdc54653b5) · [Terms](https://github.com/Arsh-Singh1/content-marketing-skills/blob/dc732b4c61d8cfee82ea32431cfb34bdc54653b5/LICENSE)
@@ -32,6 +39,13 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - Start at `skills/auto-captions-skill/SKILL.md`
 - [`skills/auto-captions-skill/scripts/check_setup.py`](https://github.com/social-media-skills/auto-captions-skill/blob/ee1c465277e74797f5268d5a0f678665c32756fe/skills/auto-captions-skill/scripts/check_setup.py)
 - [`skills/auto-captions-skill/references/proofreading.md`](https://github.com/social-media-skills/auto-captions-skill/blob/ee1c465277e74797f5268d5a0f678665c32756fe/skills/auto-captions-skill/references/proofreading.md)
+
+### Auto Poster Repurpose Content
+
+[Open instructions](https://github.com/autoposterai/agent-skills/blob/516ca92369eb8d04cfbdbdcb6ab4bed9ab404de5/skills/repurpose-content/SKILL.md) · [Source ZIP](https://codeload.github.com/autoposterai/agent-skills/zip/516ca92369eb8d04cfbdbdcb6ab4bed9ab404de5) · [Terms](https://github.com/autoposterai/agent-skills/blob/516ca92369eb8d04cfbdbdcb6ab4bed9ab404de5/LICENSE)
+
+- Start at `skills/repurpose-content/SKILL.md`
+- [`README.md`](https://github.com/autoposterai/agent-skills/blob/516ca92369eb8d04cfbdbdcb6ab4bed9ab404de5/README.md)
 
 ### AZIRAL Instagram Insights
 
@@ -212,6 +226,29 @@ Use the shared safety and connector guides even when working from a paste.
 - [`skills/content-repurposer/references/format-mapping.md`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/content-repurposer/references/format-mapping.md)
 - [`skills/content-repurposer/scripts/segment.py`](https://github.com/rajbchoudhary79/instagram-agent-skills/blob/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/content-repurposer/scripts/segment.py)
 
+### ContentKuba Caption Writer
+
+[Open instructions](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/skills/instagram-caption-writer/SKILL.md) · [Source ZIP](https://codeload.github.com/contentkuba/contentskills/zip/953b9ee3563441e00e1f535018d72904c548ca98) · [Terms](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/LICENSE)
+
+- Start at `skills/instagram-caption-writer/SKILL.md`
+- [`references/shared/voice.json`](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/references/shared/voice.json)
+- [`references/shared/hook-database.json`](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/references/shared/hook-database.json)
+
+### ContentKuba Content Audit
+
+[Open instructions](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/skills/content-audit/SKILL.md) · [Source ZIP](https://codeload.github.com/contentkuba/contentskills/zip/953b9ee3563441e00e1f535018d72904c548ca98) · [Terms](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/LICENSE)
+
+- Start at `skills/content-audit/SKILL.md`
+- [`README.md`](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/README.md)
+
+### ContentKuba Reel Script Writer
+
+[Open instructions](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/skills/instagram-reel-script-writer/SKILL.md) · [Source ZIP](https://codeload.github.com/contentkuba/contentskills/zip/953b9ee3563441e00e1f535018d72904c548ca98) · [Terms](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/LICENSE)
+
+- Start at `skills/instagram-reel-script-writer/SKILL.md`
+- [`skills/instagram-reel-script-writer/references/voice.json`](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/skills/instagram-reel-script-writer/references/voice.json)
+- [`skills/instagram-reel-script-writer/references/visual-language.json`](https://github.com/contentkuba/contentskills/blob/953b9ee3563441e00e1f535018d72904c548ca98/skills/instagram-reel-script-writer/references/visual-language.json)
+
 ### ContentStudio Agent
 
 [Open instructions](https://github.com/contentstudioio/contentstudio-agent/blob/e0a7fc0a3aa484dfdf3a77059d91730db8847f4e/SKILL.md) · [Source ZIP](https://codeload.github.com/contentstudioio/contentstudio-agent/zip/e0a7fc0a3aa484dfdf3a77059d91730db8847f4e) · [Terms](https://github.com/contentstudioio/contentstudio-agent/blob/e0a7fc0a3aa484dfdf3a77059d91730db8847f4e/LICENSE)
@@ -350,6 +387,15 @@ The footage preparation script lives in footage-ingest. Keep the sibling tools t
 - Start at `plugin/skills/edits-variants/SKILL.md`
 - [`plugin/skills/edits-operate/SKILL.md`](https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/960af12b26a2d561239fb476858b0ee77656105c/plugin/skills/edits-operate/SKILL.md)
 
+### Ekos Reel Analyzer
+
+[Open instructions](https://github.com/Ekos-Labs/skills/blob/9edddffe1262a961a4450a0143666a9bb965b60f/skills/reel-analyzer/SKILL.md) · [Source ZIP](https://codeload.github.com/Ekos-Labs/skills/zip/9edddffe1262a961a4450a0143666a9bb965b60f) · [Terms](https://github.com/Ekos-Labs/skills/blob/9edddffe1262a961a4450a0143666a9bb965b60f/LICENSE)
+
+- Start at `skills/reel-analyzer/SKILL.md`
+- [`skills/reel-analyzer/references/reel-patterns.md`](https://github.com/Ekos-Labs/skills/blob/9edddffe1262a961a4450a0143666a9bb965b60f/skills/reel-analyzer/references/reel-patterns.md)
+- [`skills/reel-analyzer/scripts/analyze_reel.py`](https://github.com/Ekos-Labs/skills/blob/9edddffe1262a961a4450a0143666a9bb965b60f/skills/reel-analyzer/scripts/analyze_reel.py)
+- [`skills/reel-analyzer/scripts/own_account_reels.py`](https://github.com/Ekos-Labs/skills/blob/9edddffe1262a961a4450a0143666a9bb965b60f/skills/reel-analyzer/scripts/own_account_reels.py)
+
 ### Experimentation and A/B Testing
 
 [Open instructions](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/experimentation-and-ab-testing/SKILL.md) · [Source ZIP](https://codeload.github.com/social-media-skills/skills/zip/f28cef2b7067ec64e79c9d85421c022c06659e03) · [Terms](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/LICENSE)
@@ -363,6 +409,13 @@ The footage preparation script lives in footage-ingest. Keep the sibling tools t
 
 - Start at `plugins/ffmpeg-social-video/skills/viral-video-animated-captions/SKILL.md`
 - [`plugins/ffmpeg-social-video/skills/viral-video-animated-captions/references/caption-styles-and-generation.md`](https://github.com/JosiahSiegel/claude-plugin-marketplace/blob/5a1b1123b9e50aa9a66a61005ca6fe012cc7442d/plugins/ffmpeg-social-video/skills/viral-video-animated-captions/references/caption-styles-and-generation.md)
+
+### Genfeed Content Atomizer
+
+[Open instructions](https://github.com/genfeedai/skills/blob/4c832bdc924bd62e2438df5ea8ce4eebd8418a4e/content/content-atomizer/SKILL.md) · [Source ZIP](https://codeload.github.com/genfeedai/skills/zip/4c832bdc924bd62e2438df5ea8ce4eebd8418a4e) · [Terms](https://github.com/genfeedai/skills/blob/4c832bdc924bd62e2438df5ea8ce4eebd8418a4e/LICENSE)
+
+- Start at `content/content-atomizer/SKILL.md`
+- [`content/content-atomizer/README.md`](https://github.com/genfeedai/skills/blob/4c832bdc924bd62e2438df5ea8ce4eebd8418a4e/content/content-atomizer/README.md)
 
 ### Genfeed Instagram Carousel
 
@@ -900,6 +953,13 @@ The span format guide lives under cut. Use your own project files for the edit.
 - Start at `skills/platform-safe-zones/SKILL.md`
 - [`skills/platform-safe-zones/references/export-specs.md`](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/skills/platform-safe-zones/references/export-specs.md)
 - [`skills/platform-safe-zones/references/platforms.json`](https://github.com/emu479p01/opencut-skill/blob/00de791ceb560eefe472b7ef6e2d558c61dcfaaa/skills/platform-safe-zones/references/platforms.json)
+
+### PostEverywhere Repurpose Content
+
+[Open instructions](https://github.com/posteverywhere/codex-plugin/blob/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182/skills/repurpose-content/SKILL.md) · [Source ZIP](https://codeload.github.com/posteverywhere/codex-plugin/zip/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182) · [Terms](https://github.com/posteverywhere/codex-plugin/blob/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182/LICENSE)
+
+- Start at `skills/repurpose-content/SKILL.md`
+- [`README.md`](https://github.com/posteverywhere/codex-plugin/blob/f4da2ae3eb95f5ab6e9ca50452edaa3dfa3d7182/README.md)
 
 ### PostOnce Bio Generator
 
