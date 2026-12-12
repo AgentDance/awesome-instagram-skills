@@ -4,6 +4,8 @@
 
 **Try a task** · Rewrite a bio with [IG Profile](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-profile/SKILL.md) · Storyboard a swipe post with [Carousel Writer](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/carousel-writer/SKILL.md) · Review client results with [Client Report](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/client-report/SKILL.md).
 
+[Try four offline examples](examples/README.md) · Rank 30 sample comments, plan a Story poll, check a caption and improve a profile name.
+
 [Collections](#collections) · [Strategy & niche research](#strategy--niche-research) · [Profile & Instagram SEO](#profile--instagram-seo) · [Ideas, hooks & scripts](#ideas-hooks--scripts) · [Reels editing & repurposing](#reels-editing--repurposing) · [Captions & accessibility](#captions--accessibility) · [Carousels & design](#carousels--design) · [Stories & community](#stories--community) · [Publishing & scheduling](#publishing--scheduling) · [Analytics & experiments](#analytics--experiments)
 
 For testing edits with non-followers, browse [Awesome Trial Reels Skills](https://github.com/AgentDance/awesome-trial-reels-skills).

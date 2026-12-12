@@ -76,6 +76,7 @@ def render(rows,view):
         parts=['# Awesome Instagram Skills',
                f'**{len(skills)} third-party Agent Skills** for Instagram creators and the people who work with them. Find the original instructions for a specific job, from planning a Story to reading a retention graph.',
                f"**Try a task** · Rewrite a bio with {by_name['IG Profile']} · Storyboard a swipe post with {by_name['Carousel Writer']} · Review client results with {by_name['Client Report']}.",
+               '[Try four offline examples](examples/README.md) · Rank 30 sample comments, plan a Story poll, check a caption and improve a profile name.',
                nav(['Collections']+CATEGORIES),f'For testing edits with non-followers, browse [Awesome Trial Reels Skills]({TRIAL}).',
                '## Collections',f'{len(collections)} starting points for exploring a whole suite. The individual count above excludes collections.',
                '\n'.join(f"- **{source(r)}** — {r['summary']} {r['author']}." for r in collections)]
