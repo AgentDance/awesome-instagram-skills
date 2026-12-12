@@ -1,4 +1,4 @@
-# Four Instagram tasks to try offline
+# Seven Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -73,3 +73,36 @@ Hear the fan louder than your voice? Check which audio input your phone picked.
 > My display name is Maya. I teach beginners to take better photos on a phone. Keep my handle unchanged. Review the name field only, explain what a new visitor can infer, and suggest a replacement. Leave missing fields unscored.
 
 “Maya” identifies the creator. “Maya | Phone Photography” also identifies the subject. Cover the bio and ask someone what the account teaches. The name field has a maximum of 12 points in this Skill’s rubric. A full score requires the other eleven fields. This exercise makes no prediction about Instagram search placement.
+
+## Run three checks from one download
+
+[Download Rajendra Prasad’s Instagram Agent Skills at the tested revision](https://codeload.github.com/rajbchoudhary79/instagram-agent-skills/zip/02fe0f0e56afb8243e5002633331df1ffdc9617c) · [Inspect creator-core](https://github.com/rajbchoudhary79/instagram-agent-skills/tree/02fe0f0e56afb8243e5002633331df1ffdc9617c/skills/creator-core)
+
+Keep **skills/creator-core** alongside the three Skill folders. We tested both arrangements with Python 3.14.7. Each isolated folder exited with code 2 and reported a missing core. The complete layout ran all four example commands without a network connection or write access.
+
+Review the scripts first. Run each block from the outer folder of the unzipped repository. The parentheses keep folder changes local to the command in Bash and Zsh.
+
+### Story Strategist
+
+```sh
+(cd skills/story-strategist && python3 -B scripts/story.py examples/good-sequence.json --json)
+(cd skills/story-strategist && python3 -B scripts/story.py examples/bad-sequence.json --json)
+```
+
+The first sequence returned READY. The second deliberately returned BLOCKED with exit code 2. Its link had no destination and its poll offered only one option. Asking for action before anyone interacted produced a separate warning. Open both JSON files side by side and compare the stickers before you write your own.
+
+### Performance Auditor
+
+```sh
+(cd skills/performance-auditor && python3 -B scripts/audit.py examples/posts.csv --rank-by saves_per_reach --json)
+```
+
+The sample contains 16 posts. Median saves divided by reach were 2.64% across six carousels and 0.85% across ten Reels. Average watch time was missing. Check the denominator and missing fields before drawing conclusions. These figures describe the example CSV only.
+
+### Content Repurposer
+
+```sh
+(cd skills/content-repurposer && python3 -B scripts/segment.py examples/episode.srt --window 20 --top 3 --json)
+```
+
+The highest-ranked passage starts at 00:46. The next two start at 00:24 and 01:10. Read the lines around each timestamp to make sure a short clip would preserve the speaker’s point. The tool returns candidates. You still choose and cut the excerpt.
