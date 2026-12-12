@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';media-src blob:;style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>Bilingual Reel preview</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f4ef;color:#202836;font:16px/1.45 system-ui;margin:0}
+main{max-width:940px;margin:auto;padding:20px}
+h1{font:normal clamp(28px,4vw,42px)/1.1 Georgia;margin:0 0 10px}
+header p{margin:0 0 18px}section{display:grid;grid-template-columns:minmax(240px,315px) 1fr;gap:24px}
+aside{align-self:start}figure{background:#222d43;position:relative;aspect-ratio:9/16;margin:0;border-radius:18px;overflow:hidden}
+video{width:100%;height:100%;object-fit:contain}
+figcaption{position:absolute;bottom:23%;left:7%;right:7%;text-align:center;pointer-events:none;
+font-size:clamp(15px,2vw,20px);font-weight:680}
+figcaption div{color:white;text-shadow:0 1px 4px #000;overflow-wrap:anywhere;white-space:pre-wrap}
+figcaption div:not(:empty){background:#121523da;border-radius:8px;padding:5px;margin-top:4px}
+figcaption div+div{font-size:.9em;color:#ffe29e}
+aside small{display:block;color:#535d69;margin:10px 0}
+input[type=file]{width:100%;padding:6px 0}
+input::file-selector-button{background:#202836;color:white;padding:10px 12px;border:none;border-radius:6px;cursor:pointer}
+nav{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:0 0 12px;flex-wrap:wrap}
+label{cursor:pointer;font-weight:600}input[type=checkbox]{accent-color:#165b55}
+article{max-height:70vh;overflow:auto;padding:3px 7px 3px 3px}
+button{display:block;background:white;text-align:left;width:100%;font:inherit;cursor:pointer;
+border:1px solid #dedcd6;border-radius:12px;padding:14px;margin-bottom:10px;color:inherit;overflow-wrap:anywhere}
+button[aria-current=true]{box-shadow:0 0 0 2px #197565;background:#f0faf6}
+button small{display:block;color:#535d69;font-variant-numeric:tabular-nums}
+span{display:block;white-space:pre-wrap;font-weight:650}span:first-of-type{margin-top:8px}
+span+span{font-weight:450}b:not(:empty){display:inline-block;margin-top:8px;font-size:13px;padding:4px 8px;background:#ffebcc;color:#783507;border-radius:5px}
+[hidden]{display:none}summary{cursor:pointer}details{margin:18px 0}
+@media(max-width:640px){main{padding:14px}section{display:block}figure{max-width:210px;margin:auto}aside{margin-bottom:12px}article{max-height:58vh}button{padding:10px}}
+</style>
+<main>
+<header><h1>Bilingual Reel preview</h1><p>Bottom shift @shift ms · @solo s with one track · @short segments under @threshold ms</p></header>
+<section>
+<aside>
+<figure><video controls playsinline preload="metadata"></video><figcaption><div dir="auto"></div><div dir="auto"></div></figcaption></figure>
+<input type="file" accept="video/*" aria-label="Preview a local video">
+<small role="status">Select a segment or load a local video to check playback. The video stays on this device.</small>
+<small id="warning" hidden>Some subtitles extend beyond this video. Check the edit.</small>
+</aside>
+<div>
+<nav><strong>Timeline</strong><label><input type="checkbox"> Only flagged segments</label></nav>
+<article>@rows</article>
+<p id="empty" hidden>No flagged segments.</p>
+</div>
+</section>
+<details><summary>Reading this preview</summary>
+<p>Each card lists the merged segment followed by the two original cue IDs. Numbers in parentheses show characters per second for each original cue over its full duration. A single language or brief change can be intentional. Compare the dialogue at the beginning and end before adjusting a whole track. Preview styling is illustrative. The SRT contains plain text.</p>
+</details>
+</main>
+<script>
+const video=document.querySelector("video"), statusLine=document.querySelector("[role=status]");
+const rows=[...document.querySelectorAll("article button")], texts=document.querySelectorAll("figcaption div");
+let current, url, pending=0;
+function select(row){
+ if(current===row)return;
+ if(current)current.removeAttribute("aria-current");
+ current=row;
+ if(row){
+  row.setAttribute("aria-current","true");
+  if(!video.paused&&!row.hidden){
+   const list=row.parentElement, box=list.getBoundingClientRect(), item=row.getBoundingClientRect();
+   if(item.bottom>box.bottom || item.top<box.top)list.scrollTop+=item.top-box.top-4;
+  }
+ }
+ texts.forEach((node,i)=>node.textContent=row?row.querySelectorAll("span")[i].textContent:"");
+}
+function refresh(){
+ const ms=Math.round(video.currentTime*1000);
+ let lo=0, hi=rows.length;
+ while(lo<hi){
+  const i=Math.floor((lo+hi)/2);
+  if(Number(rows[i].dataset.end)<=ms)lo=i+1;else hi=i;
+ }
+ select(rows[lo]&&Number(rows[lo].dataset.start)<=ms?rows[lo]:null);
+}
+function jump(row){
+ pending=Number(row.dataset.start)/1000;
+ select(row);
+ if(url && video.readyState>=1){
+  video.pause();
+  if(pending>=video.duration){statusLine.textContent="This segment starts beyond the video.";return}
+  video.currentTime=pending;
+  statusLine.textContent="Paused at "+pending.toFixed(3)+" s. Press play to review.";
+ }
+}
+rows.forEach(row=>row.onclick=()=>jump(row));
+select(rows[0]);
+pending=Number(rows[0].dataset.start)/1000;
+document.querySelector("[type=checkbox]").onchange=e=>{
+ rows.forEach(row=>row.hidden=e.target.checked&&row.dataset.alert==="0");
+ document.querySelector("#empty").hidden=rows.some(row=>!row.hidden);
+};
+document.querySelector("[type=file]").onchange=e=>{
+ const file=e.target.files[0];
+ if(!file)return;
+ if(url)URL.revokeObjectURL(url);
+ url=URL.createObjectURL(file);
+ video.src=url;
+};
+video.onloadedmetadata=()=>{
+ document.getElementById("warning").hidden=Number(rows[rows.length-1].dataset.end)<=video.duration*1000+1;
+ video.currentTime=pending<video.duration?pending:0;
+ statusLine.textContent="Video loaded locally. Press play to review.";
+};
+video.onerror=()=>statusLine.textContent="Cannot play this file. Try a browser-compatible video.";
+function tick(){if(!video.paused){refresh();requestAnimationFrame(tick)}}
+video.onplay=()=>{statusLine.textContent="Playing locally. The preview follows the merged track.";tick()};
+video.onseeked=()=>{
+ refresh();
+ if(video.paused)statusLine.textContent="Paused at "+video.currentTime.toFixed(3)+" s. Press play to review.";
+};
+video.onpause=()=>{
+ refresh();
+ statusLine.textContent="Paused at "+video.currentTime.toFixed(3)+" s. Press play to review.";
+};
+video.onended=refresh;
+</script>
+</html>

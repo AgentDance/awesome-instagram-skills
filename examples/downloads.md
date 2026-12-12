@@ -570,6 +570,13 @@ The four references live under skills/ig, a sibling of ig-affiliate. Keep both f
 
 Keep ig-human for the language pass. The checker can miss a repeated request.
 
+### IG Caption Writer
+
+[Open instructions](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-caption-writer/SKILL.md) · [Source ZIP](https://codeload.github.com/sergebulaev/instagram-skills/zip/449b17944f3731b6702a66315dda1f723272a06f) · [Terms](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/LICENSE)
+
+- Start at `skills/ig-caption-writer/SKILL.md`
+- [`skills/ig-caption-writer/references/caption-checklist.md`](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-caption-writer/references/caption-checklist.md)
+
 ### IG Card Generator
 
 [Open instructions](https://github.com/dean9703111/ig-card-generator/blob/2aa579a48251624114ab0ed7db1a5249a005afad/SKILL.md) · [Source ZIP](https://codeload.github.com/dean9703111/ig-card-generator/zip/2aa579a48251624114ab0ed7db1a5249a005afad) · [Terms](https://github.com/dean9703111/ig-card-generator/blob/2aa579a48251624114ab0ed7db1a5249a005afad/LICENSE)
@@ -585,6 +592,20 @@ Keep ig-human for the language pass. The checker can miss a repeated request.
 - Start at `skills/ig-carousel/SKILL.md`
 - [`skills/ig-human/SKILL.md`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-human/SKILL.md)
 
+### IG Carousel Planner
+
+[Open instructions](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-carousel-planner/SKILL.md) · [Source ZIP](https://codeload.github.com/sergebulaev/instagram-skills/zip/449b17944f3731b6702a66315dda1f723272a06f) · [Terms](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/LICENSE)
+
+- Start at `skills/ig-carousel-planner/SKILL.md`
+- [`skills/ig-carousel-planner/references/slide-architecture.md`](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-carousel-planner/references/slide-architecture.md)
+
+### IG Content Planner
+
+[Open instructions](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-content-planner/SKILL.md) · [Source ZIP](https://codeload.github.com/sergebulaev/instagram-skills/zip/449b17944f3731b6702a66315dda1f723272a06f) · [Terms](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/LICENSE)
+
+- Start at `skills/ig-content-planner/SKILL.md`
+- [`skills/ig-content-planner/references/pillars-framework.md`](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-content-planner/references/pillars-framework.md)
+
 ### IG Hashtag Strategist
 
 [Open instructions](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-hashtag-strategist/SKILL.md) · [Source ZIP](https://codeload.github.com/sergebulaev/instagram-skills/zip/449b17944f3731b6702a66315dda1f723272a06f) · [Terms](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/LICENSE)
@@ -599,6 +620,13 @@ Keep ig-human for the language pass. The checker can miss a repeated request.
 
 - Start at `skills/ig-hook/SKILL.md`
 - [`skills/ig/references/account-baseline.md`](https://github.com/nicojunk/claude-ig/blob/5e9b2d95ed9b8c0d28f8fe5d0fd4c8b8a4c7f3e0/skills/ig/references/account-baseline.md)
+
+### IG Hook Extractor
+
+[Open instructions](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-hook-extractor/SKILL.md) · [Source ZIP](https://codeload.github.com/sergebulaev/instagram-skills/zip/449b17944f3731b6702a66315dda1f723272a06f) · [Terms](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/LICENSE)
+
+- Start at `skills/ig-hook-extractor/SKILL.md`
+- [`skills/ig-hook-extractor/references/classification-rules.md`](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-hook-extractor/references/classification-rules.md)
 
 ### IG Plan
 
@@ -618,6 +646,14 @@ The hook formulas live in ig-reel. Supply your own planning history.
 - [`skills/ig-profile/rubric.json`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-profile/rubric.json)
 
 Keep the rubric with the Skill. Its scores reflect editorial judgment.
+
+### IG Profile Optimizer
+
+[Open instructions](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-profile-optimizer/SKILL.md) · [Source ZIP](https://codeload.github.com/sergebulaev/instagram-skills/zip/449b17944f3731b6702a66315dda1f723272a06f) · [Terms](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/LICENSE)
+
+- Start at `skills/ig-profile-optimizer/SKILL.md`
+- [`references/operating-rules.md`](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/references/operating-rules.md)
+- [`references/voice-profile.md`](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/references/voice-profile.md)
 
 ### IG Publish
 
@@ -650,6 +686,14 @@ Inspect the connector configuration and permissions before enabling it. A ZIP do
 - Start at `skills/ig-repurpose/SKILL.md`
 - [`skills/ig-reel/hooks.json`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-reel/hooks.json)
 - [`skills/ig-human/SKILL.md`](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03c56bb598be770c60b201f94237e5d1a4268a6/skills/ig-human/SKILL.md)
+
+### IG Repurposer
+
+[Open instructions](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/skills/ig-repurposer/SKILL.md) · [Source ZIP](https://codeload.github.com/sergebulaev/instagram-skills/zip/449b17944f3731b6702a66315dda1f723272a06f) · [Terms](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/LICENSE)
+
+- Start at `skills/ig-repurposer/SKILL.md`
+- [`references/operating-rules.md`](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/references/operating-rules.md)
+- [`references/media-workflow.md`](https://github.com/sergebulaev/instagram-skills/blob/449b17944f3731b6702a66315dda1f723272a06f/references/media-workflow.md)
 
 ### IG Story
 
@@ -882,6 +926,30 @@ Review permissions and metric definitions before making any live requests.
 - [`scripts/build_carousel.py`](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/scripts/build_carousel.py)
 - [`scripts/verify_output.py`](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/scripts/verify_output.py)
 
+### Korean Campaign Cards
+
+[Open instructions](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/skills/brand-campaign-cardnews/SKILL.md) · [Source ZIP](https://codeload.github.com/changgi/insta-carousel-skill/zip/f08476ee119520908656a06bdc5555435338324b) · [Terms](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/LICENSE)
+
+- Start at `skills/brand-campaign-cardnews/SKILL.md`
+- [`skills/brand-campaign-cardnews/scripts/check_brand_campaign.py`](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/skills/brand-campaign-cardnews/scripts/check_brand_campaign.py)
+- [`skills/brand-campaign-cardnews/scripts/render_brand_campaign.py`](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/skills/brand-campaign-cardnews/scripts/render_brand_campaign.py)
+
+### Korean Product Guide
+
+[Open instructions](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/skills/product-guide-cardnews/SKILL.md) · [Source ZIP](https://codeload.github.com/changgi/insta-carousel-skill/zip/f08476ee119520908656a06bdc5555435338324b) · [Terms](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/LICENSE)
+
+- Start at `skills/product-guide-cardnews/SKILL.md`
+- [`skills/product-guide-cardnews/scripts/check_guide_carousel.py`](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/skills/product-guide-cardnews/scripts/check_guide_carousel.py)
+- [`skills/product-guide-cardnews/scripts/render_guide_carousel.py`](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/skills/product-guide-cardnews/scripts/render_guide_carousel.py)
+
+### Korean Ranking Carousel
+
+[Open instructions](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/skills/ranking-cardnews/SKILL.md) · [Source ZIP](https://codeload.github.com/changgi/insta-carousel-skill/zip/f08476ee119520908656a06bdc5555435338324b) · [Terms](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/LICENSE)
+
+- Start at `skills/ranking-cardnews/SKILL.md`
+- [`skills/ranking-cardnews/scripts/check_ranking_carousel.py`](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/skills/ranking-cardnews/scripts/check_ranking_carousel.py)
+- [`skills/ranking-cardnews/scripts/render_ranking_carousel.py`](https://github.com/changgi/insta-carousel-skill/blob/f08476ee119520908656a06bdc5555435338324b/skills/ranking-cardnews/scripts/render_ranking_carousel.py)
+
 ### Launch Campaign
 
 [Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/launch-campaign/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
@@ -946,6 +1014,22 @@ Review permissions and metric definitions before making any live requests.
 [Open instructions](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/skills/content-performance-review/SKILL.md) · [Source ZIP](https://codeload.github.com/mostly-so/social-media-content-skills/zip/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9) · [Terms](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/LICENSE)
 
 - Start at `skills/content-performance-review/SKILL.md`
+- [`README.md`](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/README.md)
+
+### Mostly Post Breakdown
+
+[Open instructions](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/skills/viral-post-breakdown/SKILL.md) · [Source ZIP](https://codeload.github.com/mostly-so/social-media-content-skills/zip/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9) · [Terms](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/LICENSE)
+
+- Start at `skills/viral-post-breakdown/SKILL.md`
+- [`skills/mostly/SKILL.md`](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/skills/mostly/SKILL.md)
+- [`README.md`](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/README.md)
+
+### Mostly Post Scheduler
+
+[Open instructions](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/skills/schedule-posts/SKILL.md) · [Source ZIP](https://codeload.github.com/mostly-so/social-media-content-skills/zip/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9) · [Terms](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/LICENSE)
+
+- Start at `skills/schedule-posts/SKILL.md`
+- [`skills/mostly/SKILL.md`](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/skills/mostly/SKILL.md)
 - [`README.md`](https://github.com/mostly-so/social-media-content-skills/blob/09dacec2a49f91b2352d4ff1edd8e18bdd588bb9/README.md)
 
 ### Music Promo Director
