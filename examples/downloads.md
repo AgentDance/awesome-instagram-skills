@@ -492,6 +492,17 @@ Use the shared safety and connector guides even when working from a paste.
 - Start at `skills/engagement/engagement-poll/SKILL.md`
 - [`README.md`](https://github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph/blob/6166e18e31069d19dc490d2bbfaed72ed9a65179/README.md)
 
+### Deepak Storyboard Review
+
+[Open instructions](https://github.com/Deepak-ai-93/deepak-skill/blob/9e3da945aa527a6c3be7a68db8d28cc07283705a/skills/hook-storyboard-retention/SKILL.md) · [Source ZIP](https://codeload.github.com/Deepak-ai-93/deepak-skill/zip/9e3da945aa527a6c3be7a68db8d28cc07283705a) · [Terms](https://github.com/Deepak-ai-93/deepak-skill/blob/9e3da945aa527a6c3be7a68db8d28cc07283705a/LICENSE)
+
+- Start at `skills/hook-storyboard-retention/SKILL.md`
+- [`skills/hook-storyboard-retention/examples/UPGRADE-v1.1.md`](https://github.com/Deepak-ai-93/deepak-skill/blob/9e3da945aa527a6c3be7a68db8d28cc07283705a/skills/hook-storyboard-retention/examples/UPGRADE-v1.1.md)
+- [`skills/hook-storyboard-retention/examples/money-rules-reel/storyboard.md`](https://github.com/Deepak-ai-93/deepak-skill/blob/9e3da945aa527a6c3be7a68db8d28cc07283705a/skills/hook-storyboard-retention/examples/money-rules-reel/storyboard.md)
+- [`skills/hook-storyboard-retention/scripts/audit-storyboard.mjs`](https://github.com/Deepak-ai-93/deepak-skill/blob/9e3da945aa527a6c3be7a68db8d28cc07283705a/skills/hook-storyboard-retention/scripts/audit-storyboard.mjs)
+- [`skills/hook-storyboard-retention/templates/storyboard-auditor-brief.md`](https://github.com/Deepak-ai-93/deepak-skill/blob/9e3da945aa527a6c3be7a68db8d28cc07283705a/skills/hook-storyboard-retention/templates/storyboard-auditor-brief.md)
+- [`skills/hook-storyboard-retention/templates/upgrade-notes.md`](https://github.com/Deepak-ai-93/deepak-skill/blob/9e3da945aa527a6c3be7a68db8d28cc07283705a/skills/hook-storyboard-retention/templates/upgrade-notes.md)
+
 ### Demo Reel
 
 [Open instructions](https://github.com/shashankswe2020-ux/demo-reel/blob/96eb0ea64cb119d315004836e399e19576996477/skills/demo-reel/SKILL.md) · [Source ZIP](https://codeload.github.com/shashankswe2020-ux/demo-reel/zip/96eb0ea64cb119d315004836e399e19576996477) · [Terms](https://github.com/shashankswe2020-ux/demo-reel/blob/96eb0ea64cb119d315004836e399e19576996477/LICENSE)
@@ -499,6 +510,16 @@ Use the shared safety and connector guides even when working from a paste.
 - Start at `skills/demo-reel/SKILL.md`
 - [`skills/demo-reel/references/build.md`](https://github.com/shashankswe2020-ux/demo-reel/blob/96eb0ea64cb119d315004836e399e19576996477/skills/demo-reel/references/build.md)
 - [`skills/demo-reel/references/case-studies.md`](https://github.com/shashankswe2020-ux/demo-reel/blob/96eb0ea64cb119d315004836e399e19576996477/skills/demo-reel/references/case-studies.md)
+
+### Developer Demo Script
+
+[Open instructions](https://github.com/samber/developer-relations-skills/blob/2b1c9c90204bf3feafff44060962861984aa8a9a/skills/technical-video-script/SKILL.md) · [Source ZIP](https://codeload.github.com/samber/developer-relations-skills/zip/2b1c9c90204bf3feafff44060962861984aa8a9a) · [Terms](https://github.com/samber/developer-relations-skills/blob/2b1c9c90204bf3feafff44060962861984aa8a9a/LICENSE)
+
+- Start at `skills/technical-video-script/SKILL.md`
+- [`skills/technical-video-script/references/published-findings.md`](https://github.com/samber/developer-relations-skills/blob/2b1c9c90204bf3feafff44060962861984aa8a9a/skills/technical-video-script/references/published-findings.md)
+- [`skills/technical-video-script/references/recording-brief.md`](https://github.com/samber/developer-relations-skills/blob/2b1c9c90204bf3feafff44060962861984aa8a9a/skills/technical-video-script/references/recording-brief.md)
+- [`skills/technical-video-script/references/script-template.md`](https://github.com/samber/developer-relations-skills/blob/2b1c9c90204bf3feafff44060962861984aa8a9a/skills/technical-video-script/references/script-template.md)
+- [`skills/technical-video-script/references/worked-examples.md`](https://github.com/samber/developer-relations-skills/blob/2b1c9c90204bf3feafff44060962861984aa8a9a/skills/technical-video-script/references/worked-examples.md)
 
 ### Dialogue Reels Editing
 
@@ -665,6 +686,12 @@ The footage preparation script lives in footage-ingest. Keep the sibling tools t
 - Start at `SKILL.md`
 - [`doctor.py`](https://github.com/niyonx/flop-doctor/blob/7cadcb7330df69c95ca4db6ff925860e3186a388/doctor.py)
 - [`tests/fixture-analytics.json`](https://github.com/niyonx/flop-doctor/blob/7cadcb7330df69c95ca4db6ff925860e3186a388/tests/fixture-analytics.json)
+
+### Frank Riemer Short-Form Hooks
+
+[Open instructions](https://github.com/frankxai/creator-skills/blob/7a6b0872ba6ead4cd728d7d11a5bd21d4bf82e77/skills/growth/short-form-hooks/SKILL.md) · [Source ZIP](https://codeload.github.com/frankxai/creator-skills/zip/7a6b0872ba6ead4cd728d7d11a5bd21d4bf82e77) · [Terms](https://github.com/frankxai/creator-skills/blob/7a6b0872ba6ead4cd728d7d11a5bd21d4bf82e77/LICENSE)
+
+- Start at `skills/growth/short-form-hooks/SKILL.md`
 
 ### Genfeed Content Atomizer
 
@@ -1894,6 +1921,14 @@ Copy the example configuration into your own project and keep account credential
 
 - Start at `skills/sponsorship-pitch/SKILL.md`
 - [`README.md`](https://github.com/m-binimran/creator-pack/blob/07052a3b47cd6dba976417419be9f8dffc639d95/README.md)
+
+### Statur Video Post-Mortem
+
+[Open instructions](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-video-post-mortem/SKILL.md) · [Source ZIP](https://codeload.github.com/lkorczowski/content-strategist-AI-cookbook/zip/6ad39c9171ddd414b55c5e68c68f023e486a53a7) · [Terms](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/LICENSE)
+
+- Start at `skills/statur-video-post-mortem/SKILL.md`
+- [`skills/statur-video-post-mortem/templates/retention-curve.csv`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-video-post-mortem/templates/retention-curve.csv)
+- [`skills/statur-video-post-mortem/templates/video-log.csv`](https://github.com/lkorczowski/content-strategist-AI-cookbook/blob/6ad39c9171ddd414b55c5e68c68f023e486a53a7/skills/statur-video-post-mortem/templates/video-log.csv)
 
 ### Story Funnel
 

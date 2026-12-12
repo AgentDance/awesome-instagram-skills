@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; media-src blob:; script-src 'sha256-@@digest@@'; base-uri 'none'; form-action 'none'">
+<title>Reel retention review</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f5f0;color:#1b282d;margin:0;font:16px/1.45 system-ui,sans-serif}
+main{max-width:1030px;margin:auto;padding:clamp(12px,3vw,32px);overflow-wrap:anywhere}
+header,.panels,section{border-radius:20px;background:white;padding:clamp(15px,3vw,30px);margin-bottom:14px}
+header{background:#16282e;color:#f8f6ed}
+.kicker{font-size:11px;letter-spacing:.15em;font-weight:750;color:#bce8a4}
+h1{font-size:clamp(28px,5vw,48px);line-height:1.04;letter-spacing:-.045em;margin:14px 0}
+h2{font-size:22px;letter-spacing:-.03em;margin:0}
+p{margin:8px 0 0;font-size:15px}
+.cards{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 0}
+.cards div{flex:1 1 120px;font-size:13px;border-top:1px solid #567176;padding-top:12px}
+strong{display:block;font-size:clamp(20px,3.7vw,30px);color:#c8f6ac;line-height:1.25}
+small{display:block;font-size:12px;line-height:1.45;margin-top:4px}
+.panels{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr);gap:22px}
+.legend{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:9px}
+.a{color:#006b77;fill:#006b77}.b{color:#b0400c;fill:#b0400c}
+circle.b{fill:none;stroke:#c74e15;stroke-width:2.5;r:6.5}
+svg{width:100%;display:block;margin:14px 0 0;font-size:16px;fill:#516970;overflow:visible}
+#cursor{stroke:#1b282d;stroke-width:1.7}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+video{background:#17292f;width:100%;aspect-ratio:9/16;max-height:312px;border-radius:10px;display:block}
+label{display:block;position:relative;text-align:center;padding:11px 5px;font-size:14px;font-weight:680;border-radius:10px;background:#eaf0ed;cursor:pointer;margin:0 0 6px}
+input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+label:focus-within,button:focus-visible{outline:3px solid #127dcc;outline-offset:2px}
+output{font-size:13px;line-height:1.3;display:block;margin-top:5px}
+.steps{display:flex;align-items:center;justify-content:space-between;gap:6px}.steps button{display:block;padding:10px;width:auto;text-align:center;border:1px solid #cbd8d4;border-radius:10px;font-size:14px}.steps button:disabled{opacity:.4;cursor:default}.steps[hidden]{display:none}#time{font-size:14px;background:#e1f4d8;padding:5px 10px;font-weight:700;border-radius:7px}
+.columns,button{display:grid;grid-template-columns:16% 28% 28% 28%;padding:14px 10px;align-items:start}
+.columns{font-weight:700;margin-top:14px;font-size:14px}
+button{background:white;cursor:pointer;text-align:left;font:inherit;font-variant-numeric:tabular-nums;width:100%;border:0;border-top:1px solid #d8e2df;color:inherit}
+button:hover{background:#f3f5ef}
+button[aria-pressed=true]{background:#e4f4dc;border-radius:10px}
+button span{padding-right:6px}
+button small,footer,.muted{color:#536469}
+footer{font-size:13px;margin:18px 6px}
+@media(max-width:760px){.panels{grid-template-columns:minmax(0,1fr);gap:18px}video{max-height:260px}}
+@media(max-width:500px){.cards div:last-child:nth-child(3){flex-basis:100%}.columns,button{padding:13px 3px;font-size:13px;grid-template-columns:18% 26% 26% 30%}button small{font-size:11px}p{font-size:14px}svg{font-size:18px}}
+</style></head><body><main data-duration="@@duration@@">
+<header><div class="kicker">REEL REVIEW &nbsp; / &nbsp; RETENTION</div>
+<h1>@@headline@@</h1><p>@@action@@</p><div class="cards">@@cards@@</div>
+<p>Gaps show B minus A in percentage points (pp).</p></header>
+<div class="panels"><div>
+<h2>Audience remaining</h2>
+<div class="legend"><b class="a">● Cut A</b><b class="b">○ Cut B</b></div>
+<svg viewBox="0 0 600 246" role="img" aria-label="Reported retention percentages at sampled times. Values are listed below.">
+<path d="M39 10h540 M39 110h540 M39 210h540" stroke="#cedbd6"/>
+<text x="30" y="17" text-anchor="end">100</text><text x="30" y="116" text-anchor="end">50</text><text x="30" y="215" text-anchor="end">0</text>
+<text x="39" y="239">0s</text><text x="579" y="239" text-anchor="end">@@duration@@s</text>
+@@lines@@<path id="cursor" d="M0 4v212" visibility="hidden"/>@@dots@@
+</svg>
+<div class="legend" id="selection" aria-live="polite"></div>
+<p class="muted">Dots are readings from the chart. Dashed lines mark the two checkpoints. A dash marks a missing reading.</p>
+</div><div><h2>Inspect both cuts</h2>
+<p>Choose matching local videos, then select a row to pause both near that time. Files stay on this device.</p>
+<div class="videos">
+<div><label>Load A<input id="a" type="file" accept="video/*"></label><video id="va" controls playsinline muted preload="metadata"></video><output id="oa"></output></div>
+<div><label>Load B<input id="b" type="file" accept="video/*"></label><video id="vb" controls playsinline muted preload="metadata"></video><output id="ob"></output></div>
+</div><div class="steps" hidden><button type="button" id="prev" aria-label="Previous sample">← Prev</button>
+<span id="time" aria-live="polite"></span><button type="button" id="next" aria-label="Next sample">Next →</button></div></div></div>
+<section><h2>Review by second</h2><p>Check the words and picture around the transition. Select any row to revisit it.</p>
+<div class="columns"><span>Time</span><span class="a">Cut A</span><span class="b">Cut B</span><span>Gap</span></div>
+@@rows@@</section>
+<footer>Ranges reflect rounding to the displayed precision only. They do not measure sampling uncertainty. The readings cannot tell us why people left or whether the same people saw both cuts. Changes between dots are unknown.</footer>
+</main><script>@@script@@</script></body></html>
