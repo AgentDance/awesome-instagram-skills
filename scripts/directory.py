@@ -79,6 +79,10 @@ def render(rows,view):
                '[Try nine offline examples](examples/README.md) · Rank comments, plan a Story poll, check a caption or turn a [subtitle file](examples/README.md#choose-where-to-cut-a-reel) into an edit decision.',
                '[Find files in the downloads](examples/downloads.md) · Browse pinned source archives, companion scripts, shared references and upstream terms.',
                '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
+               '## Original skills by ReelTrials',
+               'These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. Both work offline with Python 3.10+.',
+               '- [Reel View Check](skills/instagram-reel-view-check/SKILL.md) · Check Instagram, Facebook and combined views without double-counting a cross-post. Start with the [CSV template](skills/instagram-reel-view-check/assets/views.csv).\n'
+               '- [Cover Crop Check](skills/instagram-cover-crop-check/SKILL.md) · Preview a cover in several shapes and calculate how far to move a title to keep it visible. Requires Pillow 10.1+.',
                '## Choose a workflow',
                f"- **Test a new opening.** Draft two lines with {by_name['Instagram Reels Hooks']}. Cut alternate versions in {by_name['Edits Variants']} or use {by_name['Trial Reels en español']} for title overlays. Publish trials manually, then compare the same metric at the same elapsed age with {by_name['Reel Scorecard']}.",
                f"- **Check a carousel before posting.** Draft slide copy with {by_name['Genfeed Instagram Carousel']}. Use {by_name['IG Card Generator']} for a Traditional Chinese deck, then check the exported files with {by_name['Social Media Image Sizes']}.",

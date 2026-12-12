@@ -18,3 +18,7 @@ Search public directories, publisher sites and community write-ups for leads. Tr
 For ClawHub, review a specific release and its instructions. Record the publisher, permissions, manifest license, version and both file digests in `data/clawhub.json`. Flag conflicting version labels in the requirements. Run `python3 scripts/clawhub.py --live --write` to check each release against its manifest, compare its content with GitHub records and regenerate the guide. The weekly GitHub scan covers GitHub sources only. Run the live registry check separately when reviewing releases.
 
 Run `node check.mjs` to validate both published views offline.
+
+## Original skills
+
+Original skills live in `skills/<name>/`. Keep them separate from the third-party catalog. Each folder must work when copied on its own. Include only the instructions, helpers and assets needed at runtime. Use synthetic inputs for tests. Run `python3 -B -m unittest discover -s tests` with Python 3.10+ and Pillow 10.1+.
