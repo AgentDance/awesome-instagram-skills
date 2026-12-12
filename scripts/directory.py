@@ -78,6 +78,7 @@ def render(rows,view):
                f'**{len(skills)} third-party Agent Skills on GitHub** for Instagram creators and the people who work with them. Find the original instructions for a specific job, from planning a Story to reading a retention graph.',
                f"**Try a task** · Rewrite a bio with {by_name['IG Profile']} · Storyboard a swipe post with {by_name['Carousel Writer']} · Review client results with {by_name['Client Report']}.",
                '[Try nine offline examples](examples/README.md) · Rank comments, plan a Story poll, check a caption or turn a [subtitle file](examples/README.md#choose-where-to-cut-a-reel) into an edit decision.',
+               '[Compare skills with the same name](examples/shared-names.md) · Choose a Trial Reels workflow by its output and dependencies, or identify a local SKILL.md offline.',
                '[Find files in the downloads](examples/downloads.md) · Browse pinned source archives, companion scripts, shared references and upstream terms.',
                '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
                '## Original skills by ReelTrials',

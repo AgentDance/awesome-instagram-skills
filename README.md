@@ -6,6 +6,8 @@
 
 [Try nine offline examples](examples/README.md) · Rank comments, plan a Story poll, check a caption or turn a [subtitle file](examples/README.md#choose-where-to-cut-a-reel) into an edit decision.
 
+[Compare skills with the same name](examples/shared-names.md) · Choose a Trial Reels workflow by its output and dependencies, or identify a local SKILL.md offline.
+
 [Find files in the downloads](examples/downloads.md) · Browse pinned source archives, companion scripts, shared references and upstream terms.
 
 [Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.

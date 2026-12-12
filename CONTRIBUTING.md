@@ -17,7 +17,11 @@ Search public directories, publisher sites and community write-ups for leads. Tr
 
 For ClawHub, review a specific release and its instructions. Record the publisher, permissions, manifest license, version and both file digests in `data/clawhub.json`. Flag conflicting version labels in the requirements. Run `python3 scripts/clawhub.py --live --write` to check each release against its manifest, compare its content with GitHub records and regenerate the guide. The weekly GitHub scan covers GitHub sources only. Run the live registry check separately when reviewing releases.
 
-Run `node check.mjs` to validate both published views offline.
+## Shared skill names
+
+For each GitHub skill and unflagged ClawHub release, record the exact top-level `name` from the reviewed SKILL.md in `declared_name`. Recheck this field against the source whenever a version changes. Package names and folder names can differ. Keep distinct implementations if each solves a different task. Use distinct display labels and explain each choice.
+
+Run `python3 scripts/skill_names.py --write` to refresh the [comparison](examples/shared-names.md) after updating the catalog or local skills. Run `node check.mjs` to validate the published views offline. This check verifies the projection against recorded metadata. It does not fetch upstream files.
 
 ## Original skills
 
