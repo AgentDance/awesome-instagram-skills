@@ -596,6 +596,12 @@ Use the shared safety and connector guides even when working from a paste.
 
 - Start at `skills/influencer/influencer-outreach/SKILL.md`
 
+### ECM Instagram Strategy
+
+[Open instructions](https://github.com/brainbytes-dev/everything-claude-marketing/blob/35043d7f0ca19ebcdd6972286b87776c13560ece/skills/social-media/social-instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/brainbytes-dev/everything-claude-marketing/zip/35043d7f0ca19ebcdd6972286b87776c13560ece) · [Terms](https://github.com/brainbytes-dev/everything-claude-marketing/blob/35043d7f0ca19ebcdd6972286b87776c13560ece/LICENSE)
+
+- Start at `skills/social-media/social-instagram/SKILL.md`
+
 ### Edge Creator ROI Review
 
 [Open instructions](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/lambrecht-creator-roi/SKILL.md) · [Source ZIP](https://codeload.github.com/getedgehq/skills/zip/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f) · [Terms](https://github.com/getedgehq/skills/blob/25f1ee2564531904f1a66bdbf78dd3ed1bd6113f/LICENSE)
@@ -1288,6 +1294,13 @@ Review permissions and metric definitions before making any live requests.
 - Start at `skills/instagram-story-poster/SKILL.md`
 - [`README.md`](https://github.com/Zeptap/iphone-use/blob/20c1d1d418066cc9919bb64ab114d22195f2e49a/README.md)
 
+### Instagram Trend Brief
+
+[Open instructions](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/skills/trend-instagram/SKILL.md) · [Source ZIP](https://codeload.github.com/Muvon/octomind-tap/zip/4c383854b4ec2fdf7694e91adb0c6350ae95b53b) · [Terms](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/LICENSE)
+
+- Start at `skills/trend-instagram/SKILL.md`
+- [`skills/social-instagram/SKILL.md`](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/skills/social-instagram/SKILL.md)
+
 ### Instagram Trend Scout
 
 [Open instructions](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/skills/instagram-trend-scout/SKILL.md) · [Source ZIP](https://codeload.github.com/SkillMedev/skills/zip/97a13607d669157a4a16d5ba79b77f208319f7b9) · [Terms](https://github.com/SkillMedev/skills/blob/97a13607d669157a4a16d5ba79b77f208319f7b9/LICENSE)
@@ -1414,6 +1427,15 @@ Review permissions and metric definitions before making any live requests.
 
 - Start at `skills/manychat-trial-trigger/SKILL.md`
 - [`guide/08-posting.md`](https://github.com/slaw469/claude-content-system/blob/0080a802f5f68db558f5cd09e4ab4dc734799d9a/guide/08-posting.md)
+
+### Milad Monthly Calendar
+
+[Open instructions](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/social-media-calendar/SKILL.md) · [Source ZIP](https://codeload.github.com/milad-ahmd/agent-skills/zip/45dc009244f12e1f3f8766d74f1df70e7b37e1f4) · [Terms](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/LICENSE)
+
+- Start at `skills/social-media-calendar/SKILL.md`
+- [`skills/social-media-calendar/references/sources.md`](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/social-media-calendar/references/sources.md)
+- [`skills/social-media-calendar/scripts/check_calendar.py`](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/social-media-calendar/scripts/check_calendar.py)
+- [`skills/social-media-calendar/scripts/test_check_calendar.py`](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/social-media-calendar/scripts/test_check_calendar.py)
 
 ### Mostly Carousel Generator
 
@@ -2100,6 +2122,29 @@ Copy the example configuration into your own project and keep account credential
 
 - Start at `SKILL.md`
 - [`README.md`](https://github.com/kajisho5/subtitle-skill/blob/61f575dd04ddce182a27661b93660ddd83751b7d/README.md)
+
+### Suede Social Audit
+
+[Open instructions](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/SKILL.md) · [Source ZIP](https://codeload.github.com/JasonColapietro/suede-creator-skills/zip/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8) · [Terms](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/LICENSE)
+
+- Start at `skills/suede-social/SKILL.md`
+- [`skills/suede-social/CARD.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/CARD.md)
+- [`skills/suede-social/agents/openai.yaml`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/agents/openai.yaml)
+- [`skills/suede-social/evals/evals.json`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/evals/evals.json)
+- [`skills/suede-social/references/account-audit.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/account-audit.md)
+- [`skills/suede-social/references/carousel-frameworks.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/carousel-frameworks.md)
+- [`skills/suede-social/references/content-production.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/content-production.md)
+- [`skills/suede-social/references/daily-loop.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/daily-loop.md)
+- [`skills/suede-social/references/listening-sources-template.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/listening-sources-template.md)
+- [`skills/suede-social/references/listening.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/listening.md)
+- [`skills/suede-social/references/measurement.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/measurement.md)
+- [`skills/suede-social/references/platform-limits.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/platform-limits.md)
+- [`skills/suede-social/references/platforms.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/platforms.md)
+- [`skills/suede-social/references/post-templates.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/post-templates.md)
+- [`skills/suede-social/references/reverse-engineering.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/reverse-engineering.md)
+- [`skills/suede-social/references/short-form-video.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/short-form-video.md)
+- [`skills/suede-social/references/social-search.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/social-search.md)
+- [`skills/suede-social/references/worked-handoff.md`](https://github.com/JasonColapietro/suede-creator-skills/blob/2380a6a3f9ae8329a41cf7fd9c5d638c871b15f8/skills/suede-social/references/worked-handoff.md)
 
 ### Supermetrics Instagram Analytics
 

@@ -1,8 +1,8 @@
 # Which Instagram skill did you mean?
 
-33 listings share 12 names. Compare what each version produces and what it needs before choosing one. The links open the reviewed instruction files.
+35 listings share 13 names. Compare what each version produces and what it needs before choosing one. The links open the reviewed instruction files.
 
-[trial-reels (6)](#trial-reels) · [instagram-carousel (5)](#instagram-carousel) · [instagram (3)](#instagram) · [reel-editor (3)](#reel-editor) · [ig-story (2)](#ig-story) · [influencer-outreach (2)](#influencer-outreach) · [insta-carousel (2)](#insta-carousel) · [reel-analyzer (2)](#reel-analyzer) · [reel-loop (2)](#reel-loop) · [repurpose-content (2)](#repurpose-content) · [series-planner (2)](#series-planner) · [social-media-analytics (2)](#social-media-analytics)
+[trial-reels (6)](#trial-reels) · [instagram-carousel (5)](#instagram-carousel) · [instagram (3)](#instagram) · [reel-editor (3)](#reel-editor) · [ig-story (2)](#ig-story) · [influencer-outreach (2)](#influencer-outreach) · [insta-carousel (2)](#insta-carousel) · [reel-analyzer (2)](#reel-analyzer) · [reel-loop (2)](#reel-loop) · [repurpose-content (2)](#repurpose-content) · [series-planner (2)](#series-planner) · [social-instagram (2)](#social-instagram) · [social-media-analytics (2)](#social-media-analytics)
 
 ## Check a local copy
 
@@ -104,6 +104,13 @@ The comparison covers listed GitHub skills, unflagged [registry releases](clawhu
 | --- | --- | --- |
 | [Ootto Series Planner](https://github.com/Ootto-AI/claude-content-skills/blob/691875ac3eafaf84ec0bdb0283728c85d2cb3413/skills/series-planner/SKILL.md) | Outline twelve Reel episodes around a recurring premise and estimate the production time each installment needs. | Bring the audience and weekly time budget. Both this and Fliqr use the skill name series-planner. Choose one per installation location. |
 | [Series Planner](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/series-planner/SKILL.md) | Plan a recurring Instagram series with a repeatable structure and enough distinct episode ideas to sustain it. | Supply the creator profile, topic and a realistic cadence. |
+
+## social-instagram
+
+| Source | Choose it to | Requirements and cautions |
+| --- | --- | --- |
+| [ECM Instagram Strategy](https://github.com/brainbytes-dev/everything-claude-marketing/blob/35043d7f0ca19ebcdd6972286b87776c13560ece/skills/social-media/social-instagram/SKILL.md) | Plan a mix of Instagram Reels, carousels, Stories and feed posts with separate creative outlines for each format. | Supply the audience, offer and recent Insights. Treat the listed reach multiples, engagement thresholds and posting times as unverified assumptions. |
+| [Instagram Publishing Playbook](https://github.com/Muvon/octomind-tap/blob/4c383854b4ec2fdf7694e91adb0c6350ae95b53b/skills/social-instagram/SKILL.md) | Revise a Reel, carousel or Story in the author’s voice while coordinating spoken words, visual cues and captions. | Provide writing samples. Platform checks use the network and account-specific previews require authorized access. |
 
 ## social-media-analytics
 
