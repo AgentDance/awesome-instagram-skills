@@ -422,9 +422,13 @@ Run each Python builder in a separate, freshly created output directory. Both re
 [Open instructions](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/viral-hooks/SKILL.md) · [Source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Terms](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/LICENSE)
 
 - Start at `skills/viral-hooks/SKILL.md`
+- [`skills/polish/scripts/polish.py`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/polish/scripts/polish.py)
+- [`skills/polish/scripts/rules.json`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/polish/scripts/rules.json)
 - [`skills/instagram-playbook/hooks.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/hooks.md)
 - [`skills/instagram-playbook/post-log.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/post-log.md)
 - [`skills/instagram-playbook/safety.md`](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/instagram-playbook/safety.md)
+
+Keep polish.py beside rules.json. Run hook mode on one spoken line per row. A tie is a reason to test both openings.
 
 ### Viral Instagram Reels
 

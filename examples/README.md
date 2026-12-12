@@ -1,4 +1,4 @@
-# Thirteen Instagram tasks to try offline
+# Fourteen Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -218,3 +218,28 @@ Use [IG Audit](https://github.com/Jakeschincariol/instagram-agent-skill/blob/d03
 | Reel B | 1,000 | 770 | 520 | **300** | 265 | 240 | 230 |
 
 Check column E against column B in the CSV. Reel A held 70% of starters and Reel B held 30%, a gap of 40 percentage points. Try opening B with the finished result, then explain the steps. Keep the rest of the cut as similar as possible and check the same three-second point. Treat this as a hypothesis until you have more comparable posts.
+
+## Score six openings for one Reel
+
+[Get Viral Hooks by Fliqr AI](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/viral-hooks/SKILL.md) · [Download the source ZIP](https://codeload.github.com/fliqrlabs/instagram-creator-skills/zip/76610290298533e261ee38b8231c76b300f191a4) · [Six sample lines](hooks.txt)
+
+Which first shot would make you save a phone filming tutorial? Give the Skill a concrete brief in Claude.
+
+> I want saves on a Reel about steadier phone video. My three steps are to grip the phone with both hands, tuck my elbows in and brace against a wall. Write six openings using different formulas. For each, give me a spoken line, the text on screen and a first shot. Suggest two versions to film.
+
+Generated wording can vary. To reproduce the example, save [hooks.txt](hooks.txt) in the unzipped repository root, alongside the skills folder. Inspect [polish.py](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/polish/scripts/polish.py) and keep [rules.json](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/polish/scripts/rules.json) next to it. Run the local scorer with Python 3.
+
+```sh
+python3 -B skills/polish/scripts/polish.py hooks.txt --mode hook
+```
+
+| Spoken line | Score | Opening shot |
+| --- | ---: | --- |
+| Stop filming one-handed. Try 2 hands. | 85 | A second hand steadies the phone |
+| Steal this 3-step phone filming checklist. | 85 | A checklist opens over the phone |
+| 3 ways to steady your phone. | 83 | Stack three numbered frames |
+| You're holding your phone wrong. Watch. | 78 | Circle the loose grip |
+| The one wall trick for steadier footage. | 75 | Show the wall beside the creator |
+| Shaky to steady without a tripod. | 40 | Compare the same framing before and after |
+
+Try adding “Hey guys, here are 3 ways to steady your phone.” on a separate line. The greeting triggers a score of 5. The script uses wording rules and has no audience data. For the two tied lines, keep the same tutorial after each opening. Compare three-second hold at the same observation age, then check whether viewers saved the tutorial.
