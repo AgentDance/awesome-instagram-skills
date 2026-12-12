@@ -1,0 +1,103 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stories · Cut review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f3ee;color:#242228;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1030px;margin:auto;padding:clamp(16px,4vw,46px)}
+h1{font:normal clamp(39px,6vw,64px)/1.04 Georgia,serif;letter-spacing:-.035em;margin:.24em 0}
+header small{color:#6b4b91;font-weight:750;letter-spacing:.12em}
+p{max-width: 70ch; margin:8px 0 16px}
+section{display:grid;grid-template-columns: minmax(255px, .77fr) minmax(340px,1.23fr);gap:24px}
+aside{min-width:0}
+video{width:100%;max-height:66vh;background:#17151d;border-radius:14px;display:block;aspect-ratio:9/16;object-fit:contain}
+button,label{font:inherit;font-weight:600;background:white;border:1px solid #d5d0dd;padding:11px 14px;border-radius:10px;cursor:pointer;color:inherit}
+button:focus-visible,label:focus-within{outline:3px solid #9c7eca}
+button[aria-pressed=true]{background:#302046;color:white;border-color:#302046}
+button:hover,label:hover{border-color:#694b8f}
+label{display:block;position:relative;text-align:center;margin:10px 0}
+input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+#strip{display:flex;gap:3px;margin:18px 0}
+#strip button{min-width:3px;border:none;padding:0;height:20px;background:#b8aac8;border-radius:4px}
+#strip button[aria-pressed=true]{background:#67439c}
+article{background:white;padding:15px;border:1px solid #e3dfe8;border-radius:14px;margin-bottom:12px}
+.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+strong{color:#286a58;background:#eaf7ee;font-size:13px;padding:4px 8px;border-radius:6px}
+.warn{color:#943a04;background:#fff0d3}
+article p{font-size:14px;font-variant-numeric:tabular-nums;color:#54505a}
+#message{overflow-wrap:anywhere;font-size:14px}
+#actions{max-height:74vh;overflow:auto;padding:3px}
+@media(max-width:740px){section{display:block}video{max-height:44vh}#actions{max-height:none}aside{margin-bottom:14px}}
+</style>
+<main><header><small>INSTAGRAM STORIES / CUT REVIEW</small>
+<h1>Listen at the joins</h1><p id="summary"></p></header>
+<div id="strip"></div>
+<section><aside>
+<video controls playsinline preload="metadata"></video>
+<label>Choose local master<input id="master" type="file" accept="video/mp4,video/quicktime"></label>
+<p id="message" role="status"></p>
+</aside><div><div id="actions"></div>
+<p>Hear join plays the neighboring exports separately until you select a master. Quiet audio can still contain speech. Listen for clipped words and check the last part before posting. SRT files are separate from the video.</p>
+</div></section>
+</main>
+<script>
+const plan=@@PLAN@@
+const el=id=>document.getElementById(id),video=document.querySelector('video')
+const rows=plan.parts,exported=!!rows[0].file
+const clock=ms=>Math.floor(ms/60000)+':'+((ms%60000)/1000).toFixed(3).padStart(6,'0')
+const note=t=>el('message').textContent=t
+el('summary').textContent=rows.length+' parts · '+plan.limit_seconds+'s cap · '+(exported?'MP4 exports':'Plan only')+(plan.has_audio?'':' · No audio track')
+let master,stop,request=0
+function choose(i){
+ document.querySelectorAll('[data-i]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.i===i)))
+}
+function play(i,join=false,auto=true,tail=false){
+ const row=rows[i],source=(join&&!!master)||!exported
+ if(source&&!master){note('Choose the same master to preview its timeline.');return}
+ const id=++request
+ video.pause()
+ choose(i)
+ const start=join?Math.max(0,(source?row.end_ms:row.duration_ms)/1000-2):source?row.start_ms/1000:0
+ stop=tail?2:source?(join?row.end_ms/1000+2:row.end_ms/1000):Infinity
+ video.onended=()=>{if(id===request && join && !source)play(i+1,false,true,true)}
+ video.onloadedmetadata=()=>{
+  if(request!==id)return
+  if(source && Math.abs(video.duration-plan.frames/plan.fps)>0.2){note('Duration mismatch. Choose the original master.');return}
+  video.currentTime=start
+  note(join&&!source?'Export · End of '+row.file:tail?'Export · Start of '+row.file:join?'Master · 2 seconds either side of cut '+(i+1):source?'Master · Part '+(i+1):'Export · '+row.file)
+  if(auto) video.play().catch(()=>{if(request===id)note('Press play to listen.')})
+ }
+ video.src=source?master:row.file
+}
+video.ontimeupdate=()=>{if(video.currentTime>=stop)video.pause()}
+video.onerror=()=>note('Cannot play in this browser. Check the file in a local player.')
+el('master').onchange=e=>{
+ const file=e.target.files[0]
+ if(!file)return
+ if(master)URL.revokeObjectURL(master)
+ master=URL.createObjectURL(file)
+ play(0,false,false)
+ note('Master selected. Choose a join to preview it.')
+}
+function add(parent,tag,t,cls=''){
+ const e=document.createElement(tag);e.textContent=t;e.className=cls;parent.append(e);return e
+}
+for(const [i,row] of rows.entries()){
+ const segment=add(el('strip'),'button','')
+ segment.dataset.i=i;segment.style.flexGrow=row.duration_ms
+ segment.setAttribute('aria-label','Part '+(i+1))
+ segment.onclick=()=>play(i)
+ const card=add(el('actions'),'article','')
+ const top=add(card,'div','','row')
+ add(top,'b','Part '+String(i+1).padStart(2,'0')+' · '+(row.duration_ms/1000).toFixed(2)+'s')
+ const why=row.end_reason
+ add(top,'strong',why==='end'?'End of master':'Cut · '+why,['manual review','split cue'].includes(why)?'warn':'')
+ add(card,'p',clock(row.start_ms)+' – '+clock(row.end_ms)+(row.srt?' · '+row.srt:''))
+ const bottom=add(card,'div','','row')
+ const b=add(bottom,'button',exported?'Play export':'Play part')
+ b.dataset.i=i;b.onclick=()=>play(i)
+ if(i<rows.length-1)add(bottom,'button','Hear join').onclick=()=>play(i,true)
+}
+if(exported)play(0,false,false)
+else note('Choose your original video for a local preview. Nothing is uploaded.')
+</script></html>

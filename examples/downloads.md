@@ -4,6 +4,15 @@ Select Open instructions to inspect its pinned instructions on GitHub. The ZIP l
 
 These are selected companions. Keep the folder structure intact. Review scripts, service permissions and the author’s terms before use. A file check does not establish runtime compatibility or rights to reuse embedded media.
 
+### Action Cam to Story
+
+[Open instructions](https://github.com/DanySK/skill-action-cam-timelapse-to-story/blob/3a9be1d8bcff4e112d128c659c7865d4707cca31/SKILL.md) · [Source ZIP](https://codeload.github.com/DanySK/skill-action-cam-timelapse-to-story/zip/3a9be1d8bcff4e112d128c659c7865d4707cca31) · [Terms](https://github.com/DanySK/skill-action-cam-timelapse-to-story/blob/3a9be1d8bcff4e112d128c659c7865d4707cca31/LICENSE)
+
+- Start at `SKILL.md`
+- [`scripts/detect.py`](https://github.com/DanySK/skill-action-cam-timelapse-to-story/blob/3a9be1d8bcff4e112d128c659c7865d4707cca31/scripts/detect.py)
+- [`scripts/sheet.py`](https://github.com/DanySK/skill-action-cam-timelapse-to-story/blob/3a9be1d8bcff4e112d128c659c7865d4707cca31/scripts/sheet.py)
+- [`scripts/vertical.py`](https://github.com/DanySK/skill-action-cam-timelapse-to-story/blob/3a9be1d8bcff4e112d128c659c7865d4707cca31/scripts/vertical.py)
+
 ### Ad Maker
 
 [Open instructions](https://github.com/whatsuppiyush/ad-maker-claude-skill/blob/649ef9329da2804d44b0a4b41eed31442f35d775/SKILL.md) · [Source ZIP](https://codeload.github.com/whatsuppiyush/ad-maker-claude-skill/zip/649ef9329da2804d44b0a4b41eed31442f35d775) · [Terms](https://github.com/whatsuppiyush/ad-maker-claude-skill/blob/649ef9329da2804d44b0a4b41eed31442f35d775/LICENSE)
@@ -322,6 +331,13 @@ Use the shared safety and connector guides even when working from a paste.
 - Start at `influencer/activate/content-amplifier/SKILL.md`
 - [`influencer/activate/content-amplifier/references/atom-extraction.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/activate/content-amplifier/references/atom-extraction.md)
 - [`influencer/activate/content-amplifier/references/templates.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/activate/content-amplifier/references/templates.md)
+
+### Crewm8 Story Poll
+
+[Open instructions](https://github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph/blob/6166e18e31069d19dc490d2bbfaed72ed9a65179/skills/engagement/engagement-poll/SKILL.md) · [Source ZIP](https://codeload.github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph/zip/6166e18e31069d19dc490d2bbfaed72ed9a65179) · [Terms](https://github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph/blob/6166e18e31069d19dc490d2bbfaed72ed9a65179/LICENSE)
+
+- Start at `skills/engagement/engagement-poll/SKILL.md`
+- [`README.md`](https://github.com/gokulsvision/Crewm8-Social-Media-Manager-Skill-Graph/blob/6166e18e31069d19dc490d2bbfaed72ed9a65179/README.md)
 
 ### Demo Reel
 
@@ -951,6 +967,13 @@ Review permissions and metric definitions before making any live requests.
 
 - Start at `skills/instagram-trip-dumps/SKILL.md`
 - [`README.md`](https://github.com/summitsingh/ai-instagram-organizer/blob/4ad316fa9a040c50d42ac8633cc35f15ed405647/README.md)
+
+### iOS Story Export
+
+[Open instructions](https://github.com/rshankras/claude-code-apple-skills/blob/b0ae414a3765452a7f16760f740e30b862ff7f30/skills/generators/social-export/SKILL.md) · [Source ZIP](https://codeload.github.com/rshankras/claude-code-apple-skills/zip/b0ae414a3765452a7f16760f740e30b862ff7f30) · [Terms](https://github.com/rshankras/claude-code-apple-skills/blob/b0ae414a3765452a7f16760f740e30b862ff7f30/LICENSE)
+
+- Start at `skills/generators/social-export/SKILL.md`
+- [`skills/generators/social-export/templates.md`](https://github.com/rshankras/claude-code-apple-skills/blob/b0ae414a3765452a7f16760f740e30b862ff7f30/skills/generators/social-export/templates.md)
 
 ### Kirocut Trial Reels
 
@@ -1705,6 +1728,13 @@ Run each Python builder in a separate, freshly created output directory. Both re
 - Start at `skills/ugc-creator-skill/SKILL.md`
 - [`skills/ugc-creator-skill/scripts/check_setup.py`](https://github.com/social-media-skills/ugc-creator-skill/blob/a750b9b331bcbf56be95b4dc75c58198ca605f0d/skills/ugc-creator-skill/scripts/check_setup.py)
 - [`skills/ugc-creator-skill/examples/orbit-ugc/README.md`](https://github.com/social-media-skills/ugc-creator-skill/blob/a750b9b331bcbf56be95b4dc75c58198ca605f0d/skills/ugc-creator-skill/examples/orbit-ugc/README.md)
+
+### Uplika Story Planner
+
+[Open instructions](https://github.com/uplika/uplika-plugin/blob/0f5475e7e5482a9bc7c0a831e41677c52c630f6f/skills/ig-story/SKILL.md) · [Source ZIP](https://codeload.github.com/uplika/uplika-plugin/zip/0f5475e7e5482a9bc7c0a831e41677c52c630f6f) · [Terms](https://github.com/uplika/uplika-plugin/blob/0f5475e7e5482a9bc7c0a831e41677c52c630f6f/LICENSE)
+
+- Start at `skills/ig-story/SKILL.md`
+- [`README.md`](https://github.com/uplika/uplika-plugin/blob/0f5475e7e5482a9bc7c0a831e41677c52c630f6f/README.md)
 
 ### Upload-Post
 
