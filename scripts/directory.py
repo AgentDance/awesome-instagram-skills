@@ -81,6 +81,7 @@ def render(rows,view):
                '[Explore ClawHub releases and publisher guides](examples/clawhub.md) · Check the version, required access and file checksum for each additional release.',
                '## Original skills by ReelTrials',
                'These local tools are maintained here and counted separately. Copy the complete folder under [skills](skills) into your agent’s skills directory. All work offline with Python 3.10+.',
+               '- [Reel Period Views](skills/instagram-reel-period-views/SKILL.md) · Compare two lifetime exports and split observed gains between new and older Reels in an offline HTML report.\n'
                '- [Trial Checkpoints](skills/instagram-trial-checkpoints/SKILL.md) · Create a local review calendar for staggered trials and flag mismatched snapshots in a CSV log.\n'
                '- [Reel View Check](skills/instagram-reel-view-check/SKILL.md) · Check Instagram, Facebook and combined views without double-counting a cross-post. Start with the [CSV template](skills/instagram-reel-view-check/assets/views.csv).\n'
                '- [Cover Crop Check](skills/instagram-cover-crop-check/SKILL.md) · Preview a cover in several shapes and calculate how far to move a title to keep it visible. Requires Pillow 10.1+.',

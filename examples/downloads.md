@@ -11,6 +11,13 @@ These are selected companions. Keep the folder structure intact. Review scripts,
 - Start at `skills/analytics-and-reporting/SKILL.md`
 - [`skills/analytics-and-reporting/references/metrics-by-goal-and-report.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/analytics-and-reporting/references/metrics-by-goal-and-report.md)
 
+### AZIRAL Instagram Insights
+
+[Open instructions](https://github.com/azirali/instagram-agent-skill/blob/af39f55953d84db1783bada39bed38b87c0c0e18/skills/aziral-instagram-insights/SKILL.md) · [Source ZIP](https://codeload.github.com/azirali/instagram-agent-skill/zip/af39f55953d84db1783bada39bed38b87c0c0e18) · [Terms](https://github.com/azirali/instagram-agent-skill/blob/af39f55953d84db1783bada39bed38b87c0c0e18/LICENSE)
+
+- Start at `skills/aziral-instagram-insights/SKILL.md`
+- [`skills/aziral-instagram-insights/scripts/insights.py`](https://github.com/azirali/instagram-agent-skill/blob/af39f55953d84db1783bada39bed38b87c0c0e18/skills/aziral-instagram-insights/scripts/insights.py)
+
 ### Best Time
 
 [Open instructions](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/skills/social/best-time/SKILL.md) · [Source ZIP](https://codeload.github.com/jsath/claude-skills/zip/e84c14576a2a800bba44a3297edfff77727dfb60) · [Terms](https://github.com/jsath/claude-skills/blob/e84c14576a2a800bba44a3297edfff77727dfb60/LICENSE)
@@ -454,6 +461,20 @@ Review permissions and metric definitions before making any live requests.
 - Start at `skills/instagram-growth/SKILL.md`
 - [`skills/instagram-growth/references/format-and-diagnosis.md`](https://github.com/social-media-skills/skills/blob/f28cef2b7067ec64e79c9d85421c022c06659e03/skills/instagram-growth/references/format-and-diagnosis.md)
 
+### Instagram Growth Manager
+
+[Open instructions](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/instagram-growth-manager/SKILL.md) · [Source ZIP](https://codeload.github.com/milad-ahmd/agent-skills/zip/45dc009244f12e1f3f8766d74f1df70e7b37e1f4) · [Terms](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/LICENSE)
+
+- Start at `skills/instagram-growth-manager/SKILL.md`
+- [`README.md`](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/README.md)
+
+### Instagram Insights Verifier
+
+[Open instructions](https://github.com/mohitagw15856/pm-claude-skills/blob/e987bc0672583be113493cb28759c2f5426898a4/skills/instagram-insights-verifier/SKILL.md) · [Source ZIP](https://codeload.github.com/mohitagw15856/pm-claude-skills/zip/e987bc0672583be113493cb28759c2f5426898a4) · [Terms](https://github.com/mohitagw15856/pm-claude-skills/blob/e987bc0672583be113493cb28759c2f5426898a4/LICENSE)
+
+- Start at `skills/instagram-insights-verifier/SKILL.md`
+- [`README.md`](https://github.com/mohitagw15856/pm-claude-skills/blob/e987bc0672583be113493cb28759c2f5426898a4/README.md)
+
 ### Instagram Marketing
 
 [Open instructions](https://github.com/TerminalSkills/skills/blob/42289059901710441bfa8081c08c3a9f36b93f9c/skills/instagram-marketing/SKILL.md) · [Source ZIP](https://codeload.github.com/TerminalSkills/skills/zip/42289059901710441bfa8081c08c3a9f36b93f9c) · [Terms](https://github.com/TerminalSkills/skills/blob/42289059901710441bfa8081c08c3a9f36b93f9c/LICENSE)
@@ -503,6 +524,13 @@ Review permissions and metric definitions before making any live requests.
 - Start at `skills/instagram-skill/SKILL.md`
 - [`skills/instagram-skill/references/plan-json.md`](https://github.com/social-media-skills/instagram-skill/blob/840fad350ba6ac948f6536e5e4130856f6e0065a/skills/instagram-skill/references/plan-json.md)
 - [`skills/instagram-skill/scripts/ig_check.py`](https://github.com/social-media-skills/instagram-skill/blob/840fad350ba6ac948f6536e5e4130856f6e0065a/skills/instagram-skill/scripts/ig_check.py)
+
+### Instagram Story Poster
+
+[Open instructions](https://github.com/Zeptap/iphone-use/blob/20c1d1d418066cc9919bb64ab114d22195f2e49a/skills/instagram-story-poster/SKILL.md) · [Source ZIP](https://codeload.github.com/Zeptap/iphone-use/zip/20c1d1d418066cc9919bb64ab114d22195f2e49a) · [Terms](https://github.com/Zeptap/iphone-use/blob/20c1d1d418066cc9919bb64ab114d22195f2e49a/LICENSE)
+
+- Start at `skills/instagram-story-poster/SKILL.md`
+- [`README.md`](https://github.com/Zeptap/iphone-use/blob/20c1d1d418066cc9919bb64ab114d22195f2e49a/README.md)
 
 ### Launch Campaign
 
@@ -746,6 +774,14 @@ Copy the example configuration into your own project and keep account credential
 - Start at `skills/shortform-strategy/SKILL.md`
 - [`skills/shortform-strategy/references/learning-loop-template.md`](https://github.com/ericrisco/rsc-harness/blob/deb7f0945dc44392899b6462193c69f8193d289b/skills/shortform-strategy/references/learning-loop-template.md)
 
+### Social Analytics Reporter
+
+[Open instructions](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/social-analytics-reporter/SKILL.md) · [Source ZIP](https://codeload.github.com/milad-ahmd/agent-skills/zip/45dc009244f12e1f3f8766d74f1df70e7b37e1f4) · [Terms](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/LICENSE)
+
+- Start at `skills/social-analytics-reporter/SKILL.md`
+- [`skills/social-analytics-reporter/scripts/summarize.py`](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/social-analytics-reporter/scripts/summarize.py)
+- [`skills/social-analytics-reporter/scripts/test_summarize.py`](https://github.com/milad-ahmd/agent-skills/blob/45dc009244f12e1f3f8766d74f1df70e7b37e1f4/skills/social-analytics-reporter/scripts/test_summarize.py)
+
 ### Social Carousel Generator
 
 [Open instructions](https://github.com/idrsdev/instagram-carousel-generator/blob/44e6ee5979864a21fd9e47425fcd6fa8242bfe99/skills/social-carousel-generator/SKILL.md) · [Source ZIP](https://codeload.github.com/idrsdev/instagram-carousel-generator/zip/44e6ee5979864a21fd9e47425fcd6fa8242bfe99) · [Terms](https://github.com/idrsdev/instagram-carousel-generator/blob/44e6ee5979864a21fd9e47425fcd6fa8242bfe99/LICENSE)
@@ -900,3 +936,10 @@ Run each Python builder in a separate, freshly created output directory. Both re
 - Start at `skills/viral-instagram-reels/SKILL.md`
 - [`skills/viral-instagram-reels/assets/reels-hook-checklist.md`](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-instagram-reels/assets/reels-hook-checklist.md)
 - [`skills/viral-instagram-reels/assets/trial-reels-decision.md`](https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-instagram-reels/assets/trial-reels-decision.md)
+
+### Weekly Creator Report
+
+[Open instructions](https://github.com/Zeptap/iphone-use/blob/20c1d1d418066cc9919bb64ab114d22195f2e49a/skills/weekly-creator-report/SKILL.md) · [Source ZIP](https://codeload.github.com/Zeptap/iphone-use/zip/20c1d1d418066cc9919bb64ab114d22195f2e49a) · [Terms](https://github.com/Zeptap/iphone-use/blob/20c1d1d418066cc9919bb64ab114d22195f2e49a/LICENSE)
+
+- Start at `skills/weekly-creator-report/SKILL.md`
+- [`README.md`](https://github.com/Zeptap/iphone-use/blob/20c1d1d418066cc9919bb64ab114d22195f2e49a/README.md)
