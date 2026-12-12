@@ -301,6 +301,13 @@ Use the shared safety and connector guides even when working from a paste.
 - [`influencer/target/campaign-planner/references/influencer-tiers.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/target/campaign-planner/references/influencer-tiers.md)
 - [`influencer/target/campaign-planner/references/templates.md`](https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/299d6d678d6c0ac3df44e7f62e63c0ad8ce1a4bc/influencer/target/campaign-planner/references/templates.md)
 
+### Creator Campaign Tracking
+
+[Open instructions](https://github.com/finsilabs/awesome-ecommerce-skills/blob/fa38550a7fa27626246146dd856a5c4775fb3254/skills/marketing-growth/influencer-tracking/SKILL.md) · [Source ZIP](https://codeload.github.com/finsilabs/awesome-ecommerce-skills/zip/fa38550a7fa27626246146dd856a5c4775fb3254) · [Terms](https://github.com/finsilabs/awesome-ecommerce-skills/blob/fa38550a7fa27626246146dd856a5c4775fb3254/LICENSE)
+
+- Start at `skills/marketing-growth/influencer-tracking/SKILL.md`
+- [`skills/marketing-growth/influencer-tracking/evals/utm-link-and-promo-code-generation/criteria.json`](https://github.com/finsilabs/awesome-ecommerce-skills/blob/fa38550a7fa27626246146dd856a5c4775fb3254/skills/marketing-growth/influencer-tracking/evals/utm-link-and-promo-code-generation/criteria.json)
+
 ### Creator Collab
 
 [Open instructions](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/skills/creator-collab/SKILL.md) · [Source ZIP](https://codeload.github.com/ottowebmaster/otto-content-skills/zip/115610eabe9df911c32c1201faa31652a9fdb30c) · [Terms](https://github.com/ottowebmaster/otto-content-skills/blob/115610eabe9df911c32c1201faa31652a9fdb30c/LICENSE)
@@ -771,6 +778,16 @@ The swipe script lives here. The scoring script and formulas live in ig-reel.
 - Start at `plugins/inro-agency-skills/skills/monthly-client-report/SKILL.md`
 - [`plugins/inro-agency-skills/skills/monthly-client-report/references/metrics.md`](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/references/metrics.md)
 - [`plugins/inro-agency-skills/skills/monthly-client-report/references/writing-rules.md`](https://github.com/inro-app/instagram-agent-skills/blob/9c6932f74c862d35d5371f08abf46b440022c423/plugins/inro-agency-skills/skills/monthly-client-report/references/writing-rules.md)
+
+### Instagram Batch Publisher
+
+[Open instructions](https://github.com/fbrissi/ai-skills/blob/43a4f0e015f84b602df5fe2c030ac8b019057c31/.rulesync/skills/instagram-publish/SKILL.md) · [Source ZIP](https://codeload.github.com/fbrissi/ai-skills/zip/43a4f0e015f84b602df5fe2c030ac8b019057c31) · [Terms](https://github.com/fbrissi/ai-skills/blob/43a4f0e015f84b602df5fe2c030ac8b019057c31/LICENSE)
+
+- Start at `.rulesync/skills/instagram-publish/SKILL.md`
+- [`.rulesync/skills/instagram-publish/scripts/publish-instagram.mjs`](https://github.com/fbrissi/ai-skills/blob/43a4f0e015f84b602df5fe2c030ac8b019057c31/.rulesync/skills/instagram-publish/scripts/publish-instagram.mjs)
+- [`.rulesync/skills/instagram-publish/references/social-manifest.md`](https://github.com/fbrissi/ai-skills/blob/43a4f0e015f84b602df5fe2c030ac8b019057c31/.rulesync/skills/instagram-publish/references/social-manifest.md)
+- [`.rulesync/skills/instagram-publish/scripts/graph.mjs`](https://github.com/fbrissi/ai-skills/blob/43a4f0e015f84b602df5fe2c030ac8b019057c31/.rulesync/skills/instagram-publish/scripts/graph.mjs)
+- [`.rulesync/skills/instagram-publish/scripts/s3.mjs`](https://github.com/fbrissi/ai-skills/blob/43a4f0e015f84b602df5fe2c030ac8b019057c31/.rulesync/skills/instagram-publish/scripts/s3.mjs)
 
 ### Instagram Caption to Publish
 
@@ -1541,6 +1558,13 @@ Copy the example configuration into your own project and keep account credential
 - Start at `plugins/supermetrics-marketing/skills/social-media-analytics/SKILL.md`
 - [`README.md`](https://github.com/supermetrics-public/claude-marketing-plugin/blob/9a2cf968cbddbbb663584d09f9e16ac875eba71c/README.md)
 
+### Synter UTM Builder
+
+[Open instructions](https://github.com/Synter-Media-AI/free-skills/blob/3df48f196583901bd319ddc14f9928ed4430502a/skills/utm-builder/SKILL.md) · [Source ZIP](https://codeload.github.com/Synter-Media-AI/free-skills/zip/3df48f196583901bd319ddc14f9928ed4430502a) · [Terms](https://github.com/Synter-Media-AI/free-skills/blob/3df48f196583901bd319ddc14f9928ed4430502a/LICENSE)
+
+- Start at `skills/utm-builder/SKILL.md`
+- [`README.md`](https://github.com/Synter-Media-AI/free-skills/blob/3df48f196583901bd319ddc14f9928ed4430502a/README.md)
+
 ### Talking Head Reel Edit
 
 [Open instructions](https://github.com/tripathiadityap/claude-skills/blob/969be6b9bdbe89c57a159f117234e621b114f665/plugins/creator-video/skills/talking-head-reel-edit/SKILL.md) · [Source ZIP](https://codeload.github.com/tripathiadityap/claude-skills/zip/969be6b9bdbe89c57a159f117234e621b114f665) · [Terms](https://github.com/tripathiadityap/claude-skills/blob/969be6b9bdbe89c57a159f117234e621b114f665/LICENSE)
@@ -1649,6 +1673,14 @@ Run each Python builder in a separate, freshly created output directory. Both re
 - [`skills/upload-post/.gitignore`](https://github.com/Upload-Post/upload-post-skills/blob/935ea6f53bda2becf246822b7bb0304c4303fae6/skills/upload-post/.gitignore)
 - [`skills/upload-post/README.md`](https://github.com/Upload-Post/upload-post-skills/blob/935ea6f53bda2becf246822b7bb0304c4303fae6/skills/upload-post/README.md)
 
+### UTM Attribution Strategy
+
+[Open instructions](https://github.com/thatrebeccarae/claude-marketing/blob/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2/skills/utm-attribution-strategy/SKILL.md) · [Source ZIP](https://codeload.github.com/thatrebeccarae/claude-marketing/zip/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2) · [Terms](https://github.com/thatrebeccarae/claude-marketing/blob/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2/LICENSE)
+
+- Start at `skills/utm-attribution-strategy/SKILL.md`
+- [`skills/utm-attribution-strategy/EXAMPLES.md`](https://github.com/thatrebeccarae/claude-marketing/blob/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2/skills/utm-attribution-strategy/EXAMPLES.md)
+- [`skills/utm-attribution-strategy/REFERENCE.md`](https://github.com/thatrebeccarae/claude-marketing/blob/3de384f0e2311bb2710a7fe0d8051f0507ab5fd2/skills/utm-attribution-strategy/REFERENCE.md)
+
 ### Video Agent Reel Editor
 
 [Open instructions](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/plugins/video-editor/skills/reel-editor/SKILL.md) · [Source ZIP](https://codeload.github.com/sunithvs/video-agent-skill/zip/6ccc8f2fdbd177a3306377e866c8724a512bffcb) · [Terms](https://github.com/sunithvs/video-agent-skill/blob/6ccc8f2fdbd177a3306377e866c8724a512bffcb/LICENSE)
@@ -1688,6 +1720,14 @@ Run each Python builder in a separate, freshly created output directory. Both re
 
 - Start at `skills/weekly-creator-report/SKILL.md`
 - [`README.md`](https://github.com/Zeptap/iphone-use/blob/20c1d1d418066cc9919bb64ab114d22195f2e49a/README.md)
+
+### Wireflow Instagram Carousel
+
+[Open instructions](https://github.com/wireflowINC/skills/blob/8aebd769fa47e543f7ca95f1621043d1951f39cc/skills/ai-instagram-carousel-generator/SKILL.md) · [Source ZIP](https://codeload.github.com/wireflowINC/skills/zip/8aebd769fa47e543f7ca95f1621043d1951f39cc) · [Terms](https://github.com/wireflowINC/skills/blob/8aebd769fa47e543f7ca95f1621043d1951f39cc/LICENSE)
+
+- Start at `skills/ai-instagram-carousel-generator/SKILL.md`
+- [`skills/ai-instagram-carousel-generator/README.md`](https://github.com/wireflowINC/skills/blob/8aebd769fa47e543f7ca95f1621043d1951f39cc/skills/ai-instagram-carousel-generator/README.md)
+- [`skills/ai-instagram-carousel-generator/reference/carousel-planner.md`](https://github.com/wireflowINC/skills/blob/8aebd769fa47e543f7ca95f1621043d1951f39cc/skills/ai-instagram-carousel-generator/reference/carousel-planner.md)
 
 ### Yupzao Instagram Carousel
 
