@@ -1,4 +1,4 @@
-# Seventeen Instagram tasks to try offline
+# Eighteen Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -313,3 +313,7 @@ Save the five lines as `pitch.txt` in the downloaded repository. Run `python3 sk
 ## Test a caption checker
 
 [Four reproducible before-and-after examples](caption-checks/README.md) cover a long first line, emoji density, guest credit and a false positive on a comment keyword.
+
+## Plan a week with a blank Wednesday
+
+[Try five checks with IG Plan](weekly-plan/README.md) · [Download the seven-day CSV](weekly-plan/week.csv)
