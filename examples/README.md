@@ -1,4 +1,4 @@
-# Nineteen Instagram tasks to try offline
+# Twenty Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -321,3 +321,7 @@ Save the five lines as `pitch.txt` in the downloaded repository. Run `python3 sk
 ## Check a sponsor pitch
 
 [Try four Brand Pitch examples](pitch-checks.md) covering exclusivity, first lines, real clients and order attribution.
+
+## Check a creator brief before filming
+
+[Use the four-part checklist](ugc-preflight.md) and try moving approval to the day before launch.
