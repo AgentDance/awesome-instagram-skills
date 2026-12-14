@@ -1,4 +1,4 @@
-# Eighteen Instagram tasks to try offline
+# Nineteen Instagram tasks to try offline
 
 Start with the linked revision of each Skill. Keep its companion files together. Use the sample inputs below in a private draft session with publishing disabled. Each exercise ends with a check you can do yourself. The examples use synthetic data. No Instagram account or paid connector is needed to try these steps.
 
@@ -317,3 +317,7 @@ Save the five lines as `pitch.txt` in the downloaded repository. Run `python3 sk
 ## Plan a week with a blank Wednesday
 
 [Try five checks with IG Plan](weekly-plan/README.md) · [Download the seven-day CSV](weekly-plan/week.csv)
+
+## Check a sponsor pitch
+
+[Try four Brand Pitch examples](pitch-checks.md) covering exclusivity, first lines, real clients and order attribution.
