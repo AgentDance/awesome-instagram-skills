@@ -309,3 +309,7 @@ Save the five lines as `pitch.txt` in the downloaded repository. Run `python3 sk
 ## Check a carousel before publishing
 
 [Change the date and catch a missing slide](carousel-proof.md) with two complete seven-page drafts, prompts and answer keys.
+
+## Test a caption checker
+
+[Four reproducible before-and-after examples](caption-checks/README.md) cover a long first line, emoji density, guest credit and a false positive on a comment keyword.
