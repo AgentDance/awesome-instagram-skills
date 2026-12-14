@@ -244,6 +244,16 @@ python3 -B skills/polish/scripts/polish.py hooks.txt --mode hook
 
 Try adding “Hey guys, here are 3 ways to steady your phone.” on a separate line. The greeting triggers a score of 5. The script uses wording rules and has no audience data. For the two tied lines, keep the same tutorial after each opening. Compare three-second hold at the same observation age, then check whether viewers saved the tutorial.
 
+### Check the prediction against a result
+
+Imagine two edits tied on the writing rubric. At 48 hours A has 1,200 views and B has 1,500. B went to followers at hour 12. A stayed in trial mode.
+
+> Calculate the observed difference. List one reason you cannot credit the opening alone. Suggest a fairer follow-up using a second clip. Do not publish anything.
+
+B has 300 more views, a 25% lift over A. The audiences changed. Repeat with matching sharing settings and record the actual share times. If both trials reached different audiences, describe the result as an observation.
+
+For another round, [compare three coffee Reel openings](https://reeltrials.com/watch/three-reel-hooks) from directory maintainer ReelTrials. Pause before the example counts and write down your prediction.
+
 ## Plan a ten-part series
 
 [Get Series Planner by Fliqr AI](https://github.com/fliqrlabs/instagram-creator-skills/blob/76610290298533e261ee38b8231c76b300f191a4/skills/series-planner/SKILL.md) · [Companion files](downloads.md#series-planner) · [Two worked plans as CSV](series.csv)
