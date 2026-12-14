@@ -305,3 +305,7 @@ Want to try it?
 ```
 
 Save the five lines as `pitch.txt` in the downloaded repository. Run `python3 skills/polish/scripts/polish.py pitch.txt --mode dm`. Our revised draft passed with one question. The checker cannot tell whether you watched the tutorial. Replace the opening with a detail you actually noticed before contacting anyone.
+
+## Check a carousel before publishing
+
+[Change the date and catch a missing slide](carousel-proof.md) with two complete seven-page drafts, prompts and answer keys.
